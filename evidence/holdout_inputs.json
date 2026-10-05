@@ -1,0 +1,26 @@
+{
+  "binance-futures/derivative_ticker/2026/12/01/BTCUSDT.csv.gz": {
+    "bytes": 1971129,
+    "sha256": "a6a86695e779545785d4bd1567fec3d33cc6086b9d33450023845c941b4f881a"
+  },
+  "binance-futures/quotes/2026/12/01/BTCUSDT.csv.gz": {
+    "bytes": 32487085,
+    "sha256": "9daa8ca446b88f44c0abc7483c318b505c5aa33217b64386e339b27bebb62d93"
+  },
+  "binance-futures/trades/2026/12/01/BTCUSDT.csv.gz": {
+    "bytes": 42444507,
+    "sha256": "0b2fd163dc60f06a32d7fe300d18612bcd27bd599ef76b4702effbe638b44824"
+  },
+  "bybit/derivative_ticker/2026/12/01/BTCUSDT.csv.gz": {
+    "bytes": 3702804,
+    "sha256": "93b2c75380c47177c8811a55b7b534c1023fe5062dde57ab29efebf246717c91"
+  },
+  "bybit/quotes/2026/12/01/BTCUSDT.csv.gz": {
+    "bytes": 25235108,
+    "sha256": "c8a37d9591a059bcf00a78c79f30517686e12ace09f9a2a735a90af51b442dff"
+  },
+  "bybit/trades/2026/12/01/BTCUSDT.csv.gz": {
+    "bytes": 63605643,
+    "sha256": "d8313be4ff005bb10dddc449d0a983952bca88ff35743995af58096d2357b09c"
+  }
+}

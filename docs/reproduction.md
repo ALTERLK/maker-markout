@@ -1,0 +1,92 @@
+# Reproduction guide
+
+## 1. Audit the published evidence
+
+From the repository root, use Python 3.12. The standard library is enough for these two commands.
+
+```bash
+python verify.py
+python figures.py --check
+```
+
+The first checks the input manifest against per-file digests recorded during ingestion, source row counts, training boundaries, venue pairing, execution counts, decile totals, matched differences, fees and cash reconciliation. The second rebuilds the charts in memory and compares them to the checked-in files. Neither command reads individual ticks.
+
+A full rerun is necessary to validate the upstream data itself and recover pooled ranking statistics from individual predictions. Pooled ROC AUC cannot be reconstructed by averaging the 48 venue-day AUCs.
+
+## 2. Build the research environment
+
+The reference run used CPython 3.12 on Windows x64, four OpenMP threads for training and a single BLAS thread. CI runs the offline checks on Linux. Use a 64-bit environment and a Rust 1.91.1 toolchain with Cargo, rustfmt and Clippy. Neither Rust executable depends on external crates.
+
+```bash
+python -m venv .venv
+# Linux and macOS
+source .venv/bin/activate
+# On Windows PowerShell, use .\.venv\Scripts\Activate.ps1 instead
+python -m pip install --only-binary=:all: -r requirements.txt
+cargo fmt --all --check
+cargo clippy --offline --locked --all-targets -- -D warnings
+cargo test --offline --locked
+cargo build --release --offline --locked
+python -m unittest discover -s tests -v
+python verify.py --bootstrap
+```
+
+The bootstrap option recomputes the main paired-date intervals using the [venue-day totals](../evidence/venue_days.json). Tests use synthetic inputs. They cover clock ties, future perturbations, stale data, position limits, cash flows, fold integrity, reference matching, stream parsing and numeric inference.
+
+## 3. Reproduce the historical sample
+
+Allow approximately 12 GB of free working space. The primary download is 4.19 GB compressed, plus 169 MB for the extra day. Python reads one venue-day at a time and holds training examples in memory. Run from the repository root in the active environment.
+
+```bash
+python acquire.py --jobs 3
+python panel.py
+python walk.py --threads 4
+python evaluate.py
+python acquire.py --holdout --jobs 2
+python risk.py --threads 4
+python verify.py --cache local --bootstrap
+```
+
+All historical and stream commands accept `--cache PATH`. Use the same directory throughout. The default is `local/`, which Git ignores. If a download fails, run the acquisition command again. It hashes previously downloaded files and refuses to mix data vintages. Use `panel.py --resume` only with the same code and files. To test ingestion on a single paired day, pass `--day 2023-12-01` to both `acquire.py` and `panel.py`. Training requires the entire primary sample.
+
+[Public first-day files](https://docs.tardis.dev/downloadable-csv-files) are fetched directly from Tardis.dev. The [primary manifest](../evidence/inputs.json) and [additional manifest](../evidence/holdout_inputs.json) pin their relative paths, sizes and SHA-256 fingerprints. If a provider revises an archive, investigate the change before comparing estimates. Check the [data terms](https://docs.tardis.dev/legal/terms-of-service) before using or distributing any market data.
+
+The original run and a repeat on the same host produced identical main summaries, daily aggregates and six exported model files. A second run of the supplementary analysis also reproduced its JSON. Parallel training, library builds or hardware can introduce small floating-point differences on other systems.
+
+## 4. Trace a decision
+
+| Stage | Implementation | Boundary |
+| --- | --- | --- |
+| Ingest | [acquire.py](../acquire.py), [features.py](../features.py) | Read selected columns, audit irregular timestamps, keep strictly observable features |
+| Replay | [panel.py](../panel.py), [rust/main.rs](../rust/main.rs) | Exchange-time execution and five-second label creation, separate from features |
+| Estimate | [walk.py](../walk.py), [bridge.py](../bridge.py) | Expanding training dates, venue thresholds and binary tree export |
+| Infer | [rust/score.rs](../rust/score.rs) | Stream numeric feature rows and return probabilities for both sides |
+| Account | [ledger.py](../ledger.py), [evaluate.py](../evaluate.py) | Reserve inventory before each fill, reconcile gross and net cash, resample paired dates |
+| Challenge | [risk.py](../risk.py) | Tail model, volatility control and independent December check |
+| Observe | [streams.py](../streams.py), [shadow.py](../shadow.py) | Public feeds only, no order messages or exchange credentials |
+
+Prices enter the matcher as integer micro-USDT, quantities as hundred-millionths of BTC and timestamps as UTC microseconds. Positive trade quantity denotes a buy aggressor. The four outputs per side represent 100 ms, 25 ms, 250 ms and the queue variant. A positive output is the exchange fill timestamp. Zero denotes unfilled, −1 post-only rejection and −2 a missing or stale quote.
+
+The binary model stores a numeric baseline and the fitted nodes of each tree. The Python exporter depends on the pinned scikit-learn tree layout. The Rust reader checks dimensions, child offsets and finite values. It consumes little-endian 32-bit feature rows and returns 64-bit probabilities. A difference above 1e−12 or any threshold disagreement stops the historical run.
+
+## 5. Run the optional feed check
+
+After the six historical fits, use the same cache with access to the public Binance and Bybit streams.
+
+```bash
+python shadow.py --seconds 600
+```
+
+The script allows ten seconds to connect and a full minute to populate the feature windows. It evaluates both sides on both venues at one-second UTC boundaries, using the frozen sixth-fold **1 bp** model. Three connections carry the Binance order book, Binance aggregate trades and mark updates, and Bybit book, trade and ticker updates. See the official [Binance stream reference](https://developers.binance.com/docs/derivatives/usds-margined-futures/websocket-market-streams), [Bybit connection guide](https://bybit-exchange.github.io/docs/v5/ws/connect), [order book](https://bybit-exchange.github.io/docs/v5/websocket/public/orderbook) and [ticker definitions](https://bybit-exchange.github.io/docs/v5/websocket/public/ticker).
+
+The guard suppresses decisions on a disconnected input, during re-warmup, when quotes are over two seconds old, when the most recent trade is over 30 seconds old, when ticker updates are over ten seconds old or when the local decision exceeds 100 ms. A reconnect resets the affected buffers. Only aggregate diagnostics go to `local/shadow.json`. Scheduled-to-ready times exclude order routing, acknowledgements and settlement. This is a live feed check, so the counts will vary.
+
+## Evidence map
+
+- [coverage.json](../evidence/coverage.json) reports file digests, excluded records, clock reversals and simulated match counts.
+- [venue_days.json](../evidence/venue_days.json) records one aggregate observation per held-out venue and date, with model diagnostics, inventory and P&L for each scenario.
+- [summary.json](../evidence/summary.json) reports primary folds, comparisons, confidence intervals and execution sensitivity.
+- [risk.json](../evidence/risk.json) keeps the exploratory tail models and extra date separate.
+- [shadow.json](../evidence/shadow.json) records the original read-only timing check.
+
+No source observation, account identifier, fitted model, individual forecast or order history is required for the standalone audit.

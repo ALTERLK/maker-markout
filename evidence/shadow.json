@@ -1,0 +1,36 @@
+{
+  "connection_errors": {},
+  "deadline_ms": 100,
+  "events_including_warmup": {
+    "binance-futures/derivative_ticker": 666,
+    "binance-futures/quotes": 6483,
+    "binance-futures/trades": 12335,
+    "bybit/derivative_ticker": 6571,
+    "bybit/quotes": 36229,
+    "bybit/trades": 17783
+  },
+  "first_utc": "2026-12-21T15:54:23+00:00",
+  "from_cutoff_ms": {
+    "p100": 34.35,
+    "p50": 9.774,
+    "p95": 18.751,
+    "p99": 24.728
+  },
+  "last_utc": "2026-12-21T16:04:22+00:00",
+  "model_sha256": "62fe9847e7a917d9f98b44af343d96f5e0cb307731a90f0eeded200bd3e79254",
+  "on_time_ticks": 597,
+  "processing_ms": {
+    "p100": 31.382,
+    "p50": 8.82,
+    "p95": 16.529,
+    "p99": 21.947
+  },
+  "scheduled_ticks": 600,
+  "scored_ticks": 597,
+  "scores_per_tick": 4,
+  "sides_filtered_on_time": 925,
+  "suppressed": {
+    "stale_quotes": 3
+  },
+  "training_through": "2026-07-01"
+}

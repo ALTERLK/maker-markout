@@ -1,0 +1,153 @@
+"""Draw the research figures directly from the aggregate JSON, without plotting dependencies."""
+
+from __future__ import annotations
+
+import argparse
+from datetime import date
+from html import escape
+from statistics import mean
+
+from verify import EVIDENCE, read
+
+INK, SUB, TEAL, SLATE, RULE, GOLD = "#112D44", "#445E73", "#007969", "#537693", "#DDE6EA", "#AD501E"
+
+
+class Plot:
+    def __init__(self, title, height):
+        self.items = [
+            f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="{height}" viewBox="0 0 1200 {height}" role="img">',
+            f"<title>{escape(title)}</title>",
+            '<rect width="100%" height="100%" fill="#ffffff"/>',
+            '<g font-family="Arial, Helvetica, sans-serif" font-variant-numeric="tabular-nums">',
+        ]
+
+    def text(self, x, y, label, size=18, fill=SUB, anchor="start", bold=False):
+        weight = "700" if bold else "400"
+        self.items.append(
+            f'<text x="{x:.1f}" y="{y:.1f}" font-size="{size}" fill="{fill}" '
+            f'text-anchor="{anchor}" font-weight="{weight}">{escape(str(label))}</text>'
+        )
+
+    def line(self, x, y, xx, yy, color=RULE, width=1.5):
+        self.items.append(
+            f'<line x1="{x:.2f}" y1="{y:.2f}" x2="{xx:.2f}" y2="{yy:.2f}" '
+            f'stroke="{color}" stroke-width="{width}"/>'
+        )
+
+    def dot(self, x, y, r, fill, stroke="none"):
+        self.items.append(
+            f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{r}" fill="{fill}" stroke="{stroke}" stroke-width="3"/>'
+        )
+
+    def finish(self):
+        return "\n".join(self.items + ["</g>", "</svg>", ""])
+
+
+def tails():
+    study = read(EVIDENCE, "risk")["exploratory"]
+    fig = Plot("Five-second losses of at least five basis points, conditional on a simulated fill", 474)
+    fig.text(30, 42, "Which fills face the largest losses?", 27, INK, bold=True)
+    fig.text(30, 75, "Observed event rate by predicted risk decile", 20)
+    fig.text(624, 42, "Does the model beat volatility alone?", 27, INK, bold=True)
+    fig.text(624, 75, "Mean venue-day ROC AUC, by test window", 20)
+    fig.line(593, 24, 593, 421)
+    for pct in (0, 5, 10, 15):
+        y = 346 - pct * 15
+        fig.text(78, y + 6, f"{pct}%", 18, SUB, "end")
+        fig.line(88, y, 561, y)
+    for j, row in enumerate(study["deciles"]):
+        x, rate = 113 + j * 47, row["observed"]
+        y = 346 - 1500 * rate
+        fig.line(x, 346, x, y, TEAL if j in (0, 9) else "#79B6AD", 31)
+        fig.text(x, 374, j + 1, 18, SUB, "middle")
+        if j in (0, 9):
+            fig.text(x, y - 12 if j == 0 else 109, f"{rate:.2%}", 19, INK, "middle", True)
+    fig.text(90, 411, "Lowest risk", 18, TEAL, bold=True)
+    fig.text(562, 411, "Highest risk", 18, TEAL, "end", True)
+
+    def position(auc):
+        return 805 + (auc - 0.62) * 1940
+
+    for ref in (0.62, 0.66, 0.70, 0.74, 0.78):
+        x = position(ref)
+        fig.line(x, 104, x, 346)
+        fig.text(x, 374, f"{ref:.2f}", 18, SUB, "middle")
+    for i in range(6):
+        group = study["venue_days"][8 * i : 8 * (i + 1)]
+        d0, d1 = (date.fromisoformat(group[n]["day"]) for n in (0, -1))
+        span = d0.strftime("%b ’%y") + " – " + d1.strftime("%b ’%y")
+        a, b = [mean(r["metrics"][m]["auc"] for r in group) for m in ("volatility", "full")]
+        y = 124 + i * 41
+        fig.text(624, y + 6, span, 18)
+        fig.line(position(a), y, position(b), y, "#9BBDBF", 4)
+        fig.dot(position(a), y, 6, "#fff", SLATE)
+        fig.dot(position(b), y, 7, TEAL)
+        fig.text(1172, y + 6, f"{b:.3f}", 18, INK, "end", True)
+    fig.dot(721, 405, 6, "#fff", SLATE)
+    fig.text(738, 411, "Volatility control", 18)
+    fig.dot(941, 405, 7, TEAL)
+    fig.text(958, 411, "Two-venue model", 18, TEAL, bold=True)
+    fig.line(30, 434, 1170, 434)
+    fig.text(
+        30,
+        461,
+        f"BTCUSDT perpetuals   /   24 test dates   /   {study['fills']:,} simulated fills   /   "
+        f"{study['events']:,} losses of 5 bp or more after five seconds",
+        17,
+    )
+    return fig.finish()
+
+
+def economics():
+    s = read(EVIDENCE, "summary")["scenarios"]
+    fig = Plot("Quote filtering, matched adverse-fill rates and inventory-adjusted economics", 409)
+    fig.text(30, 42, "Fewer adverse fills, little change in net P&L per unit traded", 28, INK, bold=True)
+    fig.text(
+        30,
+        80,
+        "Adverse means a loss of at least 1 bp at five seconds. Net results include a 1 bp maker fee.",
+        19,
+    )
+    fig.line(30, 105, 1170, 105)
+    fig.text(30, 139, "Execution rule", 19, INK, bold=True)
+    fig.text(310, 139, "Matched reduction (pp)", 19, INK, bold=True)
+    fig.text(712, 139, "Passive (bp)", 19, INK, bold=True)
+    fig.text(938, 139, "Filtered (bp)", 19, INK, bold=True)
+    for i, pair in enumerate(
+        (
+            ("base", "100 ms · through"),
+            ("fast", "25 ms · through"),
+            ("slow", "250 ms · through"),
+            ("queue", "100 ms · queue"),
+        )
+    ):
+        key, title = pair
+        left, right = s[key]["all"], s[key]["full"]
+        reduction = 100 * (right["matched_rate"] - right["bad_rate"])
+        y = 180 + i * 48
+        fig.line(30, y + 22, 1170, y + 22)
+        fig.text(30, y + 6, title, 20, INK)
+        fig.line(310, y, 310 + reduction * 250, y, TEAL, 13)
+        fig.text(580, y + 6, f"{reduction:.3f}", 20, TEAL, bold=True)
+        fig.text(770, y + 6, f"{left['net_per_turnover_bp']:.3f}", 20, SUB, "middle")
+        fig.text(1000, y + 6, f"{right['net_per_turnover_bp']:.3f}", 20, GOLD, "middle", True)
+    fig.text(
+        30,
+        386,
+        "The matched control fixes labelled fill counts within venue, date, UTC hour and side. P&L includes the inventory cap.",
+        17,
+    )
+    return fig.finish()
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true")
+    options = parser.parse_args()
+    for name, content in (("tail-risk", tails()), ("execution", economics())):
+        path = EVIDENCE.parent / "docs" / (name + ".svg")
+        if options.check:
+            if path.read_text(encoding="utf8") != content:
+                raise SystemExit(f"Outdated figure {path.name}")
+        else:
+            path.write_text(content, encoding="utf8", newline="\n")

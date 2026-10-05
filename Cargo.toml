@@ -1,0 +1,20 @@
+[package]
+name = "maker-markout"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[[bin]]
+name = "match-orders"
+path = "rust/main.rs"
+
+[[bin]]
+name = "score-quotes"
+path = "rust/score.rs"
+
+[profile.test]
+codegen-units = 1
+
+[profile.release]
+codegen-units = 1
+overflow-checks = true

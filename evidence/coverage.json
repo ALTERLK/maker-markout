@@ -1,0 +1,4826 @@
+[
+  {
+    "day": "2023-12-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 46533.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 109355,
+      "sha256": "d61a3dfdcbf66d60f77f4c777cda9bbc414887ef04aeddaae59101e42f858f63"
+    },
+    "eligible": 172656,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 19408,
+        "labelled": 19407,
+        "post_only_reject": 6644,
+        "stale": 4,
+        "unfilled": 146604
+      },
+      "fast": {
+        "filled": 22173,
+        "labelled": 22172,
+        "post_only_reject": 2368,
+        "stale": 4,
+        "unfilled": 148115
+      },
+      "queue": {
+        "filled": 21134,
+        "labelled": 21133,
+        "post_only_reject": 6644,
+        "stale": 4,
+        "unfilled": 144878
+      },
+      "slow": {
+        "filled": 17289,
+        "labelled": 17288,
+        "post_only_reject": 11585,
+        "stale": 6,
+        "unfilled": 143780
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3777.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1260926,
+      "sha256": "1c26deddfa3eca2e3c0194953dbe7860c0a06ed5699aca853d4368a53f079f65"
+    },
+    "stale_equity_marks": 2,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 8420.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 3053861,
+      "sha256": "c47a3cff99d6d98d3929bf4b6c95d0ba7b3f3c1f6a56d13cba6b61a7bb186eac"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2023-12-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 1,
+      "excluded": 0,
+      "median_receipt_gap_us": 37679.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 157640,
+      "sha256": "27889f06ff8e0e25557cb44bed784dd04cb9f2caf9221b063aa99137b3bd1c42"
+    },
+    "eligible": 172652,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 15685,
+        "labelled": 15685,
+        "post_only_reject": 6209,
+        "stale": 10,
+        "unfilled": 150756
+      },
+      "fast": {
+        "filled": 17314,
+        "labelled": 17314,
+        "post_only_reject": 3087,
+        "stale": 10,
+        "unfilled": 152249
+      },
+      "queue": {
+        "filled": 16580,
+        "labelled": 16580,
+        "post_only_reject": 6209,
+        "stale": 10,
+        "unfilled": 149861
+      },
+      "slow": {
+        "filled": 13852,
+        "labelled": 13852,
+        "post_only_reject": 10824,
+        "stale": 10,
+        "unfilled": 147974
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 1,
+      "excluded": 0,
+      "median_receipt_gap_us": 37522.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1645114,
+      "sha256": "313501ebc84bd475b6cbdb40935c6e2fb0b21a82db9c606dc44dbc31988b2485"
+    },
+    "stale_equity_marks": 4,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 39738.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1107201,
+      "sha256": "2ae4e1df5e9f4c2a4b364e42acc0212fe8fdcd5ac38e81a23c34815ca9e8c83a"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2024-01-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 32192.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 107023,
+      "sha256": "1573e6463a22dccb005039bce3ba3cce2ef57541ec41f93b9140e2d8c3488cc9"
+    },
+    "eligible": 172660,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 15824,
+        "labelled": 15824,
+        "post_only_reject": 5490,
+        "stale": 2,
+        "unfilled": 151344
+      },
+      "fast": {
+        "filled": 18206,
+        "labelled": 18206,
+        "post_only_reject": 1865,
+        "stale": 0,
+        "unfilled": 152589
+      },
+      "queue": {
+        "filled": 16811,
+        "labelled": 16811,
+        "post_only_reject": 5490,
+        "stale": 2,
+        "unfilled": 150357
+      },
+      "slow": {
+        "filled": 14203,
+        "labelled": 14203,
+        "post_only_reject": 9505,
+        "stale": 2,
+        "unfilled": 148950
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3289.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1122446,
+      "sha256": "bc0c632b31ba5d6f1486e4e2ff88e508fb75ddf80137b4f0752a8af54529124d"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 4457.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 2197331,
+      "sha256": "8387c9d605f986bb6bde754735f5f9c2440ec76908f0d143af1b9282cefe981a"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2024-01-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 37921.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 119591,
+      "sha256": "80e5658ea627e87bb372ca80bd0c9f424184b9582b6a551f35b0ce59ede4fffa"
+    },
+    "eligible": 172646,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 11831,
+        "labelled": 11831,
+        "post_only_reject": 4623,
+        "stale": 18,
+        "unfilled": 156188
+      },
+      "fast": {
+        "filled": 12932,
+        "labelled": 12932,
+        "post_only_reject": 2241,
+        "stale": 14,
+        "unfilled": 157473
+      },
+      "queue": {
+        "filled": 12400,
+        "labelled": 12400,
+        "post_only_reject": 4623,
+        "stale": 18,
+        "unfilled": 155619
+      },
+      "slow": {
+        "filled": 10924,
+        "labelled": 10924,
+        "post_only_reject": 7840,
+        "stale": 20,
+        "unfilled": 153876
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 37302.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1171244,
+      "sha256": "3886e12c25648111af8079db0bff20f8ad154f31109b9efe5d35e2a1721f4553"
+    },
+    "stale_equity_marks": 7,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 39494.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 849355,
+      "sha256": "d29290a8cf1e219e0e3fa89e62150229047d9caebad4c9fd5512f196400bf8e1"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2024-02-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 38227.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 110138,
+      "sha256": "1b063321a7d944796a9122a993fd5c82325b75db4fa212011ad791656fe4c52d"
+    },
+    "eligible": 172658,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 21702,
+        "labelled": 21701,
+        "post_only_reject": 7656,
+        "stale": 2,
+        "unfilled": 143300
+      },
+      "fast": {
+        "filled": 25173,
+        "labelled": 25172,
+        "post_only_reject": 2562,
+        "stale": 2,
+        "unfilled": 144923
+      },
+      "queue": {
+        "filled": 23123,
+        "labelled": 23122,
+        "post_only_reject": 7656,
+        "stale": 2,
+        "unfilled": 141879
+      },
+      "slow": {
+        "filled": 18947,
+        "labelled": 18946,
+        "post_only_reject": 13424,
+        "stale": 4,
+        "unfilled": 140285
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 2657.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1212587,
+      "sha256": "f4a367aa29da77b9a222403cfc5299a850c028835fd22a6ac380691be6c4c3fa"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 4355.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 3366626,
+      "sha256": "52cc6509702087d39e46964e789d4a904e832896103c9c24c0670d0a56acb86c"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2024-02-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 2,
+      "excluded": 0,
+      "median_receipt_gap_us": 38035.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 154725,
+      "sha256": "b858d57e506f3a1bb733b78a7d12b2f87cf2051dfa683410e50e44df27c6d1fe"
+    },
+    "eligible": 172660,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 17141,
+        "labelled": 17141,
+        "post_only_reject": 6187,
+        "stale": 0,
+        "unfilled": 149332
+      },
+      "fast": {
+        "filled": 18108,
+        "labelled": 18108,
+        "post_only_reject": 3689,
+        "stale": 0,
+        "unfilled": 150863
+      },
+      "queue": {
+        "filled": 18026,
+        "labelled": 18026,
+        "post_only_reject": 6187,
+        "stale": 0,
+        "unfilled": 148447
+      },
+      "slow": {
+        "filled": 15023,
+        "labelled": 15023,
+        "post_only_reject": 11295,
+        "stale": 0,
+        "unfilled": 146342
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 1,
+      "excluded": 0,
+      "median_receipt_gap_us": 37389.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1394442,
+      "sha256": "8f7b05143bb38b05ae711c977ed93f1f9e4b7ad810ef54ce6836d475ad890bc7"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 45002.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1146839,
+      "sha256": "77240dcc1196864b37122829b54f9f760ce8ca895d76dabbbb8042238ba0f927"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2024-03-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 1,
+      "median_receipt_gap_us": 63344.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 114142,
+      "sha256": "d0a4c48b01fcde7a082fa2dcc428662a621ec7d9aa859bfc123b6c5ec94fe10b"
+    },
+    "eligible": 172654,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 26578,
+        "labelled": 26578,
+        "post_only_reject": 10578,
+        "stale": 6,
+        "unfilled": 135498
+      },
+      "fast": {
+        "filled": 31354,
+        "labelled": 31354,
+        "post_only_reject": 3830,
+        "stale": 6,
+        "unfilled": 137470
+      },
+      "queue": {
+        "filled": 28364,
+        "labelled": 28364,
+        "post_only_reject": 10578,
+        "stale": 6,
+        "unfilled": 133712
+      },
+      "slow": {
+        "filled": 22977,
+        "labelled": 22977,
+        "post_only_reject": 17919,
+        "stale": 6,
+        "unfilled": 131758
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 4147.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1368986,
+      "sha256": "c27ecf806846620603cd0ef6f9698f35cc8f5445ab8b0f00937ee12816c0274c"
+    },
+    "stale_equity_marks": 1,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 6238.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 4242506,
+      "sha256": "5ace8214ca1ad04e8247f34021adaa43e8b70340c701977fb97bf2af5bdbe4a3"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2024-03-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 5,
+      "excluded": 0,
+      "median_receipt_gap_us": 39301.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 189912,
+      "sha256": "49fc3505fd75d9a4098d72eceb899d386dd1cc4148e4bd357d3214a22a4ee8be"
+    },
+    "eligible": 172660,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 21745,
+        "labelled": 21745,
+        "post_only_reject": 9268,
+        "stale": 0,
+        "unfilled": 141647
+      },
+      "fast": {
+        "filled": 23200,
+        "labelled": 23200,
+        "post_only_reject": 5838,
+        "stale": 0,
+        "unfilled": 143622
+      },
+      "queue": {
+        "filled": 22924,
+        "labelled": 22924,
+        "post_only_reject": 9268,
+        "stale": 0,
+        "unfilled": 140468
+      },
+      "slow": {
+        "filled": 18585,
+        "labelled": 18585,
+        "post_only_reject": 16229,
+        "stale": 0,
+        "unfilled": 137846
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 5,
+      "excluded": 0,
+      "median_receipt_gap_us": 37813.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1626574,
+      "sha256": "e9abd2e8621450abe42bda3e1df1ce4a4518bdb4f8c052596ecebd2e4a243fd0"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 40463.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1330148,
+      "sha256": "51e16f56271c6cba43a2c59a03c66e03ce34d6b332be7e166e314e23febcae58"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2024-04-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 37310.5,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 112276,
+      "sha256": "de4a62760609c6fd5ac59302e9895863ca4e8e4681868624552375e6ae0f6fa8"
+    },
+    "eligible": 172660,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 24259,
+        "labelled": 24259,
+        "post_only_reject": 9586,
+        "stale": 0,
+        "unfilled": 138815
+      },
+      "fast": {
+        "filled": 28455,
+        "labelled": 28455,
+        "post_only_reject": 3681,
+        "stale": 0,
+        "unfilled": 140524
+      },
+      "queue": {
+        "filled": 25948,
+        "labelled": 25948,
+        "post_only_reject": 9586,
+        "stale": 0,
+        "unfilled": 137126
+      },
+      "slow": {
+        "filled": 20870,
+        "labelled": 20870,
+        "post_only_reject": 16274,
+        "stale": 0,
+        "unfilled": 135516
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 2993.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1300451,
+      "sha256": "cdface04d6345d3203bb98c0f5ab6e9fedea905f63a54c413692105ad7a41088"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 8194.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 3855192,
+      "sha256": "c6d5704d9ea9f8c770f478e7122629591fdfbf02b6311aed6fdf30482563cb82"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2024-04-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 3,
+      "excluded": 0,
+      "median_receipt_gap_us": 37390.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 168479,
+      "sha256": "4d516be512b8e64bdd3d2db5cf3d904e90932429468d6cc01123db0ab91e1f84"
+    },
+    "eligible": 171760,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 17584,
+        "labelled": 17582,
+        "post_only_reject": 7843,
+        "stale": 902,
+        "unfilled": 146331
+      },
+      "fast": {
+        "filled": 19649,
+        "labelled": 19647,
+        "post_only_reject": 4071,
+        "stale": 902,
+        "unfilled": 148038
+      },
+      "queue": {
+        "filled": 18649,
+        "labelled": 18646,
+        "post_only_reject": 7843,
+        "stale": 902,
+        "unfilled": 145266
+      },
+      "slow": {
+        "filled": 15130,
+        "labelled": 15129,
+        "post_only_reject": 13362,
+        "stale": 902,
+        "unfilled": 143266
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 11,
+      "excluded": 0,
+      "median_receipt_gap_us": 36758.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1657321,
+      "sha256": "1760c877666322686b3e31fb54cfa304b24dbae9657427d6a9673c893046ad8c"
+    },
+    "stale_equity_marks": 445,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 39678.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1462196,
+      "sha256": "f6e5a0810385999f65632e95953fa956336cce37176076eb660ddbb2c06612c8"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2024-05-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 1,
+      "median_receipt_gap_us": 40254.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 130232,
+      "sha256": "26c3926f96f99fb5dca90c92c50da0d6f80fcd9f4e61e0ff4e71eb8925cefb7f"
+    },
+    "eligible": 172654,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 40699,
+        "labelled": 40697,
+        "post_only_reject": 20599,
+        "stale": 8,
+        "unfilled": 111354
+      },
+      "fast": {
+        "filled": 49705,
+        "labelled": 49702,
+        "post_only_reject": 9274,
+        "stale": 8,
+        "unfilled": 113673
+      },
+      "queue": {
+        "filled": 43275,
+        "labelled": 43273,
+        "post_only_reject": 20599,
+        "stale": 8,
+        "unfilled": 108778
+      },
+      "slow": {
+        "filled": 33361,
+        "labelled": 33359,
+        "post_only_reject": 31731,
+        "stale": 8,
+        "unfilled": 107560
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 4430.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1441655,
+      "sha256": "1a47b06a81ddfdeefd4b6198208078ab9228305002a0302d660564399163e03c"
+    },
+    "stale_equity_marks": 1,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 14177.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 7263024,
+      "sha256": "dc1b4192723868c0a5b89b2bef83deb0a620424c197c30fb9aeaecd629b734ed"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2024-05-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 3,
+      "excluded": 0,
+      "median_receipt_gap_us": 44300.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 267739,
+      "sha256": "df7428a097cc3d762f8b24070e84b1c7af0c84d4647ea0d087a261036d640b1e"
+    },
+    "eligible": 172638,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 31916,
+        "labelled": 31914,
+        "post_only_reject": 18806,
+        "stale": 22,
+        "unfilled": 121916
+      },
+      "fast": {
+        "filled": 35449,
+        "labelled": 35447,
+        "post_only_reject": 12783,
+        "stale": 22,
+        "unfilled": 124406
+      },
+      "queue": {
+        "filled": 33316,
+        "labelled": 33314,
+        "post_only_reject": 18806,
+        "stale": 22,
+        "unfilled": 120516
+      },
+      "slow": {
+        "filled": 25393,
+        "labelled": 25391,
+        "post_only_reject": 29372,
+        "stale": 22,
+        "unfilled": 117873
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 2,
+      "excluded": 0,
+      "median_receipt_gap_us": 43857.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 2345061,
+      "sha256": "9a6d6810307e930c850e589fa81e2232395825cb119c0abc1b096420badf5d48"
+    },
+    "stale_equity_marks": 7,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 46323.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 2712788,
+      "sha256": "ffcbb030d996582e506b687443276c7613e2521a3be50b1b0b19c6bc95054d76"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2024-06-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 89010.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 114288,
+      "sha256": "b847e9518c94f7fe77e9360cfdae2230fabe52e7eeb4f9ac5f965fea97fa0edd"
+    },
+    "eligible": 172660,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 6124,
+        "labelled": 6124,
+        "post_only_reject": 1617,
+        "stale": 0,
+        "unfilled": 164919
+      },
+      "fast": {
+        "filled": 6633,
+        "labelled": 6633,
+        "post_only_reject": 559,
+        "stale": 0,
+        "unfilled": 165468
+      },
+      "queue": {
+        "filled": 6504,
+        "labelled": 6504,
+        "post_only_reject": 1617,
+        "stale": 0,
+        "unfilled": 164539
+      },
+      "slow": {
+        "filled": 5541,
+        "labelled": 5541,
+        "post_only_reject": 3261,
+        "stale": 0,
+        "unfilled": 163858
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 9035.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1068716,
+      "sha256": "fe2860ed31af7cbdd644996dd14534ec2671d6844e8860307e61855ca8f3062c"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 9807.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 851468,
+      "sha256": "e06e6902673882789246f2bd3931b46e6027f88030d298ebc922ac6381fc2687"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2024-06-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 37481.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 74231,
+      "sha256": "e44766a1e945744881d6115d1f44c0da3fa67fd105ed463bc7f9adf3a7102182"
+    },
+    "eligible": 172628,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 4540,
+        "labelled": 4540,
+        "post_only_reject": 1393,
+        "stale": 34,
+        "unfilled": 166693
+      },
+      "fast": {
+        "filled": 4768,
+        "labelled": 4768,
+        "post_only_reject": 701,
+        "stale": 32,
+        "unfilled": 167159
+      },
+      "queue": {
+        "filled": 4666,
+        "labelled": 4666,
+        "post_only_reject": 1393,
+        "stale": 34,
+        "unfilled": 166567
+      },
+      "slow": {
+        "filled": 4239,
+        "labelled": 4239,
+        "post_only_reject": 2542,
+        "stale": 44,
+        "unfilled": 165835
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 1,
+      "excluded": 0,
+      "median_receipt_gap_us": 36574.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 829015,
+      "sha256": "709c9a582e022c466e638c62a576f93c8fa2b786f0b6018fd264e478b5a54020"
+    },
+    "stale_equity_marks": 16,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 39708.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 337439,
+      "sha256": "1812cbb32cc6c7b55adb8b54a3cc3288cbe4d44780f94ed35264becc18d01ecd"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2024-07-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 42401.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 123112,
+      "sha256": "3df826c09dbf7a1a29065a2757b3a7a529c15debf224bad5302e248b1eb384e6"
+    },
+    "eligible": 172658,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 18243,
+        "labelled": 18242,
+        "post_only_reject": 5628,
+        "stale": 2,
+        "unfilled": 148787
+      },
+      "fast": {
+        "filled": 20687,
+        "labelled": 20686,
+        "post_only_reject": 1683,
+        "stale": 2,
+        "unfilled": 150288
+      },
+      "queue": {
+        "filled": 19121,
+        "labelled": 19120,
+        "post_only_reject": 5628,
+        "stale": 2,
+        "unfilled": 147909
+      },
+      "slow": {
+        "filled": 16253,
+        "labelled": 16253,
+        "post_only_reject": 10421,
+        "stale": 2,
+        "unfilled": 145984
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 2760.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1205249,
+      "sha256": "6f55f511d0a9a15fa0f44c24b79fd319e461c0516ea01c82582559ca16637739"
+    },
+    "stale_equity_marks": 1,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3785.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 2206156,
+      "sha256": "58f06d337fae55be7fa1019ca4f62383ea2381bf69bc7a7e58497d96e34a0d0c"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2024-07-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 1,
+      "excluded": 0,
+      "median_receipt_gap_us": 37597.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 128689,
+      "sha256": "96a8fd8a1992a5dafa29eeabafbfd77eecd70f961b8298e0534085783c5654d0"
+    },
+    "eligible": 172660,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 12970,
+        "labelled": 12970,
+        "post_only_reject": 5484,
+        "stale": 0,
+        "unfilled": 154206
+      },
+      "fast": {
+        "filled": 14206,
+        "labelled": 14206,
+        "post_only_reject": 2761,
+        "stale": 0,
+        "unfilled": 155693
+      },
+      "queue": {
+        "filled": 13660,
+        "labelled": 13660,
+        "post_only_reject": 5484,
+        "stale": 0,
+        "unfilled": 153516
+      },
+      "slow": {
+        "filled": 11737,
+        "labelled": 11737,
+        "post_only_reject": 9237,
+        "stale": 0,
+        "unfilled": 151686
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 2,
+      "excluded": 0,
+      "median_receipt_gap_us": 36846.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1213113,
+      "sha256": "90a1102dfc59ceec3096d7a03d04d1b12ddba30e173cf6b970bfe55bd7ff215e"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 44789.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 909309,
+      "sha256": "0dc5b881a78c2b00b120d011e355fa80a89ecd77d3a502bba1acfbb71660fad1"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2024-08-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 31435.5,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 127686,
+      "sha256": "8f5d90c23f603af2e8b6f084401f8d0196abb8a43e65178a67249dc7cc22ce19"
+    },
+    "eligible": 172660,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 30266,
+        "labelled": 30266,
+        "post_only_reject": 11171,
+        "stale": 0,
+        "unfilled": 131223
+      },
+      "fast": {
+        "filled": 35494,
+        "labelled": 35494,
+        "post_only_reject": 3711,
+        "stale": 0,
+        "unfilled": 133455
+      },
+      "queue": {
+        "filled": 31925,
+        "labelled": 31925,
+        "post_only_reject": 11171,
+        "stale": 0,
+        "unfilled": 129564
+      },
+      "slow": {
+        "filled": 25522,
+        "labelled": 25522,
+        "post_only_reject": 19767,
+        "stale": 0,
+        "unfilled": 127371
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3688.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1402697,
+      "sha256": "596afb802ae0d172a73fb28f3bfd274c6f12b9baba7b9e33ea74135301537785"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 4947.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 4147749,
+      "sha256": "4ab6ac6462f3b4e20a87f2634958b73d92e95d08aeb1e97f034428b06354bd3d"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2024-08-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 4,
+      "excluded": 0,
+      "median_receipt_gap_us": 44038.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 209849,
+      "sha256": "7e7dd5a603e2e8571e3ac9a7536f5282728ad72e28d4e5df592dea82a3ce5bb3"
+    },
+    "eligible": 172640,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 22143,
+        "labelled": 22143,
+        "post_only_reject": 11250,
+        "stale": 20,
+        "unfilled": 139247
+      },
+      "fast": {
+        "filled": 24688,
+        "labelled": 24688,
+        "post_only_reject": 6723,
+        "stale": 20,
+        "unfilled": 141229
+      },
+      "queue": {
+        "filled": 23057,
+        "labelled": 23057,
+        "post_only_reject": 11250,
+        "stale": 20,
+        "unfilled": 138333
+      },
+      "slow": {
+        "filled": 19278,
+        "labelled": 19277,
+        "post_only_reject": 17623,
+        "stale": 22,
+        "unfilled": 135737
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 7,
+      "excluded": 0,
+      "median_receipt_gap_us": 43746.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 2127232,
+      "sha256": "8aa898edd6b50e49c0b9e4e3267edce358067159850ab38d923ffc50d0cbb077"
+    },
+    "stale_equity_marks": 9,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 52117.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1746471,
+      "sha256": "960841c69625ce67223d7f9c99e3e36a7aacae0a307b379c8e3018623f1d9814"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2024-09-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 34626.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 127215,
+      "sha256": "58812f8d195107ad52072d4a9da240838342ed76b0f1fbf3d58216f9379f95cf"
+    },
+    "eligible": 172656,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 21944,
+        "labelled": 21942,
+        "post_only_reject": 7790,
+        "stale": 4,
+        "unfilled": 142922
+      },
+      "fast": {
+        "filled": 25683,
+        "labelled": 25681,
+        "post_only_reject": 2358,
+        "stale": 4,
+        "unfilled": 144615
+      },
+      "queue": {
+        "filled": 23292,
+        "labelled": 23290,
+        "post_only_reject": 7790,
+        "stale": 4,
+        "unfilled": 141574
+      },
+      "slow": {
+        "filled": 19105,
+        "labelled": 19104,
+        "post_only_reject": 13596,
+        "stale": 4,
+        "unfilled": 139955
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 2978.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1247997,
+      "sha256": "2a4ae7ac14a0fdbedd1f6af89fd7b9539b17bc52c4d2ca77417a35762fa27a3a"
+    },
+    "stale_equity_marks": 2,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 4360.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 2973388,
+      "sha256": "d704f37d42ebf46b55a8f7dcaf0fea464e0915b333b167ce08811aa179274ed4"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2024-09-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 3,
+      "excluded": 0,
+      "median_receipt_gap_us": 38326.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 159371,
+      "sha256": "8b6ea667c1da9641a7ed824a7fd6060f62e423f3c0feca4d547c28e568c6d5ad"
+    },
+    "eligible": 172648,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 16254,
+        "labelled": 16254,
+        "post_only_reject": 7273,
+        "stale": 14,
+        "unfilled": 149119
+      },
+      "fast": {
+        "filled": 18153,
+        "labelled": 18153,
+        "post_only_reject": 3776,
+        "stale": 12,
+        "unfilled": 150719
+      },
+      "queue": {
+        "filled": 16968,
+        "labelled": 16968,
+        "post_only_reject": 7273,
+        "stale": 14,
+        "unfilled": 148405
+      },
+      "slow": {
+        "filled": 14652,
+        "labelled": 14652,
+        "post_only_reject": 11847,
+        "stale": 18,
+        "unfilled": 146143
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 7,
+      "excluded": 0,
+      "median_receipt_gap_us": 37353.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1296766,
+      "sha256": "b4131af44677ea0dbebbc0f3a07ca294b7e4d35d7fdbe9ae68fb15ab1d5435ca"
+    },
+    "stale_equity_marks": 6,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 42787.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1543962,
+      "sha256": "e23cc8f065b2aab7b4c6b912b31ff7606dbd76b36497235964e906ccdf37143e"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2024-10-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 1,
+      "median_receipt_gap_us": 31907.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 117047,
+      "sha256": "a9bc8c06b2926d77262033aeddedad82353f972a6e8dee4f438fa626f231f039"
+    },
+    "eligible": 172658,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 25746,
+        "labelled": 25746,
+        "post_only_reject": 10559,
+        "stale": 2,
+        "unfilled": 136353
+      },
+      "fast": {
+        "filled": 31059,
+        "labelled": 31059,
+        "post_only_reject": 3606,
+        "stale": 2,
+        "unfilled": 137993
+      },
+      "queue": {
+        "filled": 26855,
+        "labelled": 26855,
+        "post_only_reject": 10559,
+        "stale": 2,
+        "unfilled": 135244
+      },
+      "slow": {
+        "filled": 21371,
+        "labelled": 21371,
+        "post_only_reject": 17944,
+        "stale": 2,
+        "unfilled": 133343
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3595.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1345079,
+      "sha256": "2b5c36a144eebae67b08a844794fe0443b10d649aba999a94ef981612a0d6f08"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 5066.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 5090124,
+      "sha256": "7b59454dbc5f8eac0b88d093b73adb016a7a4493940399a5ecd14d29d2cb3ec4"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2024-10-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 8,
+      "excluded": 0,
+      "median_receipt_gap_us": 37852.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 208072,
+      "sha256": "18799ee04e14f14768a5299856df3068454d0bbbc5a4121921a907db0d42ee84"
+    },
+    "eligible": 172652,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 20340,
+        "labelled": 20340,
+        "post_only_reject": 10692,
+        "stale": 32,
+        "unfilled": 141596
+      },
+      "fast": {
+        "filled": 23061,
+        "labelled": 23061,
+        "post_only_reject": 6410,
+        "stale": 32,
+        "unfilled": 143157
+      },
+      "queue": {
+        "filled": 21090,
+        "labelled": 21090,
+        "post_only_reject": 10692,
+        "stale": 32,
+        "unfilled": 140846
+      },
+      "slow": {
+        "filled": 17724,
+        "labelled": 17724,
+        "post_only_reject": 16114,
+        "stale": 32,
+        "unfilled": 138790
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 13,
+      "excluded": 0,
+      "median_receipt_gap_us": 37341.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 2054971,
+      "sha256": "82647356c25cc81df763881057063e1d337991089c612115e02340fe58384470"
+    },
+    "stale_equity_marks": 12,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 43861.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 2909028,
+      "sha256": "b68b1a681b4bafda566554c94cca5d43988f59567de95ab8ea09a90650203126"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2024-11-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 33924.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 118750,
+      "sha256": "9caad3b83321ed1c7891507a12fc78f87fc56f2d0f0ec43a4f1f878c48ca9f5e"
+    },
+    "eligible": 172656,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 24500,
+        "labelled": 24500,
+        "post_only_reject": 9120,
+        "stale": 6,
+        "unfilled": 139034
+      },
+      "fast": {
+        "filled": 28885,
+        "labelled": 28885,
+        "post_only_reject": 3050,
+        "stale": 4,
+        "unfilled": 140721
+      },
+      "queue": {
+        "filled": 26044,
+        "labelled": 26044,
+        "post_only_reject": 9120,
+        "stale": 6,
+        "unfilled": 137490
+      },
+      "slow": {
+        "filled": 21115,
+        "labelled": 21115,
+        "post_only_reject": 15624,
+        "stale": 6,
+        "unfilled": 135915
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3440.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1344038,
+      "sha256": "24e369cb3c96de3da6bf600400fbabecf9a950dbf76096ef8284e04ad96d4c47"
+    },
+    "stale_equity_marks": 2,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 4553.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 4618172,
+      "sha256": "25f250e32b91518939ffd62caa6573726c69e53ec2880bbea9ad89be757bd026"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2024-11-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 2,
+      "excluded": 0,
+      "median_receipt_gap_us": 37939.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 195912,
+      "sha256": "c0c31e384385b07ae4a9bee42bee14af66f053f3cc3a02972fd452c268abe4a7"
+    },
+    "eligible": 172648,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 21159,
+        "labelled": 21157,
+        "post_only_reject": 9578,
+        "stale": 12,
+        "unfilled": 141911
+      },
+      "fast": {
+        "filled": 23463,
+        "labelled": 23461,
+        "post_only_reject": 5461,
+        "stale": 12,
+        "unfilled": 143724
+      },
+      "queue": {
+        "filled": 21900,
+        "labelled": 21898,
+        "post_only_reject": 9578,
+        "stale": 12,
+        "unfilled": 141170
+      },
+      "slow": {
+        "filled": 18591,
+        "labelled": 18589,
+        "post_only_reject": 15295,
+        "stale": 14,
+        "unfilled": 138760
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 3,
+      "excluded": 0,
+      "median_receipt_gap_us": 37335.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1681043,
+      "sha256": "ab03962770001a5d2802ebbb15d39112620616be529650665dd9c493b6bf4c74"
+    },
+    "stale_equity_marks": 5,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 43722.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 2211768,
+      "sha256": "31715c587d64b0680fb4f10a46145508eac2888496c6debcaf25d15311b00498"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2024-12-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 29951.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 121257,
+      "sha256": "7b35754c4f55003c211810aed7be586d6c9d64ee9cda340c80190e91012b939d"
+    },
+    "eligible": 172648,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 11768,
+        "labelled": 11768,
+        "post_only_reject": 3749,
+        "stale": 14,
+        "unfilled": 157129
+      },
+      "fast": {
+        "filled": 13400,
+        "labelled": 13400,
+        "post_only_reject": 1175,
+        "stale": 12,
+        "unfilled": 158073
+      },
+      "queue": {
+        "filled": 12432,
+        "labelled": 12432,
+        "post_only_reject": 3749,
+        "stale": 14,
+        "unfilled": 156465
+      },
+      "slow": {
+        "filled": 10702,
+        "labelled": 10702,
+        "post_only_reject": 6719,
+        "stale": 14,
+        "unfilled": 155225
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3579.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1241852,
+      "sha256": "0ec281ec30c2c3aa43d0d2af9c9af95ab90b24c28c55edd39d80e661c91e302d"
+    },
+    "stale_equity_marks": 6,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 4591.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1872343,
+      "sha256": "21e30e4b7fa691789eef1855ae5f7f67c75f0bbbfcfcdbead6ebb9be7c5c8ce2"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2024-12-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 38274.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 119761,
+      "sha256": "40388a09e8143d41154b4b5f2975aeba2dcc7350e3ae9bf54db168cea08bdef7"
+    },
+    "eligible": 172660,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 12640,
+        "labelled": 12640,
+        "post_only_reject": 4979,
+        "stale": 0,
+        "unfilled": 155041
+      },
+      "fast": {
+        "filled": 13199,
+        "labelled": 13199,
+        "post_only_reject": 3108,
+        "stale": 2,
+        "unfilled": 156351
+      },
+      "queue": {
+        "filled": 13323,
+        "labelled": 13323,
+        "post_only_reject": 4979,
+        "stale": 0,
+        "unfilled": 154358
+      },
+      "slow": {
+        "filled": 11149,
+        "labelled": 11149,
+        "post_only_reject": 8971,
+        "stale": 2,
+        "unfilled": 152538
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 37660.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1327046,
+      "sha256": "b685b34a41ae7dc47cfa5d87f7f63f66a370680ebd38ca5e506c2b1e8bac675e"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 42137.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 946256,
+      "sha256": "beb437c4cd837217a1c46c1bd91d34db2d3e33268ec6e37e1e550a2b0735c14e"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2025-01-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 54647.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 123392,
+      "sha256": "1582666e4b211bfc85776a381f8ffb1d57732e4e8d10d7ee6f6e79d66cf085c9"
+    },
+    "eligible": 172654,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 12178,
+        "labelled": 12178,
+        "post_only_reject": 3655,
+        "stale": 8,
+        "unfilled": 156819
+      },
+      "fast": {
+        "filled": 13749,
+        "labelled": 13749,
+        "post_only_reject": 1129,
+        "stale": 8,
+        "unfilled": 157774
+      },
+      "queue": {
+        "filled": 12915,
+        "labelled": 12915,
+        "post_only_reject": 3655,
+        "stale": 8,
+        "unfilled": 156082
+      },
+      "slow": {
+        "filled": 11027,
+        "labelled": 11027,
+        "post_only_reject": 6757,
+        "stale": 6,
+        "unfilled": 154870
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 2516.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1115023,
+      "sha256": "dee988fc250b1f9663074bb49fb2cfb6d4408de8704c6d9616456b4304b600c5"
+    },
+    "stale_equity_marks": 3,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3129.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1804360,
+      "sha256": "99132fafe2f92430c22cc5dd55120495db29a421b33e39651e2efcbae942f549"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2025-01-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 37358.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 117537,
+      "sha256": "2785e876a4af20c2823ffdb8eed2a2d281ce9a5b4dbe4829c82975656c92d89c"
+    },
+    "eligible": 172660,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 12668,
+        "labelled": 12668,
+        "post_only_reject": 4981,
+        "stale": 4,
+        "unfilled": 155007
+      },
+      "fast": {
+        "filled": 13200,
+        "labelled": 13200,
+        "post_only_reject": 3193,
+        "stale": 2,
+        "unfilled": 156265
+      },
+      "queue": {
+        "filled": 13428,
+        "labelled": 13428,
+        "post_only_reject": 4981,
+        "stale": 4,
+        "unfilled": 154247
+      },
+      "slow": {
+        "filled": 11283,
+        "labelled": 11283,
+        "post_only_reject": 8951,
+        "stale": 4,
+        "unfilled": 152422
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 36754.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1160579,
+      "sha256": "70a91d7593d83eb266144b1b0d906cf1d762fdec7c1c1806612de2f937588caf"
+    },
+    "stale_equity_marks": 1,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 40712.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 909330,
+      "sha256": "748fd67118309582ecfc94a1e62d6d6a489e3a0a78040114411bc45a6be3c533"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2025-02-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 25069.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 121394,
+      "sha256": "8d29cf81f6a7b91348bfd6c3270fe7745b715a9316e9441bf0d494209af11ee5"
+    },
+    "eligible": 172648,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 12788,
+        "labelled": 12788,
+        "post_only_reject": 3997,
+        "stale": 16,
+        "unfilled": 155859
+      },
+      "fast": {
+        "filled": 14514,
+        "labelled": 14514,
+        "post_only_reject": 1231,
+        "stale": 12,
+        "unfilled": 156903
+      },
+      "queue": {
+        "filled": 13676,
+        "labelled": 13676,
+        "post_only_reject": 3997,
+        "stale": 16,
+        "unfilled": 154971
+      },
+      "slow": {
+        "filled": 11560,
+        "labelled": 11560,
+        "post_only_reject": 7228,
+        "stale": 12,
+        "unfilled": 153860
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 2497.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1182651,
+      "sha256": "215c0a25afabe5b7215c4a720342a8a4f0128b2c9dec44515381c0e5f11b5697"
+    },
+    "stale_equity_marks": 6,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3103.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 2078447,
+      "sha256": "58c85c189f5338618c45c01f4ede2bdf9f73e323b92fadb8d84fdc21b5a60b1c"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2025-02-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 38265.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 116677,
+      "sha256": "1327040986f24d63aafe84aa17e5bc5213c395c59b075e88509b172bcfc09546"
+    },
+    "eligible": 172660,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 9924,
+        "labelled": 9924,
+        "post_only_reject": 3747,
+        "stale": 0,
+        "unfilled": 158989
+      },
+      "fast": {
+        "filled": 10770,
+        "labelled": 10770,
+        "post_only_reject": 1874,
+        "stale": 0,
+        "unfilled": 160016
+      },
+      "queue": {
+        "filled": 10517,
+        "labelled": 10517,
+        "post_only_reject": 3747,
+        "stale": 0,
+        "unfilled": 158396
+      },
+      "slow": {
+        "filled": 9191,
+        "labelled": 9191,
+        "post_only_reject": 6273,
+        "stale": 0,
+        "unfilled": 157196
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 38017.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1413705,
+      "sha256": "c566755c4f252a9d94ce015d597f28b45fa59d9070c3b013d3f4bb8e1e4e0173"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 41348.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 944614,
+      "sha256": "4682a8f3ce78ef04659b3b610ee1821ce94a41fcca5a7100d0b3e55c8c7789f4"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2025-03-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 33911.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 128541,
+      "sha256": "fb2e33e287dbd48e554a9d18b7d6af48c6b791b8cbfef0ac7f7d8a1c6bf6ecd4"
+    },
+    "eligible": 172656,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 20835,
+        "labelled": 20835,
+        "post_only_reject": 7589,
+        "stale": 6,
+        "unfilled": 144230
+      },
+      "fast": {
+        "filled": 24404,
+        "labelled": 24404,
+        "post_only_reject": 2283,
+        "stale": 4,
+        "unfilled": 145969
+      },
+      "queue": {
+        "filled": 21892,
+        "labelled": 21892,
+        "post_only_reject": 7589,
+        "stale": 6,
+        "unfilled": 143173
+      },
+      "slow": {
+        "filled": 18672,
+        "labelled": 18672,
+        "post_only_reject": 12965,
+        "stale": 6,
+        "unfilled": 141017
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 2508.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1338564,
+      "sha256": "f9d98a2d514c77844abb3983b17450e81f316f59f427eb884f2db9a800b0e2df"
+    },
+    "stale_equity_marks": 2,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3143.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 3014683,
+      "sha256": "2aa65da5a6b83fe432838908f7055860012f6db163fb81f6a9707e0f5da37b6e"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2025-03-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 37208.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 158149,
+      "sha256": "e2fcc444f4d0dd6a9a3b78e7231bade8d35c2286036b74fc3bf73c72b0fe0c32"
+    },
+    "eligible": 172660,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 17408,
+        "labelled": 17408,
+        "post_only_reject": 7433,
+        "stale": 0,
+        "unfilled": 147819
+      },
+      "fast": {
+        "filled": 19246,
+        "labelled": 19246,
+        "post_only_reject": 3772,
+        "stale": 0,
+        "unfilled": 149642
+      },
+      "queue": {
+        "filled": 18116,
+        "labelled": 18116,
+        "post_only_reject": 7433,
+        "stale": 0,
+        "unfilled": 147111
+      },
+      "slow": {
+        "filled": 15848,
+        "labelled": 15848,
+        "post_only_reject": 12168,
+        "stale": 0,
+        "unfilled": 144644
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 36866.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1714045,
+      "sha256": "29b3fb6bb03d5c4e90f43f6e92b57b114a0cfeefaec38f3d624599f1d6c3494b"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 40258.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1418703,
+      "sha256": "28e3f4cd0e6cfbacbd0424054d424917c349901c7d73d0dc7fd04da69f66d794"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2025-04-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 34924.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 126434,
+      "sha256": "4576fb8171e5c25a9948394ab399b8dd673aee207d8a6ad2140543027a408547"
+    },
+    "eligible": 172658,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 21978,
+        "labelled": 21978,
+        "post_only_reject": 7151,
+        "stale": 2,
+        "unfilled": 143529
+      },
+      "fast": {
+        "filled": 25178,
+        "labelled": 25177,
+        "post_only_reject": 2302,
+        "stale": 2,
+        "unfilled": 145178
+      },
+      "queue": {
+        "filled": 22658,
+        "labelled": 22658,
+        "post_only_reject": 7151,
+        "stale": 2,
+        "unfilled": 142849
+      },
+      "slow": {
+        "filled": 19244,
+        "labelled": 19244,
+        "post_only_reject": 12912,
+        "stale": 2,
+        "unfilled": 140502
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 2530.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1346406,
+      "sha256": "723302d20d4b7f5d45a666f952b3656e0f54548e0eb123f59d293925b4e130ea"
+    },
+    "stale_equity_marks": 1,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3137.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 3204984,
+      "sha256": "dfe2b6571c76db2c2881503ca158659bc1ab0c59200fd63ca82cf71f94fd1fe8"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2025-04-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 3,
+      "excluded": 1,
+      "median_receipt_gap_us": 37391.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 224364,
+      "sha256": "bc41bad524bb85e3e99ccb1b2377d13b5b37bc4ec7ea99c7740dcff09d4e8aaa"
+    },
+    "eligible": 172660,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 19059,
+        "labelled": 19059,
+        "post_only_reject": 7609,
+        "stale": 0,
+        "unfilled": 145992
+      },
+      "fast": {
+        "filled": 20936,
+        "labelled": 20936,
+        "post_only_reject": 4037,
+        "stale": 0,
+        "unfilled": 147687
+      },
+      "queue": {
+        "filled": 19536,
+        "labelled": 19536,
+        "post_only_reject": 7609,
+        "stale": 0,
+        "unfilled": 145515
+      },
+      "slow": {
+        "filled": 16989,
+        "labelled": 16989,
+        "post_only_reject": 12697,
+        "stale": 0,
+        "unfilled": 142974
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 37434.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1875922,
+      "sha256": "c1207be1da62ac9343fb4ca175af337d64a1dc56db03be3583464feaca3728aa"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 40293.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1819654,
+      "sha256": "b26acb506f7477c6f0e740d55b8be13f2eb4107e94d78635ea0b8b45a34e7fef"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2025-05-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 1,
+      "median_receipt_gap_us": 28049.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 126567,
+      "sha256": "4ed53d552927ce96d35c8674930879c9ea1ac9955f3bd4e279ea4f92e48f83ea"
+    },
+    "eligible": 172656,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 13726,
+        "labelled": 13726,
+        "post_only_reject": 4104,
+        "stale": 6,
+        "unfilled": 154824
+      },
+      "fast": {
+        "filled": 15438,
+        "labelled": 15438,
+        "post_only_reject": 1308,
+        "stale": 6,
+        "unfilled": 155908
+      },
+      "queue": {
+        "filled": 14370,
+        "labelled": 14370,
+        "post_only_reject": 4104,
+        "stale": 6,
+        "unfilled": 154180
+      },
+      "slow": {
+        "filled": 12251,
+        "labelled": 12251,
+        "post_only_reject": 7589,
+        "stale": 6,
+        "unfilled": 152814
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 2727.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1210066,
+      "sha256": "94552e1b43b7cf850d757c6cfb16e6f1a2325729d571e59679b85890fa6fc5fa"
+    },
+    "stale_equity_marks": 2,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3422.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 2825344,
+      "sha256": "4ba4e6db08533479bb867bf627d8fa3edb5943833414f4c0a3778aab0e0d7840"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2025-05-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 2,
+      "excluded": 0,
+      "median_receipt_gap_us": 36402.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 186101,
+      "sha256": "da3e08cdce3c6d228735bcbc332104de3466ff004f572b7cbba4182443c58a17"
+    },
+    "eligible": 172656,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 12397,
+        "labelled": 12397,
+        "post_only_reject": 4429,
+        "stale": 6,
+        "unfilled": 155828
+      },
+      "fast": {
+        "filled": 13389,
+        "labelled": 13389,
+        "post_only_reject": 2296,
+        "stale": 4,
+        "unfilled": 156971
+      },
+      "queue": {
+        "filled": 12735,
+        "labelled": 12735,
+        "post_only_reject": 4429,
+        "stale": 6,
+        "unfilled": 155490
+      },
+      "slow": {
+        "filled": 11342,
+        "labelled": 11342,
+        "post_only_reject": 7484,
+        "stale": 8,
+        "unfilled": 153826
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 36495.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1492604,
+      "sha256": "6a410a789c8d8f63f54bf27c4644eec5219cb435c73ebc0444173cd966250d32"
+    },
+    "stale_equity_marks": 2,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 40152.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1640490,
+      "sha256": "36c4c2f5efd7bb6c5d5f499209512cd13c58fa505007ff72de794728588b5760"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2025-06-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 1,
+      "median_receipt_gap_us": 36101.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 118524,
+      "sha256": "20bb671d777e8e2dfa9aa37c18b2894c917d6bbfc32a37ed0d7ac48cbcfca978"
+    },
+    "eligible": 172646,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 8625,
+        "labelled": 8625,
+        "post_only_reject": 2546,
+        "stale": 20,
+        "unfilled": 161469
+      },
+      "fast": {
+        "filled": 9616,
+        "labelled": 9616,
+        "post_only_reject": 822,
+        "stale": 14,
+        "unfilled": 162208
+      },
+      "queue": {
+        "filled": 8917,
+        "labelled": 8917,
+        "post_only_reject": 2546,
+        "stale": 20,
+        "unfilled": 161177
+      },
+      "slow": {
+        "filled": 7862,
+        "labelled": 7862,
+        "post_only_reject": 4644,
+        "stale": 16,
+        "unfilled": 160138
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3001.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1210001,
+      "sha256": "36d554d8a4abcf0d72c69d2229c0dd2155702ecdeb32c990c132b074e7f38513"
+    },
+    "stale_equity_marks": 5,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3700.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1959946,
+      "sha256": "43de7fe038b31e413ae934b8dc35fb2f4d170fd60b60ac88f8e37a8c1c48ccdf"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2025-06-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 45703.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 144385,
+      "sha256": "3839208c8cdc7e28b7f69f6b0ca3e953209148918e20ccdf9238440e06afb215"
+    },
+    "eligible": 172656,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 6688,
+        "labelled": 6688,
+        "post_only_reject": 2158,
+        "stale": 4,
+        "unfilled": 163810
+      },
+      "fast": {
+        "filled": 7164,
+        "labelled": 7164,
+        "post_only_reject": 1034,
+        "stale": 4,
+        "unfilled": 164458
+      },
+      "queue": {
+        "filled": 6916,
+        "labelled": 6916,
+        "post_only_reject": 2158,
+        "stale": 4,
+        "unfilled": 163582
+      },
+      "slow": {
+        "filled": 6312,
+        "labelled": 6312,
+        "post_only_reject": 3683,
+        "stale": 4,
+        "unfilled": 162661
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 45279.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1557266,
+      "sha256": "81a516714b143f47cf5f6eef6e63ae6c368f24d84052de750c045de02dd465bc"
+    },
+    "stale_equity_marks": 2,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 48378.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 892940,
+      "sha256": "6674b36f286cd3c71eb2771efe72f663b7418fb9f1b7f0662f358dda18aa0dc8"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2025-07-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 26451.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 118860,
+      "sha256": "86a429ac60ff2e2b86ed8ad5bd66765d6c9181d90716433dc93bdaaca830770b"
+    },
+    "eligible": 172624,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 10816,
+        "labelled": 10815,
+        "post_only_reject": 3132,
+        "stale": 42,
+        "unfilled": 158670
+      },
+      "fast": {
+        "filled": 12134,
+        "labelled": 12133,
+        "post_only_reject": 953,
+        "stale": 36,
+        "unfilled": 159537
+      },
+      "queue": {
+        "filled": 11245,
+        "labelled": 11244,
+        "post_only_reject": 3132,
+        "stale": 42,
+        "unfilled": 158241
+      },
+      "slow": {
+        "filled": 9823,
+        "labelled": 9822,
+        "post_only_reject": 5834,
+        "stale": 38,
+        "unfilled": 156965
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 2874.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1217038,
+      "sha256": "897e3a3f0c2b52628bfaab8cb68b2eeaf7575df8a3dc421e62f2b97de1ad8287"
+    },
+    "stale_equity_marks": 2,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3586.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 2043731,
+      "sha256": "c57087ff8ff7c9a65d368f5506ff313bdb77c6a48edb65dbbf483d81ce924ba6"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2025-07-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 6,
+      "excluded": 1,
+      "median_receipt_gap_us": 37305.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 219983,
+      "sha256": "de526725e0f61a8d6b6be1be30dedb76efd90015280630f589ac5ddfd8ccff8b"
+    },
+    "eligible": 172660,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 8156,
+        "labelled": 8156,
+        "post_only_reject": 2450,
+        "stale": 0,
+        "unfilled": 162054
+      },
+      "fast": {
+        "filled": 8641,
+        "labelled": 8641,
+        "post_only_reject": 1248,
+        "stale": 0,
+        "unfilled": 162771
+      },
+      "queue": {
+        "filled": 8366,
+        "labelled": 8366,
+        "post_only_reject": 2450,
+        "stale": 0,
+        "unfilled": 161844
+      },
+      "slow": {
+        "filled": 7630,
+        "labelled": 7630,
+        "post_only_reject": 4301,
+        "stale": 0,
+        "unfilled": 160729
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 37333.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 2643080,
+      "sha256": "14e405c01561b7e625c47466798365b6bcaaca5e474f6649031213a8a8d491e6"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 40720.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1116359,
+      "sha256": "8c3014eb530dee934600034b0ca84748be7375c2321faa8eb2fa9997305cfc45"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2025-08-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 35945.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 125633,
+      "sha256": "bd81ab87a4efff09983cc78a163ee020b26b7cf8962e75e0941aefafaadcc38b"
+    },
+    "eligible": 172660,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 23945,
+        "labelled": 23945,
+        "post_only_reject": 7985,
+        "stale": 0,
+        "unfilled": 140730
+      },
+      "fast": {
+        "filled": 27603,
+        "labelled": 27603,
+        "post_only_reject": 2672,
+        "stale": 0,
+        "unfilled": 142385
+      },
+      "queue": {
+        "filled": 25072,
+        "labelled": 25072,
+        "post_only_reject": 7985,
+        "stale": 0,
+        "unfilled": 139603
+      },
+      "slow": {
+        "filled": 20559,
+        "labelled": 20559,
+        "post_only_reject": 14230,
+        "stale": 0,
+        "unfilled": 137871
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3042.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1446201,
+      "sha256": "8a1cd1a44520fcd433f428b57fac7d779dcc2fb74e4f0619923d1b7fa2db7f56"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3955.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 4671690,
+      "sha256": "ddcb7f05779c0a3a94bdce8decdd9d25c9ecf60c810b0424588174ca414fc81d"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2025-08-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 3,
+      "excluded": 0,
+      "median_receipt_gap_us": 38604.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 307930,
+      "sha256": "2e6c10387dbce7dddf9615a71b41e10497dc0df8442fabe67c7b9d2779298a23"
+    },
+    "eligible": 172660,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 19445,
+        "labelled": 19445,
+        "post_only_reject": 7106,
+        "stale": 0,
+        "unfilled": 146109
+      },
+      "fast": {
+        "filled": 21159,
+        "labelled": 21159,
+        "post_only_reject": 3816,
+        "stale": 0,
+        "unfilled": 147685
+      },
+      "queue": {
+        "filled": 20086,
+        "labelled": 20086,
+        "post_only_reject": 7106,
+        "stale": 0,
+        "unfilled": 145468
+      },
+      "slow": {
+        "filled": 17334,
+        "labelled": 17334,
+        "post_only_reject": 11888,
+        "stale": 0,
+        "unfilled": 143438
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 38155.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 2637927,
+      "sha256": "6c58706586e75a4d9638cedd072b1b1f9e9d821210d348dc24926ed01d915531"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 45944.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 2360190,
+      "sha256": "d45a2f1b2b9f2df528df6c58cec35b673059f38e0bde31c30d1a3196bbc87782"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2025-09-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 37712.5,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 124088,
+      "sha256": "20e91bd26bf0f472762d0765646f0ee3acfe0529d32856872dacc02d31ced191"
+    },
+    "eligible": 172658,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 18479,
+        "labelled": 18479,
+        "post_only_reject": 5851,
+        "stale": 2,
+        "unfilled": 148328
+      },
+      "fast": {
+        "filled": 21060,
+        "labelled": 21060,
+        "post_only_reject": 1896,
+        "stale": 2,
+        "unfilled": 149702
+      },
+      "queue": {
+        "filled": 19065,
+        "labelled": 19065,
+        "post_only_reject": 5851,
+        "stale": 2,
+        "unfilled": 147742
+      },
+      "slow": {
+        "filled": 16295,
+        "labelled": 16295,
+        "post_only_reject": 10574,
+        "stale": 2,
+        "unfilled": 145789
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3007.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1322183,
+      "sha256": "2904386a77f564a37aa2b05cad634b5a497c0ec33bc2ee9e3cedd78c6794aff6"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3854.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 3269295,
+      "sha256": "308f12c63bd022057309db2336a853a5550a1104ef845c443777fd55618a14a3"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2025-09-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 2,
+      "excluded": 1,
+      "median_receipt_gap_us": 42190.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 283182,
+      "sha256": "73fb580b846aede212c38c1036dc6051f9762040582b7604c8375d7f9b1cfe0f"
+    },
+    "eligible": 172656,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 20453,
+        "labelled": 20451,
+        "post_only_reject": 7502,
+        "stale": 4,
+        "unfilled": 144701
+      },
+      "fast": {
+        "filled": 22314,
+        "labelled": 22312,
+        "post_only_reject": 3858,
+        "stale": 4,
+        "unfilled": 146484
+      },
+      "queue": {
+        "filled": 20983,
+        "labelled": 20981,
+        "post_only_reject": 7502,
+        "stale": 4,
+        "unfilled": 144171
+      },
+      "slow": {
+        "filled": 17846,
+        "labelled": 17845,
+        "post_only_reject": 13221,
+        "stale": 8,
+        "unfilled": 141585
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 42235.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1673748,
+      "sha256": "ea8eae2c1ccba24a8ee6e92d9435b5552b2127d4d14e2c4d43938e85d5435230"
+    },
+    "stale_equity_marks": 2,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 46045.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1605937,
+      "sha256": "16759bc9450973f2010f87505809f10d61afe0e42b4f3be8b1ce4100e072799f"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2025-10-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 1,
+      "median_receipt_gap_us": 31543.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 115262,
+      "sha256": "e7e293d85671a7cb6bf651be878613729b60f611f32ad05a370070b4f630d3e9"
+    },
+    "eligible": 172660,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 14627,
+        "labelled": 14627,
+        "post_only_reject": 4497,
+        "stale": 2,
+        "unfilled": 153534
+      },
+      "fast": {
+        "filled": 16634,
+        "labelled": 16634,
+        "post_only_reject": 1358,
+        "stale": 2,
+        "unfilled": 154666
+      },
+      "queue": {
+        "filled": 15013,
+        "labelled": 15013,
+        "post_only_reject": 4497,
+        "stale": 2,
+        "unfilled": 153148
+      },
+      "slow": {
+        "filled": 13072,
+        "labelled": 13072,
+        "post_only_reject": 8251,
+        "stale": 2,
+        "unfilled": 151335
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3072.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1284894,
+      "sha256": "b6e743898e4bf23c429e269b595a172506552acf2d90c8d06c4f1ad455db9deb"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3855.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 3495302,
+      "sha256": "f7701a685163e92b8fd76fe68aba42d4908e4a42211092c9071b0ead786d44c7"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2025-10-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 2,
+      "excluded": 0,
+      "median_receipt_gap_us": 38226.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 279870,
+      "sha256": "4ebabdef31cd47f0098c66d82110beddd11a36ee09fdb718066b8c2230ad9c3d"
+    },
+    "eligible": 172594,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 16018,
+        "labelled": 16017,
+        "post_only_reject": 5642,
+        "stale": 74,
+        "unfilled": 150926
+      },
+      "fast": {
+        "filled": 16805,
+        "labelled": 16804,
+        "post_only_reject": 3586,
+        "stale": 70,
+        "unfilled": 152199
+      },
+      "queue": {
+        "filled": 16388,
+        "labelled": 16387,
+        "post_only_reject": 5642,
+        "stale": 74,
+        "unfilled": 150556
+      },
+      "slow": {
+        "filled": 14148,
+        "labelled": 14147,
+        "post_only_reject": 10090,
+        "stale": 94,
+        "unfilled": 148328
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 1,
+      "excluded": 0,
+      "median_receipt_gap_us": 38156.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1464954,
+      "sha256": "7dcb37f34214f6c17b1f833cbbb467a497eded764882cf867cd31ee9baa9d3dd"
+    },
+    "stale_equity_marks": 31,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 41880.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1729109,
+      "sha256": "30e37552b15bd834891f0d897d2e3aa7b84ea3409961491806d06a458668110e"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2025-11-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 46355.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 108005,
+      "sha256": "8f87f93bfd9a670ad27fe88488659a7c1861c340bc7fbb3be14702cf87fa1ed4"
+    },
+    "eligible": 172660,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 6787,
+        "labelled": 6787,
+        "post_only_reject": 1730,
+        "stale": 0,
+        "unfilled": 164143
+      },
+      "fast": {
+        "filled": 7403,
+        "labelled": 7403,
+        "post_only_reject": 521,
+        "stale": 0,
+        "unfilled": 164736
+      },
+      "queue": {
+        "filled": 7051,
+        "labelled": 7051,
+        "post_only_reject": 1730,
+        "stale": 0,
+        "unfilled": 163879
+      },
+      "slow": {
+        "filled": 6270,
+        "labelled": 6270,
+        "post_only_reject": 3309,
+        "stale": 0,
+        "unfilled": 163081
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 2745.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1012885,
+      "sha256": "b8ecb7df4ca59d630a1621df265c82d67d4b20e72042ae5d25b531b22598ec32"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3345.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1492868,
+      "sha256": "d1fa060ffe4aa6937bcd6754dc7aeed8480a0f163b233210e871c0fb238248b3"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2025-11-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 37188.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 180567,
+      "sha256": "956e2de8cfd902da25bb96cc66d486d6bdc1d895a0cb6dd1ce2270211c64274e"
+    },
+    "eligible": 172196,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 7533,
+        "labelled": 7522,
+        "post_only_reject": 2274,
+        "stale": 568,
+        "unfilled": 162285
+      },
+      "fast": {
+        "filled": 7916,
+        "labelled": 7905,
+        "post_only_reject": 1153,
+        "stale": 512,
+        "unfilled": 163079
+      },
+      "queue": {
+        "filled": 7746,
+        "labelled": 7735,
+        "post_only_reject": 2274,
+        "stale": 568,
+        "unfilled": 162072
+      },
+      "slow": {
+        "filled": 7149,
+        "labelled": 7137,
+        "post_only_reject": 3963,
+        "stale": 646,
+        "unfilled": 160902
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 36775.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1068664,
+      "sha256": "24ea065d5a0fa7bd4d0cc3d810409c180977aea342a6364aed0144446e1897a1"
+    },
+    "stale_equity_marks": 236,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 40322.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 701087,
+      "sha256": "478908ba3b5f31277169939c58ebccfd2d09ab6fc807b2990fcc621e4b115d51"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2025-12-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 1,
+      "median_receipt_gap_us": 48667.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 126169,
+      "sha256": "eb5dbbe8d7097aa90ae7501d3d45a37068a40259942640933745bd6dcead03c0"
+    },
+    "eligible": 172660,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 29831,
+        "labelled": 29831,
+        "post_only_reject": 10936,
+        "stale": 0,
+        "unfilled": 131893
+      },
+      "fast": {
+        "filled": 34935,
+        "labelled": 34935,
+        "post_only_reject": 3881,
+        "stale": 0,
+        "unfilled": 133844
+      },
+      "queue": {
+        "filled": 30646,
+        "labelled": 30646,
+        "post_only_reject": 10936,
+        "stale": 0,
+        "unfilled": 131078
+      },
+      "slow": {
+        "filled": 25573,
+        "labelled": 25573,
+        "post_only_reject": 18918,
+        "stale": 0,
+        "unfilled": 128169
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3146.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1322826,
+      "sha256": "b48839bcc3168de5101d9e9cb2bff1e4dfc3bafbc8e25bb6a26f8ebbb6167e3c"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3950.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 6767867,
+      "sha256": "70c587a603b739fec775beada5e943ec8d4409b49bbc607bf3cabec5aa35d26f"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2025-12-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 44109.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 355749,
+      "sha256": "52db9d9fead139ac12e0074cf12df17514271df5c637a2c268d58e5777451a0d"
+    },
+    "eligible": 172658,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 28067,
+        "labelled": 28067,
+        "post_only_reject": 11767,
+        "stale": 4,
+        "unfilled": 132822
+      },
+      "fast": {
+        "filled": 31253,
+        "labelled": 31253,
+        "post_only_reject": 6522,
+        "stale": 2,
+        "unfilled": 134883
+      },
+      "queue": {
+        "filled": 28901,
+        "labelled": 28901,
+        "post_only_reject": 11767,
+        "stale": 4,
+        "unfilled": 131988
+      },
+      "slow": {
+        "filled": 24390,
+        "labelled": 24390,
+        "post_only_reject": 19107,
+        "stale": 2,
+        "unfilled": 129161
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 43774.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1978764,
+      "sha256": "52c1e14f46ebff6f73d383b4de8a169273a3d0bb22fa2193d4a1be88340b5c3f"
+    },
+    "stale_equity_marks": 1,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 47466.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 3669821,
+      "sha256": "f2d7dbcfc1886925918b3c0e10807b0a71102a49f452ce60ad85aedcb1ee6a71"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2026-01-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 40604.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 105220,
+      "sha256": "dab2e8bf2b1ac1a5941ec31de0244817dff58b9791e62702cd39dbc7491b4b4a"
+    },
+    "eligible": 172660,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 5259,
+        "labelled": 5259,
+        "post_only_reject": 1303,
+        "stale": 0,
+        "unfilled": 166098
+      },
+      "fast": {
+        "filled": 5704,
+        "labelled": 5704,
+        "post_only_reject": 397,
+        "stale": 0,
+        "unfilled": 166559
+      },
+      "queue": {
+        "filled": 5417,
+        "labelled": 5417,
+        "post_only_reject": 1303,
+        "stale": 0,
+        "unfilled": 165940
+      },
+      "slow": {
+        "filled": 4778,
+        "labelled": 4778,
+        "post_only_reject": 2590,
+        "stale": 2,
+        "unfilled": 165290
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3078.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 809044,
+      "sha256": "90cbc80ce2657f15b289f19aca84c70866154bb6c36ef3999508f23a58dc29d6"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3801.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1056983,
+      "sha256": "e4aaee2b9f85016a5198e0cace5755dbd789c0f6f47ac0fc802c8f4b533833f6"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2026-01-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 42611.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 162018,
+      "sha256": "4e2b33ec3473d8ae2637f0be7889b2f3e43426d1f9eb5c2a12d607e4e52b71cd"
+    },
+    "eligible": 172262,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 5029,
+        "labelled": 5025,
+        "post_only_reject": 1601,
+        "stale": 488,
+        "unfilled": 165542
+      },
+      "fast": {
+        "filled": 5238,
+        "labelled": 5234,
+        "post_only_reject": 870,
+        "stale": 436,
+        "unfilled": 166116
+      },
+      "queue": {
+        "filled": 5168,
+        "labelled": 5163,
+        "post_only_reject": 1601,
+        "stale": 488,
+        "unfilled": 165403
+      },
+      "slow": {
+        "filled": 4690,
+        "labelled": 4685,
+        "post_only_reject": 2796,
+        "stale": 554,
+        "unfilled": 164620
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 42671.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 925108,
+      "sha256": "068aa7c8728a15d0729e78a94700033ba70432bc09850830d3b6c7ffb0d10104"
+    },
+    "stale_equity_marks": 195,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 45766.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 575625,
+      "sha256": "e75dfaf7e448af4cae355bca9321b45531464abaca79aa19784cab2aa32f6ee2"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2026-02-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 46858.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 126480,
+      "sha256": "a482ca6d73ae1b32649870a4b7eb0fa61f43203e540bf0f2fb2557a59f4a9da8"
+    },
+    "eligible": 172660,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 30075,
+        "labelled": 30075,
+        "post_only_reject": 11425,
+        "stale": 0,
+        "unfilled": 131160
+      },
+      "fast": {
+        "filled": 35682,
+        "labelled": 35682,
+        "post_only_reject": 3947,
+        "stale": 0,
+        "unfilled": 133031
+      },
+      "queue": {
+        "filled": 31145,
+        "labelled": 31145,
+        "post_only_reject": 11425,
+        "stale": 0,
+        "unfilled": 130090
+      },
+      "slow": {
+        "filled": 25113,
+        "labelled": 25113,
+        "post_only_reject": 19653,
+        "stale": 0,
+        "unfilled": 127894
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3005.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1216593,
+      "sha256": "d8e10873138fbe3ab810e45d909b3da051384bbe32f2f7dafbb09b86ff9b4d93"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3897.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 6759515,
+      "sha256": "dfd19ab53abbc90118ce3c861521ecb17dbed6ce7bcc7410c07f296460454508"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2026-02-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 1,
+      "excluded": 0,
+      "median_receipt_gap_us": 42088.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 349590,
+      "sha256": "24ed9d73ca0aeb3131c6c248ac98d7f740f17d9ac812d0891d605a6a326e61df"
+    },
+    "eligible": 172660,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 30760,
+        "labelled": 30760,
+        "post_only_reject": 15398,
+        "stale": 0,
+        "unfilled": 126502
+      },
+      "fast": {
+        "filled": 35423,
+        "labelled": 35423,
+        "post_only_reject": 8505,
+        "stale": 0,
+        "unfilled": 128732
+      },
+      "queue": {
+        "filled": 31442,
+        "labelled": 31442,
+        "post_only_reject": 15398,
+        "stale": 0,
+        "unfilled": 125820
+      },
+      "slow": {
+        "filled": 25142,
+        "labelled": 25142,
+        "post_only_reject": 24577,
+        "stale": 2,
+        "unfilled": 122939
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 42241.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1939861,
+      "sha256": "3cb5aa444d47aeb48dcbb874617a300179969f07cd10f375244a2e9a341f17a6"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 44737.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 3088853,
+      "sha256": "bed6dcd73562c23a705530510eaa310b7da3f25b9b6e2859463f4dd8e9eb38c5"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2026-03-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 50935.5,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 122224,
+      "sha256": "b028ec11ddd9a3418053313398d99050a27c8cde47ca497b19905fc77d4963ec"
+    },
+    "eligible": 172660,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 26067,
+        "labelled": 26067,
+        "post_only_reject": 7957,
+        "stale": 0,
+        "unfilled": 138636
+      },
+      "fast": {
+        "filled": 29370,
+        "labelled": 29370,
+        "post_only_reject": 2712,
+        "stale": 0,
+        "unfilled": 140578
+      },
+      "queue": {
+        "filled": 27178,
+        "labelled": 27178,
+        "post_only_reject": 7957,
+        "stale": 0,
+        "unfilled": 137525
+      },
+      "slow": {
+        "filled": 23063,
+        "labelled": 23063,
+        "post_only_reject": 14311,
+        "stale": 0,
+        "unfilled": 135286
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 2109.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1183578,
+      "sha256": "0985a435f87efce077607bf9da1f41108f70ec2c1a933a1748665fd9dc658ef6"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3532.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 5961363,
+      "sha256": "50d3762a883f3f1cddc6869bbc2dbaaacf5bb52637ac0b51b85ae4dfcafdcb50"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2026-03-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 36567.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 316122,
+      "sha256": "ec41096fe016b9090c5f8233cb6c41874f170b9fb96c815f8e83b65706172957"
+    },
+    "eligible": 172656,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 27346,
+        "labelled": 27346,
+        "post_only_reject": 11206,
+        "stale": 12,
+        "unfilled": 134096
+      },
+      "fast": {
+        "filled": 30070,
+        "labelled": 30070,
+        "post_only_reject": 6303,
+        "stale": 6,
+        "unfilled": 136281
+      },
+      "queue": {
+        "filled": 28045,
+        "labelled": 28045,
+        "post_only_reject": 11206,
+        "stale": 12,
+        "unfilled": 133397
+      },
+      "slow": {
+        "filled": 24441,
+        "labelled": 24441,
+        "post_only_reject": 17803,
+        "stale": 14,
+        "unfilled": 130402
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 36315.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1721988,
+      "sha256": "91e92d5425d0b64fd90859927624cb73b6739e8e7fb6e5d9e9963e28c4470a06"
+    },
+    "stale_equity_marks": 2,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 39259.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 3027525,
+      "sha256": "4545e6bfdccb47bb24612bf6a69bac1f80ed24c6a284a09c63726af6c298b5b6"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2026-04-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 8,
+      "median_receipt_gap_us": 57236.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 120101,
+      "sha256": "42e130e0f5591d05e5205081c81e1c05ccff9035538c6fea2e35556f8617691f"
+    },
+    "eligible": 172656,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 22484,
+        "labelled": 22484,
+        "post_only_reject": 6377,
+        "stale": 4,
+        "unfilled": 143795
+      },
+      "fast": {
+        "filled": 25046,
+        "labelled": 25046,
+        "post_only_reject": 2095,
+        "stale": 4,
+        "unfilled": 145515
+      },
+      "queue": {
+        "filled": 23460,
+        "labelled": 23460,
+        "post_only_reject": 6377,
+        "stale": 4,
+        "unfilled": 142819
+      },
+      "slow": {
+        "filled": 19616,
+        "labelled": 19616,
+        "post_only_reject": 12295,
+        "stale": 4,
+        "unfilled": 140745
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 2338.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1206410,
+      "sha256": "b3d6784551e2608c1a6abe5ab030ea8c284149272bcf847d91c6b95aa8a9c259"
+    },
+    "stale_equity_marks": 2,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3612.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 4104211,
+      "sha256": "31959ff7bcf8aae71fe4826987a6cbafc7897c6e881a2d555b89b99ac4def804"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2026-04-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 3,
+      "excluded": 1,
+      "median_receipt_gap_us": 37229.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 275930,
+      "sha256": "739cb75a82ea8fcb3157bbe73023e19c185bfc84de704bcf8fc4e17d04df8ea4"
+    },
+    "eligible": 172640,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 24006,
+        "labelled": 24005,
+        "post_only_reject": 8309,
+        "stale": 30,
+        "unfilled": 140315
+      },
+      "fast": {
+        "filled": 26165,
+        "labelled": 26164,
+        "post_only_reject": 4313,
+        "stale": 30,
+        "unfilled": 142152
+      },
+      "queue": {
+        "filled": 24534,
+        "labelled": 24533,
+        "post_only_reject": 8309,
+        "stale": 30,
+        "unfilled": 139787
+      },
+      "slow": {
+        "filled": 20670,
+        "labelled": 20669,
+        "post_only_reject": 15216,
+        "stale": 32,
+        "unfilled": 136742
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 37057.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1594762,
+      "sha256": "6925d41a34945439ea0a14466d9d3e02093df42c60df9970543c9a9ae9bef03d"
+    },
+    "stale_equity_marks": 12,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 40249.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 2089768,
+      "sha256": "c92c5d78e475f128d4accdf085eedb6d4828b4a8ddb93491ed8a957608d64be2"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2026-05-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 9,
+      "median_receipt_gap_us": 48440.5,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 115401,
+      "sha256": "874320818628021d7f003e8905dd4fe86cdd6dae7f75fcdc5970364726fb7bd5"
+    },
+    "eligible": 172638,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 13588,
+        "labelled": 13587,
+        "post_only_reject": 3451,
+        "stale": 24,
+        "unfilled": 155597
+      },
+      "fast": {
+        "filled": 14860,
+        "labelled": 14859,
+        "post_only_reject": 1164,
+        "stale": 22,
+        "unfilled": 156614
+      },
+      "queue": {
+        "filled": 14147,
+        "labelled": 14146,
+        "post_only_reject": 3451,
+        "stale": 24,
+        "unfilled": 155038
+      },
+      "slow": {
+        "filled": 12136,
+        "labelled": 12135,
+        "post_only_reject": 6864,
+        "stale": 24,
+        "unfilled": 153636
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 2618.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1135900,
+      "sha256": "bb600e81f2065649a4c7b7bdfabe1758e59310525aa332e31203835034acab34"
+    },
+    "stale_equity_marks": 11,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3698.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 3166686,
+      "sha256": "272f6d8ac29d14098c27d9fdaf95795ac5ed371024a000f279feaa38cf5605e1"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2026-05-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 6,
+      "excluded": 1,
+      "median_receipt_gap_us": 36489.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 243007,
+      "sha256": "002ce60f7e868a367b03739b5ad2dc2e4c4c7837947b4431c73463fd35481798"
+    },
+    "eligible": 172498,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 13327,
+        "labelled": 13325,
+        "post_only_reject": 4562,
+        "stale": 216,
+        "unfilled": 154555
+      },
+      "fast": {
+        "filled": 14397,
+        "labelled": 14395,
+        "post_only_reject": 2310,
+        "stale": 186,
+        "unfilled": 155767
+      },
+      "queue": {
+        "filled": 13757,
+        "labelled": 13755,
+        "post_only_reject": 4562,
+        "stale": 216,
+        "unfilled": 154125
+      },
+      "slow": {
+        "filled": 12144,
+        "labelled": 12141,
+        "post_only_reject": 7739,
+        "stale": 264,
+        "unfilled": 152513
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 36702.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1055544,
+      "sha256": "4543286392d9f18c86dd02a628e0897e314a619c3d44796ff2dddc0e350ef750"
+    },
+    "stale_equity_marks": 76,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 39348.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1507713,
+      "sha256": "0cce8768f7899328b09fa705bd314252f760e7118afe2574ace7438d8de79e36"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2026-06-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 16,
+      "median_receipt_gap_us": 62977.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 114622,
+      "sha256": "432d057995bb1333be5397a9f566bf9b6aa20251390872f9c88ee028c0b786a7"
+    },
+    "eligible": 172646,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 18137,
+        "labelled": 18136,
+        "post_only_reject": 4611,
+        "stale": 14,
+        "unfilled": 149898
+      },
+      "fast": {
+        "filled": 19544,
+        "labelled": 19543,
+        "post_only_reject": 1779,
+        "stale": 14,
+        "unfilled": 151323
+      },
+      "queue": {
+        "filled": 18824,
+        "labelled": 18823,
+        "post_only_reject": 4611,
+        "stale": 14,
+        "unfilled": 149211
+      },
+      "slow": {
+        "filled": 16244,
+        "labelled": 16243,
+        "post_only_reject": 9092,
+        "stale": 14,
+        "unfilled": 147310
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 2265.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1856790,
+      "sha256": "9e54a9d422d0861b383d525fe97c84267f1eec5fc8ad1320e95761582ae16891"
+    },
+    "stale_equity_marks": 3,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3232.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 4445372,
+      "sha256": "f1f695bf6ef198f209a115250d1b99194bb21dfa4693cab2dcb4a10a969be53e"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2026-06-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 1,
+      "excluded": 1,
+      "median_receipt_gap_us": 49716.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 263344,
+      "sha256": "28d421eee66fe367844221ecf763f052bd588ea7306b068adb6882daf5a7a0ac"
+    },
+    "eligible": 172582,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 20226,
+        "labelled": 20223,
+        "post_only_reject": 7282,
+        "stale": 94,
+        "unfilled": 145058
+      },
+      "fast": {
+        "filled": 21951,
+        "labelled": 21948,
+        "post_only_reject": 3906,
+        "stale": 86,
+        "unfilled": 146717
+      },
+      "queue": {
+        "filled": 20659,
+        "labelled": 20655,
+        "post_only_reject": 7282,
+        "stale": 94,
+        "unfilled": 144625
+      },
+      "slow": {
+        "filled": 17613,
+        "labelled": 17609,
+        "post_only_reject": 12785,
+        "stale": 124,
+        "unfilled": 142138
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 49962.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1385460,
+      "sha256": "06efc6168ce3cec0d876bbd89cd0871bb798d550b5b0772d819867fb64629c34"
+    },
+    "stale_equity_marks": 39,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 52115.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 2307089,
+      "sha256": "2ad2c007369518e3fec3a8ff36b1cf89ab31d3325252f7bd4b48d824f1287708"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2026-07-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 11,
+      "median_receipt_gap_us": 62066.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 119575,
+      "sha256": "c78ac71a5aa98a17b2cfbfff83e43d05b1355b6c09f0cf6ddb3b5520b0d7da99"
+    },
+    "eligible": 172632,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 23971,
+        "labelled": 23968,
+        "post_only_reject": 6996,
+        "stale": 32,
+        "unfilled": 141661
+      },
+      "fast": {
+        "filled": 26689,
+        "labelled": 26685,
+        "post_only_reject": 2536,
+        "stale": 32,
+        "unfilled": 143403
+      },
+      "queue": {
+        "filled": 24626,
+        "labelled": 24623,
+        "post_only_reject": 6996,
+        "stale": 32,
+        "unfilled": 141006
+      },
+      "slow": {
+        "filled": 20620,
+        "labelled": 20617,
+        "post_only_reject": 13476,
+        "stale": 32,
+        "unfilled": 138532
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 2100.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1914534,
+      "sha256": "ff66c4ced54ac9c0a3bfcf79ca941717323bcc0f7c50a452bf9c3b45e8e36ed2"
+    },
+    "stale_equity_marks": 10,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3430.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 5218302,
+      "sha256": "eefc51c11e55b6d0224e760479bff87fc1f052773ae3c8ae08700395fa229a87"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2026-07-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 4,
+      "excluded": 1,
+      "median_receipt_gap_us": 36398.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 294996,
+      "sha256": "ac5913825c7940cd66dee45d2c2b3a401be6f6bd274a33125c3bf35f88f5f57f"
+    },
+    "eligible": 172646,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 24894,
+        "labelled": 24893,
+        "post_only_reject": 8961,
+        "stale": 16,
+        "unfilled": 138789
+      },
+      "fast": {
+        "filled": 27074,
+        "labelled": 27073,
+        "post_only_reject": 4841,
+        "stale": 16,
+        "unfilled": 140729
+      },
+      "queue": {
+        "filled": 25435,
+        "labelled": 25434,
+        "post_only_reject": 8961,
+        "stale": 16,
+        "unfilled": 138248
+      },
+      "slow": {
+        "filled": 21102,
+        "labelled": 21101,
+        "post_only_reject": 16013,
+        "stale": 20,
+        "unfilled": 135525
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 36802.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1617066,
+      "sha256": "b7094d4a447a2bb99e4a747e4f650d047030304e832d4ac5dab5e95dccf5bfc1"
+    },
+    "stale_equity_marks": 8,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 39502.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 2997856,
+      "sha256": "c94597b39417d4e5e009b1c708cc0bbd111232dc333c8476399309231d67cac2"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2026-08-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 1,
+      "median_receipt_gap_us": 63786.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 96681,
+      "sha256": "a9887d7699f05df661f061f28e05e145957e71218c7a0162e4092c9264874422"
+    },
+    "eligible": 172536,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 3777,
+        "labelled": 3773,
+        "post_only_reject": 913,
+        "stale": 124,
+        "unfilled": 167846
+      },
+      "fast": {
+        "filled": 4022,
+        "labelled": 4018,
+        "post_only_reject": 341,
+        "stale": 124,
+        "unfilled": 168173
+      },
+      "queue": {
+        "filled": 3874,
+        "labelled": 3870,
+        "post_only_reject": 913,
+        "stale": 124,
+        "unfilled": 167749
+      },
+      "slow": {
+        "filled": 3461,
+        "labelled": 3458,
+        "post_only_reject": 1890,
+        "stale": 124,
+        "unfilled": 167185
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 2598.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1037226,
+      "sha256": "8cf82a51568270dfaf303d8df725596b1748a8dfc79fbc1bc2a0f687dcd2e3b1"
+    },
+    "stale_equity_marks": 59,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 2948.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1073872,
+      "sha256": "27622702d5e33e6d374ec3d6f9040e8d7550ca9229641bccb6289d64256e4afe"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2026-08-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 7,
+      "excluded": 1,
+      "median_receipt_gap_us": 37014.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 142285,
+      "sha256": "f25ab55ce5c40a22e16aad40c880c66e2e35ee80302ed91b79647eba85612971"
+    },
+    "eligible": 172474,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 4152,
+        "labelled": 4150,
+        "post_only_reject": 1240,
+        "stale": 250,
+        "unfilled": 167018
+      },
+      "fast": {
+        "filled": 4366,
+        "labelled": 4365,
+        "post_only_reject": 641,
+        "stale": 198,
+        "unfilled": 167455
+      },
+      "queue": {
+        "filled": 4243,
+        "labelled": 4241,
+        "post_only_reject": 1240,
+        "stale": 250,
+        "unfilled": 166927
+      },
+      "slow": {
+        "filled": 3735,
+        "labelled": 3732,
+        "post_only_reject": 2355,
+        "stale": 264,
+        "unfilled": 166306
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 36562.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 770209,
+      "sha256": "b73a0c05c74ce3e266056683d9224fc5019c0e54aaf0f802ace0a08fe671c0eb"
+    },
+    "stale_equity_marks": 88,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 39962.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 530577,
+      "sha256": "b85d6c0a9f378b249c673215a1afdb383035059e4f0cf9b60b3f47e1ca75c6db"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2026-09-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 2,
+      "median_receipt_gap_us": 67578.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 112367,
+      "sha256": "636144962f3857d81f36d77a125163664efdbad10ac1d9feb5bf15bc4e4acdfb"
+    },
+    "eligible": 172652,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 15697,
+        "labelled": 15697,
+        "post_only_reject": 3962,
+        "stale": 8,
+        "unfilled": 152993
+      },
+      "fast": {
+        "filled": 16975,
+        "labelled": 16975,
+        "post_only_reject": 1442,
+        "stale": 8,
+        "unfilled": 154235
+      },
+      "queue": {
+        "filled": 16354,
+        "labelled": 16354,
+        "post_only_reject": 3962,
+        "stale": 8,
+        "unfilled": 152336
+      },
+      "slow": {
+        "filled": 13995,
+        "labelled": 13995,
+        "post_only_reject": 7905,
+        "stale": 10,
+        "unfilled": 150750
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 2395.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1893504,
+      "sha256": "9ba4b4763cf5ad96f501815764eefdfb840ae97bbed6f2c7d019e303da4cd4c8"
+    },
+    "stale_equity_marks": 1,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3126.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 3602361,
+      "sha256": "2686d38f10b30df1dd0d3058fe0efda5fc89e6f427b57d1e3c231ceda3ee4430"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2026-09-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 2,
+      "excluded": 1,
+      "median_receipt_gap_us": 36904.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 244575,
+      "sha256": "851dd3d1ed78fbdc0cf35cbbf4c7c28cad63783531b8408829873d1c2b3b01d0"
+    },
+    "eligible": 172588,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 16608,
+        "labelled": 16605,
+        "post_only_reject": 5402,
+        "stale": 90,
+        "unfilled": 150560
+      },
+      "fast": {
+        "filled": 17790,
+        "labelled": 17787,
+        "post_only_reject": 2857,
+        "stale": 78,
+        "unfilled": 151935
+      },
+      "queue": {
+        "filled": 17167,
+        "labelled": 17164,
+        "post_only_reject": 5402,
+        "stale": 90,
+        "unfilled": 150001
+      },
+      "slow": {
+        "filled": 14579,
+        "labelled": 14576,
+        "post_only_reject": 9984,
+        "stale": 100,
+        "unfilled": 147997
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 36488.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1378094,
+      "sha256": "463228ff6915a7aac4a93a2572fa16cb56219780973a0c191823e1ddcabf77b5"
+    },
+    "stale_equity_marks": 36,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 39441.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 2017317,
+      "sha256": "25ff55e4433f2cc9efcc81e91dbac39a29f0c7eeb1cc3e210a0ea5853fc215ea"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2026-10-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 2,
+      "median_receipt_gap_us": 60205.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 112029,
+      "sha256": "06d8d20e872cbf435698bcdedc87d54b3ca9f8f0aac99070369787c30a0e0458"
+    },
+    "eligible": 172658,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 16925,
+        "labelled": 16924,
+        "post_only_reject": 4400,
+        "stale": 2,
+        "unfilled": 151333
+      },
+      "fast": {
+        "filled": 18521,
+        "labelled": 18520,
+        "post_only_reject": 1509,
+        "stale": 2,
+        "unfilled": 152628
+      },
+      "queue": {
+        "filled": 17431,
+        "labelled": 17430,
+        "post_only_reject": 4400,
+        "stale": 2,
+        "unfilled": 150827
+      },
+      "slow": {
+        "filled": 14549,
+        "labelled": 14548,
+        "post_only_reject": 9109,
+        "stale": 2,
+        "unfilled": 149000
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 1826.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1848343,
+      "sha256": "b7b1cabb3899db6d1a91ba87920a6a4a5dd5786a3fe2eb133ea781ec84c94d34"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3073.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 3246752,
+      "sha256": "340154b7b0c23e93bc600a318004ef805716c6a94a676421369e3f7df4d16cb3"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2026-10-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 37387.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 248126,
+      "sha256": "af63004d8ce828dbb0f7a741776163090d63200f5cb0ff5ff8ac1a83631e814d"
+    },
+    "eligible": 172604,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 18926,
+        "labelled": 18923,
+        "post_only_reject": 6190,
+        "stale": 68,
+        "unfilled": 147476
+      },
+      "fast": {
+        "filled": 20436,
+        "labelled": 20432,
+        "post_only_reject": 3225,
+        "stale": 60,
+        "unfilled": 148939
+      },
+      "queue": {
+        "filled": 19294,
+        "labelled": 19291,
+        "post_only_reject": 6190,
+        "stale": 68,
+        "unfilled": 147108
+      },
+      "slow": {
+        "filled": 16056,
+        "labelled": 16054,
+        "post_only_reject": 11750,
+        "stale": 78,
+        "unfilled": 144776
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 37200.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1311333,
+      "sha256": "021c7cd3437b0ba14331a387de00dea7d622098964e0a268e865896584f8781a"
+    },
+    "stale_equity_marks": 25,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 39888.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1475829,
+      "sha256": "abf7e614b2d6b45dbfa85bdc79432228fa034cbbdba9b7a470078d14abf3c7b6"
+    },
+    "venue": "bybit"
+  },
+  {
+    "day": "2026-11-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 60218.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 98211,
+      "sha256": "71963e8235106ae36fe386ef0fbd52b078df48ea854d09d814469eddeed58a8c"
+    },
+    "eligible": 172660,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 4413,
+        "labelled": 4413,
+        "post_only_reject": 1023,
+        "stale": 0,
+        "unfilled": 167224
+      },
+      "fast": {
+        "filled": 4712,
+        "labelled": 4712,
+        "post_only_reject": 327,
+        "stale": 0,
+        "unfilled": 167621
+      },
+      "queue": {
+        "filled": 4569,
+        "labelled": 4569,
+        "post_only_reject": 1023,
+        "stale": 0,
+        "unfilled": 167068
+      },
+      "slow": {
+        "filled": 4093,
+        "labelled": 4093,
+        "post_only_reject": 2060,
+        "stale": 0,
+        "unfilled": 166507
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 2653.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1439837,
+      "sha256": "d06e2c9e412b2de4b38c1880a515a7cf85a9aea4c02966fa5f900762e155788b"
+    },
+    "stale_equity_marks": 0,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 3692.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 1190743,
+      "sha256": "635a750afca5659cf7848487a1a8105e9dd8a38ce57254689b77ee7ec596efc4"
+    },
+    "venue": "binance-futures"
+  },
+  {
+    "day": "2026-11-01",
+    "decisions": 86330,
+    "derivative_ticker": {
+      "exchange_reversals": 2,
+      "excluded": 0,
+      "median_receipt_gap_us": 37521.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 156790,
+      "sha256": "8828694d33ad3e94f51867da5822b2627bbee03ac94648ed54178f3da663b098"
+    },
+    "eligible": 172124,
+    "funding_windows": 2,
+    "match_audit": {
+      "base": {
+        "filled": 5070,
+        "labelled": 5062,
+        "post_only_reject": 1441,
+        "stale": 684,
+        "unfilled": 165465
+      },
+      "fast": {
+        "filled": 5275,
+        "labelled": 5267,
+        "post_only_reject": 714,
+        "stale": 604,
+        "unfilled": 166067
+      },
+      "queue": {
+        "filled": 5198,
+        "labelled": 5189,
+        "post_only_reject": 1441,
+        "stale": 684,
+        "unfilled": 165337
+      },
+      "slow": {
+        "filled": 4819,
+        "labelled": 4811,
+        "post_only_reject": 2584,
+        "stale": 832,
+        "unfilled": 164425
+      }
+    },
+    "missing_funding_windows": 0,
+    "quotes": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 36793.0,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 649728,
+      "sha256": "a90f78f0a79d3abcc97bf633868f72e1b7d32ec818c5f3512b6d7ed282735adc"
+    },
+    "stale_equity_marks": 285,
+    "symbol": "BTCUSDT",
+    "trades": {
+      "exchange_reversals": 0,
+      "excluded": 0,
+      "median_receipt_gap_us": 39219.5,
+      "negative_lag_rows": 0,
+      "receipt_reversals": 0,
+      "rows": 360226,
+      "sha256": "02345424b1b108953448e070c29ceba742052bbc25570dc1cc47dee42ac72398"
+    },
+    "venue": "bybit"
+  }
+]

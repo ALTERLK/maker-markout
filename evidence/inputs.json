@@ -1,0 +1,866 @@
+{
+  "binance-futures/derivative_ticker/2023/12/01/BTCUSDT.csv.gz": {
+    "bytes": 1782304,
+    "sha256": "d61a3dfdcbf66d60f77f4c777cda9bbc414887ef04aeddaae59101e42f858f63"
+  },
+  "binance-futures/derivative_ticker/2024/01/01/BTCUSDT.csv.gz": {
+    "bytes": 1721805,
+    "sha256": "1573e6463a22dccb005039bce3ba3cce2ef57541ec41f93b9140e2d8c3488cc9"
+  },
+  "binance-futures/derivative_ticker/2024/02/01/BTCUSDT.csv.gz": {
+    "bytes": 1806502,
+    "sha256": "1b063321a7d944796a9122a993fd5c82325b75db4fa212011ad791656fe4c52d"
+  },
+  "binance-futures/derivative_ticker/2024/03/01/BTCUSDT.csv.gz": {
+    "bytes": 1946524,
+    "sha256": "d0a4c48b01fcde7a082fa2dcc428662a621ec7d9aa859bfc123b6c5ec94fe10b"
+  },
+  "binance-futures/derivative_ticker/2024/04/01/BTCUSDT.csv.gz": {
+    "bytes": 1884736,
+    "sha256": "de4a62760609c6fd5ac59302e9895863ca4e8e4681868624552375e6ae0f6fa8"
+  },
+  "binance-futures/derivative_ticker/2024/05/01/BTCUSDT.csv.gz": {
+    "bytes": 2174363,
+    "sha256": "26c3926f96f99fb5dca90c92c50da0d6f80fcd9f4e61e0ff4e71eb8925cefb7f"
+  },
+  "binance-futures/derivative_ticker/2024/06/01/BTCUSDT.csv.gz": {
+    "bytes": 1732367,
+    "sha256": "b847e9518c94f7fe77e9360cfdae2230fabe52e7eeb4f9ac5f965fea97fa0edd"
+  },
+  "binance-futures/derivative_ticker/2024/07/01/BTCUSDT.csv.gz": {
+    "bytes": 1942102,
+    "sha256": "3df826c09dbf7a1a29065a2757b3a7a529c15debf224bad5302e248b1eb384e6"
+  },
+  "binance-futures/derivative_ticker/2024/08/01/BTCUSDT.csv.gz": {
+    "bytes": 2092748,
+    "sha256": "8f5d90c23f603af2e8b6f084401f8d0196abb8a43e65178a67249dc7cc22ce19"
+  },
+  "binance-futures/derivative_ticker/2024/09/01/BTCUSDT.csv.gz": {
+    "bytes": 1998937,
+    "sha256": "58812f8d195107ad52072d4a9da240838342ed76b0f1fbf3d58216f9379f95cf"
+  },
+  "binance-futures/derivative_ticker/2024/10/01/BTCUSDT.csv.gz": {
+    "bytes": 1921740,
+    "sha256": "a9bc8c06b2926d77262033aeddedad82353f972a6e8dee4f438fa626f231f039"
+  },
+  "binance-futures/derivative_ticker/2024/11/01/BTCUSDT.csv.gz": {
+    "bytes": 1989616,
+    "sha256": "9caad3b83321ed1c7891507a12fc78f87fc56f2d0f0ec43a4f1f878c48ca9f5e"
+  },
+  "binance-futures/derivative_ticker/2024/12/01/BTCUSDT.csv.gz": {
+    "bytes": 1879903,
+    "sha256": "7b35754c4f55003c211810aed7be586d6c9d64ee9cda340c80190e91012b939d"
+  },
+  "binance-futures/derivative_ticker/2025/01/01/BTCUSDT.csv.gz": {
+    "bytes": 1936819,
+    "sha256": "1582666e4b211bfc85776a381f8ffb1d57732e4e8d10d7ee6f6e79d66cf085c9"
+  },
+  "binance-futures/derivative_ticker/2025/02/01/BTCUSDT.csv.gz": {
+    "bytes": 1838373,
+    "sha256": "8d29cf81f6a7b91348bfd6c3270fe7745b715a9316e9441bf0d494209af11ee5"
+  },
+  "binance-futures/derivative_ticker/2025/03/01/BTCUSDT.csv.gz": {
+    "bytes": 2005312,
+    "sha256": "fb2e33e287dbd48e554a9d18b7d6af48c6b791b8cbfef0ac7f7d8a1c6bf6ecd4"
+  },
+  "binance-futures/derivative_ticker/2025/04/01/BTCUSDT.csv.gz": {
+    "bytes": 1967447,
+    "sha256": "4576fb8171e5c25a9948394ab399b8dd673aee207d8a6ad2140543027a408547"
+  },
+  "binance-futures/derivative_ticker/2025/05/01/BTCUSDT.csv.gz": {
+    "bytes": 1984144,
+    "sha256": "4ed53d552927ce96d35c8674930879c9ea1ac9955f3bd4e279ea4f92e48f83ea"
+  },
+  "binance-futures/derivative_ticker/2025/06/01/BTCUSDT.csv.gz": {
+    "bytes": 1809703,
+    "sha256": "20bb671d777e8e2dfa9aa37c18b2894c917d6bbfc32a37ed0d7ac48cbcfca978"
+  },
+  "binance-futures/derivative_ticker/2025/07/01/BTCUSDT.csv.gz": {
+    "bytes": 1850238,
+    "sha256": "86a429ac60ff2e2b86ed8ad5bd66765d6c9181d90716433dc93bdaaca830770b"
+  },
+  "binance-futures/derivative_ticker/2025/08/01/BTCUSDT.csv.gz": {
+    "bytes": 2079328,
+    "sha256": "bd81ab87a4efff09983cc78a163ee020b26b7cf8962e75e0941aefafaadcc38b"
+  },
+  "binance-futures/derivative_ticker/2025/09/01/BTCUSDT.csv.gz": {
+    "bytes": 2031809,
+    "sha256": "20e91bd26bf0f472762d0765646f0ee3acfe0529d32856872dacc02d31ced191"
+  },
+  "binance-futures/derivative_ticker/2025/10/01/BTCUSDT.csv.gz": {
+    "bytes": 1853667,
+    "sha256": "e7e293d85671a7cb6bf651be878613729b60f611f32ad05a370070b4f630d3e9"
+  },
+  "binance-futures/derivative_ticker/2025/11/01/BTCUSDT.csv.gz": {
+    "bytes": 1660887,
+    "sha256": "8f87f93bfd9a670ad27fe88488659a7c1861c340bc7fbb3be14702cf87fa1ed4"
+  },
+  "binance-futures/derivative_ticker/2025/12/01/BTCUSDT.csv.gz": {
+    "bytes": 2111856,
+    "sha256": "eb5dbbe8d7097aa90ae7501d3d45a37068a40259942640933745bd6dcead03c0"
+  },
+  "binance-futures/derivative_ticker/2026/01/01/BTCUSDT.csv.gz": {
+    "bytes": 1574764,
+    "sha256": "dab2e8bf2b1ac1a5941ec31de0244817dff58b9791e62702cd39dbc7491b4b4a"
+  },
+  "binance-futures/derivative_ticker/2026/02/01/BTCUSDT.csv.gz": {
+    "bytes": 2116072,
+    "sha256": "a482ca6d73ae1b32649870a4b7eb0fa61f43203e540bf0f2fb2557a59f4a9da8"
+  },
+  "binance-futures/derivative_ticker/2026/03/01/BTCUSDT.csv.gz": {
+    "bytes": 2012760,
+    "sha256": "b028ec11ddd9a3418053313398d99050a27c8cde47ca497b19905fc77d4963ec"
+  },
+  "binance-futures/derivative_ticker/2026/04/01/BTCUSDT.csv.gz": {
+    "bytes": 1960490,
+    "sha256": "42e130e0f5591d05e5205081c81e1c05ccff9035538c6fea2e35556f8617691f"
+  },
+  "binance-futures/derivative_ticker/2026/05/01/BTCUSDT.csv.gz": {
+    "bytes": 1825230,
+    "sha256": "874320818628021d7f003e8905dd4fe86cdd6dae7f75fcdc5970364726fb7bd5"
+  },
+  "binance-futures/derivative_ticker/2026/06/01/BTCUSDT.csv.gz": {
+    "bytes": 1849586,
+    "sha256": "432d057995bb1333be5397a9f566bf9b6aa20251390872f9c88ee028c0b786a7"
+  },
+  "binance-futures/derivative_ticker/2026/07/01/BTCUSDT.csv.gz": {
+    "bytes": 1944814,
+    "sha256": "c78ac71a5aa98a17b2cfbfff83e43d05b1355b6c09f0cf6ddb3b5520b0d7da99"
+  },
+  "binance-futures/derivative_ticker/2026/08/01/BTCUSDT.csv.gz": {
+    "bytes": 1422904,
+    "sha256": "a9887d7699f05df661f061f28e05e145957e71218c7a0162e4092c9264874422"
+  },
+  "binance-futures/derivative_ticker/2026/09/01/BTCUSDT.csv.gz": {
+    "bytes": 1800753,
+    "sha256": "636144962f3857d81f36d77a125163664efdbad10ac1d9feb5bf15bc4e4acdfb"
+  },
+  "binance-futures/derivative_ticker/2026/10/01/BTCUSDT.csv.gz": {
+    "bytes": 1790106,
+    "sha256": "06d8d20e872cbf435698bcdedc87d54b3ca9f8f0aac99070369787c30a0e0458"
+  },
+  "binance-futures/derivative_ticker/2026/11/01/BTCUSDT.csv.gz": {
+    "bytes": 1431960,
+    "sha256": "71963e8235106ae36fe386ef0fbd52b078df48ea854d09d814469eddeed58a8c"
+  },
+  "binance-futures/quotes/2023/12/01/BTCUSDT.csv.gz": {
+    "bytes": 18210422,
+    "sha256": "1c26deddfa3eca2e3c0194953dbe7860c0a06ed5699aca853d4368a53f079f65"
+  },
+  "binance-futures/quotes/2024/01/01/BTCUSDT.csv.gz": {
+    "bytes": 15647426,
+    "sha256": "bc0c632b31ba5d6f1486e4e2ff88e508fb75ddf80137b4f0752a8af54529124d"
+  },
+  "binance-futures/quotes/2024/02/01/BTCUSDT.csv.gz": {
+    "bytes": 17241687,
+    "sha256": "f4a367aa29da77b9a222403cfc5299a850c028835fd22a6ac380691be6c4c3fa"
+  },
+  "binance-futures/quotes/2024/03/01/BTCUSDT.csv.gz": {
+    "bytes": 19762133,
+    "sha256": "c27ecf806846620603cd0ef6f9698f35cc8f5445ab8b0f00937ee12816c0274c"
+  },
+  "binance-futures/quotes/2024/04/01/BTCUSDT.csv.gz": {
+    "bytes": 18365939,
+    "sha256": "cdface04d6345d3203bb98c0f5ab6e9fedea905f63a54c413692105ad7a41088"
+  },
+  "binance-futures/quotes/2024/05/01/BTCUSDT.csv.gz": {
+    "bytes": 21640459,
+    "sha256": "1a47b06a81ddfdeefd4b6198208078ab9228305002a0302d660564399163e03c"
+  },
+  "binance-futures/quotes/2024/06/01/BTCUSDT.csv.gz": {
+    "bytes": 14062921,
+    "sha256": "fe2860ed31af7cbdd644996dd14534ec2671d6844e8860307e61855ca8f3062c"
+  },
+  "binance-futures/quotes/2024/07/01/BTCUSDT.csv.gz": {
+    "bytes": 16807845,
+    "sha256": "6f55f511d0a9a15fa0f44c24b79fd319e461c0516ea01c82582559ca16637739"
+  },
+  "binance-futures/quotes/2024/08/01/BTCUSDT.csv.gz": {
+    "bytes": 20921888,
+    "sha256": "596afb802ae0d172a73fb28f3bfd274c6f12b9baba7b9e33ea74135301537785"
+  },
+  "binance-futures/quotes/2024/09/01/BTCUSDT.csv.gz": {
+    "bytes": 17604495,
+    "sha256": "2a4ae7ac14a0fdbedd1f6af89fd7b9539b17bc52c4d2ca77417a35762fa27a3a"
+  },
+  "binance-futures/quotes/2024/10/01/BTCUSDT.csv.gz": {
+    "bytes": 19598816,
+    "sha256": "2b5c36a144eebae67b08a844794fe0443b10d649aba999a94ef981612a0d6f08"
+  },
+  "binance-futures/quotes/2024/11/01/BTCUSDT.csv.gz": {
+    "bytes": 19283107,
+    "sha256": "24e369cb3c96de3da6bf600400fbabecf9a950dbf76096ef8284e04ad96d4c47"
+  },
+  "binance-futures/quotes/2024/12/01/BTCUSDT.csv.gz": {
+    "bytes": 16980697,
+    "sha256": "0ec281ec30c2c3aa43d0d2af9c9af95ab90b24c28c55edd39d80e661c91e302d"
+  },
+  "binance-futures/quotes/2025/01/01/BTCUSDT.csv.gz": {
+    "bytes": 14969897,
+    "sha256": "dee988fc250b1f9663074bb49fb2cfb6d4408de8704c6d9616456b4304b600c5"
+  },
+  "binance-futures/quotes/2025/02/01/BTCUSDT.csv.gz": {
+    "bytes": 15989153,
+    "sha256": "215c0a25afabe5b7215c4a720342a8a4f0128b2c9dec44515381c0e5f11b5697"
+  },
+  "binance-futures/quotes/2025/03/01/BTCUSDT.csv.gz": {
+    "bytes": 18798429,
+    "sha256": "f9d98a2d514c77844abb3983b17450e81f316f59f427eb884f2db9a800b0e2df"
+  },
+  "binance-futures/quotes/2025/04/01/BTCUSDT.csv.gz": {
+    "bytes": 19221924,
+    "sha256": "723302d20d4b7f5d45a666f952b3656e0f54548e0eb123f59d293925b4e130ea"
+  },
+  "binance-futures/quotes/2025/05/01/BTCUSDT.csv.gz": {
+    "bytes": 16760924,
+    "sha256": "94552e1b43b7cf850d757c6cfb16e6f1a2325729d571e59679b85890fa6fc5fa"
+  },
+  "binance-futures/quotes/2025/06/01/BTCUSDT.csv.gz": {
+    "bytes": 16335440,
+    "sha256": "36d554d8a4abcf0d72c69d2229c0dd2155702ecdeb32c990c132b074e7f38513"
+  },
+  "binance-futures/quotes/2025/07/01/BTCUSDT.csv.gz": {
+    "bytes": 16749508,
+    "sha256": "897e3a3f0c2b52628bfaab8cb68b2eeaf7575df8a3dc421e62f2b97de1ad8287"
+  },
+  "binance-futures/quotes/2025/08/01/BTCUSDT.csv.gz": {
+    "bytes": 21241661,
+    "sha256": "8a1cd1a44520fcd433f428b57fac7d779dcc2fb74e4f0619923d1b7fa2db7f56"
+  },
+  "binance-futures/quotes/2025/09/01/BTCUSDT.csv.gz": {
+    "bytes": 18893471,
+    "sha256": "2904386a77f564a37aa2b05cad634b5a497c0ec33bc2ee9e3cedd78c6794aff6"
+  },
+  "binance-futures/quotes/2025/10/01/BTCUSDT.csv.gz": {
+    "bytes": 17750974,
+    "sha256": "b6e743898e4bf23c429e269b595a172506552acf2d90c8d06c4f1ad455db9deb"
+  },
+  "binance-futures/quotes/2025/11/01/BTCUSDT.csv.gz": {
+    "bytes": 13051907,
+    "sha256": "b8ecb7df4ca59d630a1621df265c82d67d4b20e72042ae5d25b531b22598ec32"
+  },
+  "binance-futures/quotes/2025/12/01/BTCUSDT.csv.gz": {
+    "bytes": 19318209,
+    "sha256": "b48839bcc3168de5101d9e9cb2bff1e4dfc3bafbc8e25bb6a26f8ebbb6167e3c"
+  },
+  "binance-futures/quotes/2026/01/01/BTCUSDT.csv.gz": {
+    "bytes": 10352785,
+    "sha256": "90cbc80ce2657f15b289f19aca84c70866154bb6c36ef3999508f23a58dc29d6"
+  },
+  "binance-futures/quotes/2026/02/01/BTCUSDT.csv.gz": {
+    "bytes": 17429087,
+    "sha256": "d8e10873138fbe3ab810e45d909b3da051384bbe32f2f7dafbb09b86ff9b4d93"
+  },
+  "binance-futures/quotes/2026/03/01/BTCUSDT.csv.gz": {
+    "bytes": 16427682,
+    "sha256": "0985a435f87efce077607bf9da1f41108f70ec2c1a933a1748665fd9dc658ef6"
+  },
+  "binance-futures/quotes/2026/04/01/BTCUSDT.csv.gz": {
+    "bytes": 16656428,
+    "sha256": "b3d6784551e2608c1a6abe5ab030ea8c284149272bcf847d91c6b95aa8a9c259"
+  },
+  "binance-futures/quotes/2026/05/01/BTCUSDT.csv.gz": {
+    "bytes": 15256829,
+    "sha256": "bb600e81f2065649a4c7b7bdfabe1758e59310525aa332e31203835034acab34"
+  },
+  "binance-futures/quotes/2026/06/01/BTCUSDT.csv.gz": {
+    "bytes": 24494899,
+    "sha256": "9e54a9d422d0861b383d525fe97c84267f1eec5fc8ad1320e95761582ae16891"
+  },
+  "binance-futures/quotes/2026/07/01/BTCUSDT.csv.gz": {
+    "bytes": 25766346,
+    "sha256": "ff66c4ced54ac9c0a3bfcf79ca941717323bcc0f7c50a452bf9c3b45e8e36ed2"
+  },
+  "binance-futures/quotes/2026/08/01/BTCUSDT.csv.gz": {
+    "bytes": 12937638,
+    "sha256": "8cf82a51568270dfaf303d8df725596b1748a8dfc79fbc1bc2a0f687dcd2e3b1"
+  },
+  "binance-futures/quotes/2026/09/01/BTCUSDT.csv.gz": {
+    "bytes": 24635179,
+    "sha256": "9ba4b4763cf5ad96f501815764eefdfb840ae97bbed6f2c7d019e303da4cd4c8"
+  },
+  "binance-futures/quotes/2026/10/01/BTCUSDT.csv.gz": {
+    "bytes": 24034504,
+    "sha256": "b7b1cabb3899db6d1a91ba87920a6a4a5dd5786a3fe2eb133ea781ec84c94d34"
+  },
+  "binance-futures/quotes/2026/11/01/BTCUSDT.csv.gz": {
+    "bytes": 17613470,
+    "sha256": "d06e2c9e412b2de4b38c1880a515a7cf85a9aea4c02966fa5f900762e155788b"
+  },
+  "binance-futures/trades/2023/12/01/BTCUSDT.csv.gz": {
+    "bytes": 30348047,
+    "sha256": "c47a3cff99d6d98d3929bf4b6c95d0ba7b3f3c1f6a56d13cba6b61a7bb186eac"
+  },
+  "binance-futures/trades/2024/01/01/BTCUSDT.csv.gz": {
+    "bytes": 20848659,
+    "sha256": "8387c9d605f986bb6bde754735f5f9c2440ec76908f0d143af1b9282cefe981a"
+  },
+  "binance-futures/trades/2024/02/01/BTCUSDT.csv.gz": {
+    "bytes": 29935161,
+    "sha256": "52cc6509702087d39e46964e789d4a904e832896103c9c24c0670d0a56acb86c"
+  },
+  "binance-futures/trades/2024/03/01/BTCUSDT.csv.gz": {
+    "bytes": 38250629,
+    "sha256": "5ace8214ca1ad04e8247f34021adaa43e8b70340c701977fb97bf2af5bdbe4a3"
+  },
+  "binance-futures/trades/2024/04/01/BTCUSDT.csv.gz": {
+    "bytes": 36211468,
+    "sha256": "c6d5704d9ea9f8c770f478e7122629591fdfbf02b6311aed6fdf30482563cb82"
+  },
+  "binance-futures/trades/2024/05/01/BTCUSDT.csv.gz": {
+    "bytes": 68127645,
+    "sha256": "dc1b4192723868c0a5b89b2bef83deb0a620424c197c30fb9aeaecd629b734ed"
+  },
+  "binance-futures/trades/2024/06/01/BTCUSDT.csv.gz": {
+    "bytes": 8478257,
+    "sha256": "e06e6902673882789246f2bd3931b46e6027f88030d298ebc922ac6381fc2687"
+  },
+  "binance-futures/trades/2024/07/01/BTCUSDT.csv.gz": {
+    "bytes": 21281017,
+    "sha256": "58f06d337fae55be7fa1019ca4f62383ea2381bf69bc7a7e58497d96e34a0d0c"
+  },
+  "binance-futures/trades/2024/08/01/BTCUSDT.csv.gz": {
+    "bytes": 39694804,
+    "sha256": "4ab6ac6462f3b4e20a87f2634958b73d92e95d08aeb1e97f034428b06354bd3d"
+  },
+  "binance-futures/trades/2024/09/01/BTCUSDT.csv.gz": {
+    "bytes": 28371011,
+    "sha256": "d704f37d42ebf46b55a8f7dcaf0fea464e0915b333b167ce08811aa179274ed4"
+  },
+  "binance-futures/trades/2024/10/01/BTCUSDT.csv.gz": {
+    "bytes": 47881495,
+    "sha256": "7b59454dbc5f8eac0b88d093b73adb016a7a4493940399a5ecd14d29d2cb3ec4"
+  },
+  "binance-futures/trades/2024/11/01/BTCUSDT.csv.gz": {
+    "bytes": 42700288,
+    "sha256": "25f250e32b91518939ffd62caa6573726c69e53ec2880bbea9ad89be757bd026"
+  },
+  "binance-futures/trades/2024/12/01/BTCUSDT.csv.gz": {
+    "bytes": 17408459,
+    "sha256": "21e30e4b7fa691789eef1855ae5f7f67c75f0bbbfcfcdbead6ebb9be7c5c8ce2"
+  },
+  "binance-futures/trades/2025/01/01/BTCUSDT.csv.gz": {
+    "bytes": 16993821,
+    "sha256": "99132fafe2f92430c22cc5dd55120495db29a421b33e39651e2efcbae942f549"
+  },
+  "binance-futures/trades/2025/02/01/BTCUSDT.csv.gz": {
+    "bytes": 19404936,
+    "sha256": "58c85c189f5338618c45c01f4ede2bdf9f73e323b92fadb8d84fdc21b5a60b1c"
+  },
+  "binance-futures/trades/2025/03/01/BTCUSDT.csv.gz": {
+    "bytes": 27949678,
+    "sha256": "2aa65da5a6b83fe432838908f7055860012f6db163fb81f6a9707e0f5da37b6e"
+  },
+  "binance-futures/trades/2025/04/01/BTCUSDT.csv.gz": {
+    "bytes": 29898882,
+    "sha256": "dfe2b6571c76db2c2881503ca158659bc1ab0c59200fd63ca82cf71f94fd1fe8"
+  },
+  "binance-futures/trades/2025/05/01/BTCUSDT.csv.gz": {
+    "bytes": 26178488,
+    "sha256": "4ba4e6db08533479bb867bf627d8fa3edb5943833414f4c0a3778aab0e0d7840"
+  },
+  "binance-futures/trades/2025/06/01/BTCUSDT.csv.gz": {
+    "bytes": 17819800,
+    "sha256": "43de7fe038b31e413ae934b8dc35fb2f4d170fd60b60ac88f8e37a8c1c48ccdf"
+  },
+  "binance-futures/trades/2025/07/01/BTCUSDT.csv.gz": {
+    "bytes": 19168472,
+    "sha256": "c57087ff8ff7c9a65d368f5506ff313bdb77c6a48edb65dbbf483d81ce924ba6"
+  },
+  "binance-futures/trades/2025/08/01/BTCUSDT.csv.gz": {
+    "bytes": 41533876,
+    "sha256": "ddcb7f05779c0a3a94bdce8decdd9d25c9ecf60c810b0424588174ca414fc81d"
+  },
+  "binance-futures/trades/2025/09/01/BTCUSDT.csv.gz": {
+    "bytes": 29302095,
+    "sha256": "308f12c63bd022057309db2336a853a5550a1104ef845c443777fd55618a14a3"
+  },
+  "binance-futures/trades/2025/10/01/BTCUSDT.csv.gz": {
+    "bytes": 30951685,
+    "sha256": "f7701a685163e92b8fd76fe68aba42d4908e4a42211092c9071b0ead786d44c7"
+  },
+  "binance-futures/trades/2025/11/01/BTCUSDT.csv.gz": {
+    "bytes": 13102116,
+    "sha256": "d1fa060ffe4aa6937bcd6754dc7aeed8480a0f163b233210e871c0fb238248b3"
+  },
+  "binance-futures/trades/2025/12/01/BTCUSDT.csv.gz": {
+    "bytes": 59913585,
+    "sha256": "70c587a603b739fec775beada5e943ec8d4409b49bbc607bf3cabec5aa35d26f"
+  },
+  "binance-futures/trades/2026/01/01/BTCUSDT.csv.gz": {
+    "bytes": 9691108,
+    "sha256": "e4aaee2b9f85016a5198e0cace5755dbd789c0f6f47ac0fc802c8f4b533833f6"
+  },
+  "binance-futures/trades/2026/02/01/BTCUSDT.csv.gz": {
+    "bytes": 57631972,
+    "sha256": "dfd19ab53abbc90118ce3c861521ecb17dbed6ce7bcc7410c07f296460454508"
+  },
+  "binance-futures/trades/2026/03/01/BTCUSDT.csv.gz": {
+    "bytes": 50842755,
+    "sha256": "50d3762a883f3f1cddc6869bbc2dbaaacf5bb52637ac0b51b85ae4dfcafdcb50"
+  },
+  "binance-futures/trades/2026/04/01/BTCUSDT.csv.gz": {
+    "bytes": 33823287,
+    "sha256": "31959ff7bcf8aae71fe4826987a6cbafc7897c6e881a2d555b89b99ac4def804"
+  },
+  "binance-futures/trades/2026/05/01/BTCUSDT.csv.gz": {
+    "bytes": 26110327,
+    "sha256": "272f6d8ac29d14098c27d9fdaf95795ac5ed371024a000f279feaa38cf5605e1"
+  },
+  "binance-futures/trades/2026/06/01/BTCUSDT.csv.gz": {
+    "bytes": 34960370,
+    "sha256": "f1f695bf6ef198f209a115250d1b99194bb21dfa4693cab2dcb4a10a969be53e"
+  },
+  "binance-futures/trades/2026/07/01/BTCUSDT.csv.gz": {
+    "bytes": 41982532,
+    "sha256": "eefc51c11e55b6d0224e760479bff87fc1f052773ae3c8ae08700395fa229a87"
+  },
+  "binance-futures/trades/2026/08/01/BTCUSDT.csv.gz": {
+    "bytes": 8954358,
+    "sha256": "27622702d5e33e6d374ec3d6f9040e8d7550ca9229641bccb6289d64256e4afe"
+  },
+  "binance-futures/trades/2026/09/01/BTCUSDT.csv.gz": {
+    "bytes": 27906263,
+    "sha256": "2686d38f10b30df1dd0d3058fe0efda5fc89e6f427b57d1e3c231ceda3ee4430"
+  },
+  "binance-futures/trades/2026/10/01/BTCUSDT.csv.gz": {
+    "bytes": 24112509,
+    "sha256": "340154b7b0c23e93bc600a318004ef805716c6a94a676421369e3f7df4d16cb3"
+  },
+  "binance-futures/trades/2026/11/01/BTCUSDT.csv.gz": {
+    "bytes": 9541742,
+    "sha256": "635a750afca5659cf7848487a1a8105e9dd8a38ce57254689b77ee7ec596efc4"
+  },
+  "bybit/derivative_ticker/2023/12/01/BTCUSDT.csv.gz": {
+    "bytes": 1917739,
+    "sha256": "27889f06ff8e0e25557cb44bed784dd04cb9f2caf9221b063aa99137b3bd1c42"
+  },
+  "bybit/derivative_ticker/2024/01/01/BTCUSDT.csv.gz": {
+    "bytes": 1545342,
+    "sha256": "80e5658ea627e87bb372ca80bd0c9f424184b9582b6a551f35b0ce59ede4fffa"
+  },
+  "bybit/derivative_ticker/2024/02/01/BTCUSDT.csv.gz": {
+    "bytes": 1913143,
+    "sha256": "b858d57e506f3a1bb733b78a7d12b2f87cf2051dfa683410e50e44df27c6d1fe"
+  },
+  "bybit/derivative_ticker/2024/03/01/BTCUSDT.csv.gz": {
+    "bytes": 2398433,
+    "sha256": "49fc3505fd75d9a4098d72eceb899d386dd1cc4148e4bd357d3214a22a4ee8be"
+  },
+  "bybit/derivative_ticker/2024/04/01/BTCUSDT.csv.gz": {
+    "bytes": 2030313,
+    "sha256": "4d516be512b8e64bdd3d2db5cf3d904e90932429468d6cc01123db0ab91e1f84"
+  },
+  "bybit/derivative_ticker/2024/05/01/BTCUSDT.csv.gz": {
+    "bytes": 3198663,
+    "sha256": "df7428a097cc3d762f8b24070e84b1c7af0c84d4647ea0d087a261036d640b1e"
+  },
+  "bybit/derivative_ticker/2024/06/01/BTCUSDT.csv.gz": {
+    "bytes": 919447,
+    "sha256": "e44766a1e945744881d6115d1f44c0da3fa67fd105ed463bc7f9adf3a7102182"
+  },
+  "bybit/derivative_ticker/2024/07/01/BTCUSDT.csv.gz": {
+    "bytes": 1586788,
+    "sha256": "96a8fd8a1992a5dafa29eeabafbfd77eecd70f961b8298e0534085783c5654d0"
+  },
+  "bybit/derivative_ticker/2024/08/01/BTCUSDT.csv.gz": {
+    "bytes": 2515325,
+    "sha256": "7e7dd5a603e2e8571e3ac9a7536f5282728ad72e28d4e5df592dea82a3ce5bb3"
+  },
+  "bybit/derivative_ticker/2024/09/01/BTCUSDT.csv.gz": {
+    "bytes": 1932819,
+    "sha256": "8b6ea667c1da9641a7ed824a7fd6060f62e423f3c0feca4d547c28e568c6d5ad"
+  },
+  "bybit/derivative_ticker/2024/10/01/BTCUSDT.csv.gz": {
+    "bytes": 2455218,
+    "sha256": "18799ee04e14f14768a5299856df3068454d0bbbc5a4121921a907db0d42ee84"
+  },
+  "bybit/derivative_ticker/2024/11/01/BTCUSDT.csv.gz": {
+    "bytes": 2353157,
+    "sha256": "c0c31e384385b07ae4a9bee42bee14af66f053f3cc3a02972fd452c268abe4a7"
+  },
+  "bybit/derivative_ticker/2024/12/01/BTCUSDT.csv.gz": {
+    "bytes": 1512662,
+    "sha256": "40388a09e8143d41154b4b5f2975aeba2dcc7350e3ae9bf54db168cea08bdef7"
+  },
+  "bybit/derivative_ticker/2025/01/01/BTCUSDT.csv.gz": {
+    "bytes": 1498570,
+    "sha256": "2785e876a4af20c2823ffdb8eed2a2d281ce9a5b4dbe4829c82975656c92d89c"
+  },
+  "bybit/derivative_ticker/2025/02/01/BTCUSDT.csv.gz": {
+    "bytes": 1435647,
+    "sha256": "1327040986f24d63aafe84aa17e5bc5213c395c59b075e88509b172bcfc09546"
+  },
+  "bybit/derivative_ticker/2025/03/01/BTCUSDT.csv.gz": {
+    "bytes": 1917955,
+    "sha256": "e2fcc444f4d0dd6a9a3b78e7231bade8d35c2286036b74fc3bf73c72b0fe0c32"
+  },
+  "bybit/derivative_ticker/2025/04/01/BTCUSDT.csv.gz": {
+    "bytes": 2814710,
+    "sha256": "bc41bad524bb85e3e99ccb1b2377d13b5b37bc4ec7ea99c7740dcff09d4e8aaa"
+  },
+  "bybit/derivative_ticker/2025/05/01/BTCUSDT.csv.gz": {
+    "bytes": 2265925,
+    "sha256": "da3e08cdce3c6d228735bcbc332104de3466ff004f572b7cbba4182443c58a17"
+  },
+  "bybit/derivative_ticker/2025/06/01/BTCUSDT.csv.gz": {
+    "bytes": 1779097,
+    "sha256": "3839208c8cdc7e28b7f69f6b0ca3e953209148918e20ccdf9238440e06afb215"
+  },
+  "bybit/derivative_ticker/2025/07/01/BTCUSDT.csv.gz": {
+    "bytes": 2685089,
+    "sha256": "de526725e0f61a8d6b6be1be30dedb76efd90015280630f589ac5ddfd8ccff8b"
+  },
+  "bybit/derivative_ticker/2025/08/01/BTCUSDT.csv.gz": {
+    "bytes": 3899831,
+    "sha256": "2e6c10387dbce7dddf9615a71b41e10497dc0df8442fabe67c7b9d2779298a23"
+  },
+  "bybit/derivative_ticker/2025/09/01/BTCUSDT.csv.gz": {
+    "bytes": 3559441,
+    "sha256": "73fb580b846aede212c38c1036dc6051f9762040582b7604c8375d7f9b1cfe0f"
+  },
+  "bybit/derivative_ticker/2025/10/01/BTCUSDT.csv.gz": {
+    "bytes": 3453245,
+    "sha256": "4ebabdef31cd47f0098c66d82110beddd11a36ee09fdb718066b8c2230ad9c3d"
+  },
+  "bybit/derivative_ticker/2025/11/01/BTCUSDT.csv.gz": {
+    "bytes": 2188989,
+    "sha256": "956e2de8cfd902da25bb96cc66d486d6bdc1d895a0cb6dd1ce2270211c64274e"
+  },
+  "bybit/derivative_ticker/2025/12/01/BTCUSDT.csv.gz": {
+    "bytes": 4520961,
+    "sha256": "52db9d9fead139ac12e0074cf12df17514271df5c637a2c268d58e5777451a0d"
+  },
+  "bybit/derivative_ticker/2026/01/01/BTCUSDT.csv.gz": {
+    "bytes": 1909431,
+    "sha256": "4e2b33ec3473d8ae2637f0be7889b2f3e43426d1f9eb5c2a12d607e4e52b71cd"
+  },
+  "bybit/derivative_ticker/2026/02/01/BTCUSDT.csv.gz": {
+    "bytes": 4469932,
+    "sha256": "24ed9d73ca0aeb3131c6c248ac98d7f740f17d9ac812d0891d605a6a326e61df"
+  },
+  "bybit/derivative_ticker/2026/03/01/BTCUSDT.csv.gz": {
+    "bytes": 4007199,
+    "sha256": "ec41096fe016b9090c5f8233cb6c41874f170b9fb96c815f8e83b65706172957"
+  },
+  "bybit/derivative_ticker/2026/04/01/BTCUSDT.csv.gz": {
+    "bytes": 3492472,
+    "sha256": "739cb75a82ea8fcb3157bbe73023e19c185bfc84de704bcf8fc4e17d04df8ea4"
+  },
+  "bybit/derivative_ticker/2026/05/01/BTCUSDT.csv.gz": {
+    "bytes": 2963969,
+    "sha256": "002ce60f7e868a367b03739b5ad2dc2e4c4c7837947b4431c73463fd35481798"
+  },
+  "bybit/derivative_ticker/2026/06/01/BTCUSDT.csv.gz": {
+    "bytes": 3257309,
+    "sha256": "28d421eee66fe367844221ecf763f052bd588ea7306b068adb6882daf5a7a0ac"
+  },
+  "bybit/derivative_ticker/2026/07/01/BTCUSDT.csv.gz": {
+    "bytes": 3675791,
+    "sha256": "ac5913825c7940cd66dee45d2c2b3a401be6f6bd274a33125c3bf35f88f5f57f"
+  },
+  "bybit/derivative_ticker/2026/08/01/BTCUSDT.csv.gz": {
+    "bytes": 1675529,
+    "sha256": "f25ab55ce5c40a22e16aad40c880c66e2e35ee80302ed91b79647eba85612971"
+  },
+  "bybit/derivative_ticker/2026/09/01/BTCUSDT.csv.gz": {
+    "bytes": 3048767,
+    "sha256": "851dd3d1ed78fbdc0cf35cbbf4c7c28cad63783531b8408829873d1c2b3b01d0"
+  },
+  "bybit/derivative_ticker/2026/10/01/BTCUSDT.csv.gz": {
+    "bytes": 3112607,
+    "sha256": "af63004d8ce828dbb0f7a741776163090d63200f5cb0ff5ff8ac1a83631e814d"
+  },
+  "bybit/derivative_ticker/2026/11/01/BTCUSDT.csv.gz": {
+    "bytes": 1852515,
+    "sha256": "8828694d33ad3e94f51867da5822b2627bbee03ac94648ed54178f3da663b098"
+  },
+  "bybit/quotes/2023/12/01/BTCUSDT.csv.gz": {
+    "bytes": 19856400,
+    "sha256": "313501ebc84bd475b6cbdb40935c6e2fb0b21a82db9c606dc44dbc31988b2485"
+  },
+  "bybit/quotes/2024/01/01/BTCUSDT.csv.gz": {
+    "bytes": 14427552,
+    "sha256": "3886e12c25648111af8079db0bff20f8ad154f31109b9efe5d35e2a1721f4553"
+  },
+  "bybit/quotes/2024/02/01/BTCUSDT.csv.gz": {
+    "bytes": 17283873,
+    "sha256": "8f7b05143bb38b05ae711c977ed93f1f9e4b7ad810ef54ce6836d475ad890bc7"
+  },
+  "bybit/quotes/2024/03/01/BTCUSDT.csv.gz": {
+    "bytes": 20276047,
+    "sha256": "e9abd2e8621450abe42bda3e1df1ce4a4518bdb4f8c052596ecebd2e4a243fd0"
+  },
+  "bybit/quotes/2024/04/01/BTCUSDT.csv.gz": {
+    "bytes": 20232935,
+    "sha256": "1760c877666322686b3e31fb54cfa304b24dbae9657427d6a9673c893046ad8c"
+  },
+  "bybit/quotes/2024/05/01/BTCUSDT.csv.gz": {
+    "bytes": 30225328,
+    "sha256": "9a6d6810307e930c850e589fa81e2232395825cb119c0abc1b096420badf5d48"
+  },
+  "bybit/quotes/2024/06/01/BTCUSDT.csv.gz": {
+    "bytes": 9369159,
+    "sha256": "709c9a582e022c466e638c62a576f93c8fa2b786f0b6018fd264e478b5a54020"
+  },
+  "bybit/quotes/2024/07/01/BTCUSDT.csv.gz": {
+    "bytes": 14972277,
+    "sha256": "90a1102dfc59ceec3096d7a03d04d1b12ddba30e173cf6b970bfe55bd7ff215e"
+  },
+  "bybit/quotes/2024/08/01/BTCUSDT.csv.gz": {
+    "bytes": 27562971,
+    "sha256": "8aa898edd6b50e49c0b9e4e3267edce358067159850ab38d923ffc50d0cbb077"
+  },
+  "bybit/quotes/2024/09/01/BTCUSDT.csv.gz": {
+    "bytes": 16335821,
+    "sha256": "b4131af44677ea0dbebbc0f3a07ca294b7e4d35d7fdbe9ae68fb15ab1d5435ca"
+  },
+  "bybit/quotes/2024/10/01/BTCUSDT.csv.gz": {
+    "bytes": 25985323,
+    "sha256": "82647356c25cc81df763881057063e1d337991089c612115e02340fe58384470"
+  },
+  "bybit/quotes/2024/11/01/BTCUSDT.csv.gz": {
+    "bytes": 21332327,
+    "sha256": "ab03962770001a5d2802ebbb15d39112620616be529650665dd9c493b6bf4c74"
+  },
+  "bybit/quotes/2024/12/01/BTCUSDT.csv.gz": {
+    "bytes": 15784058,
+    "sha256": "b685b34a41ae7dc47cfa5d87f7f63f66a370680ebd38ca5e506c2b1e8bac675e"
+  },
+  "bybit/quotes/2025/01/01/BTCUSDT.csv.gz": {
+    "bytes": 13899484,
+    "sha256": "70a91d7593d83eb266144b1b0d906cf1d762fdec7c1c1806612de2f937588caf"
+  },
+  "bybit/quotes/2025/02/01/BTCUSDT.csv.gz": {
+    "bytes": 16430429,
+    "sha256": "c566755c4f252a9d94ce015d597f28b45fa59d9070c3b013d3f4bb8e1e4e0173"
+  },
+  "bybit/quotes/2025/03/01/BTCUSDT.csv.gz": {
+    "bytes": 20901997,
+    "sha256": "29b3fb6bb03d5c4e90f43f6e92b57b114a0cfeefaec38f3d624599f1d6c3494b"
+  },
+  "bybit/quotes/2025/04/01/BTCUSDT.csv.gz": {
+    "bytes": 23283631,
+    "sha256": "c1207be1da62ac9343fb4ca175af337d64a1dc56db03be3583464feaca3728aa"
+  },
+  "bybit/quotes/2025/05/01/BTCUSDT.csv.gz": {
+    "bytes": 18147756,
+    "sha256": "6a410a789c8d8f63f54bf27c4644eec5219cb435c73ebc0444173cd966250d32"
+  },
+  "bybit/quotes/2025/06/01/BTCUSDT.csv.gz": {
+    "bytes": 17932458,
+    "sha256": "81a516714b143f47cf5f6eef6e63ae6c368f24d84052de750c045de02dd465bc"
+  },
+  "bybit/quotes/2025/07/01/BTCUSDT.csv.gz": {
+    "bytes": 29907759,
+    "sha256": "14e405c01561b7e625c47466798365b6bcaaca5e474f6649031213a8a8d491e6"
+  },
+  "bybit/quotes/2025/08/01/BTCUSDT.csv.gz": {
+    "bytes": 32132158,
+    "sha256": "6c58706586e75a4d9638cedd072b1b1f9e9d821210d348dc24926ed01d915531"
+  },
+  "bybit/quotes/2025/09/01/BTCUSDT.csv.gz": {
+    "bytes": 20720150,
+    "sha256": "ea8eae2c1ccba24a8ee6e92d9435b5552b2127d4d14e2c4d43938e85d5435230"
+  },
+  "bybit/quotes/2025/10/01/BTCUSDT.csv.gz": {
+    "bytes": 17863531,
+    "sha256": "7dcb37f34214f6c17b1f833cbbb467a497eded764882cf867cd31ee9baa9d3dd"
+  },
+  "bybit/quotes/2025/11/01/BTCUSDT.csv.gz": {
+    "bytes": 11960903,
+    "sha256": "24ea065d5a0fa7bd4d0cc3d810409c180977aea342a6364aed0144446e1897a1"
+  },
+  "bybit/quotes/2025/12/01/BTCUSDT.csv.gz": {
+    "bytes": 25179638,
+    "sha256": "52c1e14f46ebff6f73d383b4de8a169273a3d0bb22fa2193d4a1be88340b5c3f"
+  },
+  "bybit/quotes/2026/01/01/BTCUSDT.csv.gz": {
+    "bytes": 10441321,
+    "sha256": "068aa7c8728a15d0729e78a94700033ba70432bc09850830d3b6c7ffb0d10104"
+  },
+  "bybit/quotes/2026/02/01/BTCUSDT.csv.gz": {
+    "bytes": 24197795,
+    "sha256": "3cb5aa444d47aeb48dcbb874617a300179969f07cd10f375244a2e9a341f17a6"
+  },
+  "bybit/quotes/2026/03/01/BTCUSDT.csv.gz": {
+    "bytes": 20843475,
+    "sha256": "91e92d5425d0b64fd90859927624cb73b6739e8e7fb6e5d9e9963e28c4470a06"
+  },
+  "bybit/quotes/2026/04/01/BTCUSDT.csv.gz": {
+    "bytes": 19533801,
+    "sha256": "6925d41a34945439ea0a14466d9d3e02093df42c60df9970543c9a9ae9bef03d"
+  },
+  "bybit/quotes/2026/05/01/BTCUSDT.csv.gz": {
+    "bytes": 12916768,
+    "sha256": "4543286392d9f18c86dd02a628e0897e314a619c3d44796ff2dddc0e350ef750"
+  },
+  "bybit/quotes/2026/06/01/BTCUSDT.csv.gz": {
+    "bytes": 17387813,
+    "sha256": "06efc6168ce3cec0d876bbd89cd0871bb798d550b5b0772d819867fb64629c34"
+  },
+  "bybit/quotes/2026/07/01/BTCUSDT.csv.gz": {
+    "bytes": 20257304,
+    "sha256": "b7094d4a447a2bb99e4a747e4f650d047030304e832d4ac5dab5e95dccf5bfc1"
+  },
+  "bybit/quotes/2026/08/01/BTCUSDT.csv.gz": {
+    "bytes": 8792707,
+    "sha256": "b73a0c05c74ce3e266056683d9224fc5019c0e54aaf0f802ace0a08fe671c0eb"
+  },
+  "bybit/quotes/2026/09/01/BTCUSDT.csv.gz": {
+    "bytes": 16354740,
+    "sha256": "463228ff6915a7aac4a93a2572fa16cb56219780973a0c191823e1ddcabf77b5"
+  },
+  "bybit/quotes/2026/10/01/BTCUSDT.csv.gz": {
+    "bytes": 15934652,
+    "sha256": "021c7cd3437b0ba14331a387de00dea7d622098964e0a268e865896584f8781a"
+  },
+  "bybit/quotes/2026/11/01/BTCUSDT.csv.gz": {
+    "bytes": 7540635,
+    "sha256": "a90f78f0a79d3abcc97bf633868f72e1b7d32ec818c5f3512b6d7ed282735adc"
+  },
+  "bybit/trades/2023/12/01/BTCUSDT.csv.gz": {
+    "bytes": 33557072,
+    "sha256": "2ae4e1df5e9f4c2a4b364e42acc0212fe8fdcd5ac38e81a23c34815ca9e8c83a"
+  },
+  "bybit/trades/2024/01/01/BTCUSDT.csv.gz": {
+    "bytes": 25110073,
+    "sha256": "d29290a8cf1e219e0e3fa89e62150229047d9caebad4c9fd5512f196400bf8e1"
+  },
+  "bybit/trades/2024/02/01/BTCUSDT.csv.gz": {
+    "bytes": 34379237,
+    "sha256": "77240dcc1196864b37122829b54f9f760ce8ca895d76dabbbb8042238ba0f927"
+  },
+  "bybit/trades/2024/03/01/BTCUSDT.csv.gz": {
+    "bytes": 40470821,
+    "sha256": "51e16f56271c6cba43a2c59a03c66e03ce34d6b332be7e166e314e23febcae58"
+  },
+  "bybit/trades/2024/04/01/BTCUSDT.csv.gz": {
+    "bytes": 41912089,
+    "sha256": "f6e5a0810385999f65632e95953fa956336cce37176076eb660ddbb2c06612c8"
+  },
+  "bybit/trades/2024/05/01/BTCUSDT.csv.gz": {
+    "bytes": 78572986,
+    "sha256": "ffcbb030d996582e506b687443276c7613e2521a3be50b1b0b19c6bc95054d76"
+  },
+  "bybit/trades/2024/06/01/BTCUSDT.csv.gz": {
+    "bytes": 9769461,
+    "sha256": "1812cbb32cc6c7b55adb8b54a3cc3288cbe4d44780f94ed35264becc18d01ecd"
+  },
+  "bybit/trades/2024/07/01/BTCUSDT.csv.gz": {
+    "bytes": 26340400,
+    "sha256": "0dc5b881a78c2b00b120d011e355fa80a89ecd77d3a502bba1acfbb71660fad1"
+  },
+  "bybit/trades/2024/08/01/BTCUSDT.csv.gz": {
+    "bytes": 50631479,
+    "sha256": "960841c69625ce67223d7f9c99e3e36a7aacae0a307b379c8e3018623f1d9814"
+  },
+  "bybit/trades/2024/09/01/BTCUSDT.csv.gz": {
+    "bytes": 43437950,
+    "sha256": "e23cc8f065b2aab7b4c6b912b31ff7606dbd76b36497235964e906ccdf37143e"
+  },
+  "bybit/trades/2024/10/01/BTCUSDT.csv.gz": {
+    "bytes": 81095425,
+    "sha256": "b68b1a681b4bafda566554c94cca5d43988f59567de95ab8ea09a90650203126"
+  },
+  "bybit/trades/2024/11/01/BTCUSDT.csv.gz": {
+    "bytes": 61818095,
+    "sha256": "31715c587d64b0680fb4f10a46145508eac2888496c6debcaf25d15311b00498"
+  },
+  "bybit/trades/2024/12/01/BTCUSDT.csv.gz": {
+    "bytes": 26541728,
+    "sha256": "beb437c4cd837217a1c46c1bd91d34db2d3e33268ec6e37e1e550a2b0735c14e"
+  },
+  "bybit/trades/2025/01/01/BTCUSDT.csv.gz": {
+    "bytes": 25574943,
+    "sha256": "748fd67118309582ecfc94a1e62d6d6a489e3a0a78040114411bc45a6be3c533"
+  },
+  "bybit/trades/2025/02/01/BTCUSDT.csv.gz": {
+    "bytes": 26423363,
+    "sha256": "4682a8f3ce78ef04659b3b610ee1821ce94a41fcca5a7100d0b3e55c8c7789f4"
+  },
+  "bybit/trades/2025/03/01/BTCUSDT.csv.gz": {
+    "bytes": 39694407,
+    "sha256": "28e3f4cd0e6cfbacbd0424054d424917c349901c7d73d0dc7fd04da69f66d794"
+  },
+  "bybit/trades/2025/04/01/BTCUSDT.csv.gz": {
+    "bytes": 50833970,
+    "sha256": "b26acb506f7477c6f0e740d55b8be13f2eb4107e94d78635ea0b8b45a34e7fef"
+  },
+  "bybit/trades/2025/05/01/BTCUSDT.csv.gz": {
+    "bytes": 45229165,
+    "sha256": "36c4c2f5efd7bb6c5d5f499209512cd13c58fa505007ff72de794728588b5760"
+  },
+  "bybit/trades/2025/06/01/BTCUSDT.csv.gz": {
+    "bytes": 24710405,
+    "sha256": "6674b36f286cd3c71eb2771efe72f663b7418fb9f1b7f0662f358dda18aa0dc8"
+  },
+  "bybit/trades/2025/07/01/BTCUSDT.csv.gz": {
+    "bytes": 30737043,
+    "sha256": "8c3014eb530dee934600034b0ca84748be7375c2321faa8eb2fa9997305cfc45"
+  },
+  "bybit/trades/2025/08/01/BTCUSDT.csv.gz": {
+    "bytes": 64441661,
+    "sha256": "d45a2f1b2b9f2df528df6c58cec35b673059f38e0bde31c30d1a3196bbc87782"
+  },
+  "bybit/trades/2025/09/01/BTCUSDT.csv.gz": {
+    "bytes": 44307385,
+    "sha256": "16759bc9450973f2010f87505809f10d61afe0e42b4f3be8b1ce4100e072799f"
+  },
+  "bybit/trades/2025/10/01/BTCUSDT.csv.gz": {
+    "bytes": 47480265,
+    "sha256": "30e37552b15bd834891f0d897d2e3aa7b84ea3409961491806d06a458668110e"
+  },
+  "bybit/trades/2025/11/01/BTCUSDT.csv.gz": {
+    "bytes": 19129846,
+    "sha256": "478908ba3b5f31277169939c58ebccfd2d09ab6fc807b2990fcc621e4b115d51"
+  },
+  "bybit/trades/2025/12/01/BTCUSDT.csv.gz": {
+    "bytes": 99808376,
+    "sha256": "f2d7dbcfc1886925918b3c0e10807b0a71102a49f452ce60ad85aedcb1ee6a71"
+  },
+  "bybit/trades/2026/01/01/BTCUSDT.csv.gz": {
+    "bytes": 15832656,
+    "sha256": "e75dfaf7e448af4cae355bca9321b45531464abaca79aa19784cab2aa32f6ee2"
+  },
+  "bybit/trades/2026/02/01/BTCUSDT.csv.gz": {
+    "bytes": 85215236,
+    "sha256": "bed6dcd73562c23a705530510eaa310b7da3f25b9b6e2859463f4dd8e9eb38c5"
+  },
+  "bybit/trades/2026/03/01/BTCUSDT.csv.gz": {
+    "bytes": 83207925,
+    "sha256": "4545e6bfdccb47bb24612bf6a69bac1f80ed24c6a284a09c63726af6c298b5b6"
+  },
+  "bybit/trades/2026/04/01/BTCUSDT.csv.gz": {
+    "bytes": 57353287,
+    "sha256": "c92c5d78e475f128d4accdf085eedb6d4828b4a8ddb93491ed8a957608d64be2"
+  },
+  "bybit/trades/2026/05/01/BTCUSDT.csv.gz": {
+    "bytes": 41361408,
+    "sha256": "0cce8768f7899328b09fa705bd314252f760e7118afe2574ace7438d8de79e36"
+  },
+  "bybit/trades/2026/06/01/BTCUSDT.csv.gz": {
+    "bytes": 63119416,
+    "sha256": "2ad2c007369518e3fec3a8ff36b1cf89ab31d3325252f7bd4b48d824f1287708"
+  },
+  "bybit/trades/2026/07/01/BTCUSDT.csv.gz": {
+    "bytes": 80661057,
+    "sha256": "c94597b39417d4e5e009b1c708cc0bbd111232dc333c8476399309231d67cac2"
+  },
+  "bybit/trades/2026/08/01/BTCUSDT.csv.gz": {
+    "bytes": 14480418,
+    "sha256": "b85d6c0a9f378b249c673215a1afdb383035059e4f0cf9b60b3f47e1ca75c6db"
+  },
+  "bybit/trades/2026/09/01/BTCUSDT.csv.gz": {
+    "bytes": 54305683,
+    "sha256": "25ff55e4433f2cc9efcc81e91dbac39a29f0c7eeb1cc3e210a0ea5853fc215ea"
+  },
+  "bybit/trades/2026/10/01/BTCUSDT.csv.gz": {
+    "bytes": 41730563,
+    "sha256": "abf7e614b2d6b45dbfa85bdc79432228fa034cbbdba9b7a470078d14abf3c7b6"
+  },
+  "bybit/trades/2026/11/01/BTCUSDT.csv.gz": {
+    "bytes": 10317731,
+    "sha256": "02345424b1b108953448e070c29ceba742052bbc25570dc1cc47dee42ac72398"
+  }
+}
