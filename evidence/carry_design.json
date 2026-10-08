@@ -1,0 +1,547 @@
+{
+  "data": {
+    "BTCUSDT": {
+      "development": {
+        "hours": 35064,
+        "missing_marks": 192,
+        "perp_unavailable": 1,
+        "settlement_proxies": 24,
+        "settlements": 4383,
+        "spot_unavailable": 19
+      }
+    },
+    "ETHUSDT": {
+      "development": {
+        "hours": 35064,
+        "missing_marks": 48,
+        "perp_unavailable": 1,
+        "settlement_proxies": 6,
+        "settlements": 4383,
+        "spot_unavailable": 19
+      }
+    }
+  },
+  "forecasts": {
+    "boost": {
+      "correlation": 0.40396,
+      "mae_bp": 46.7266,
+      "mean_forecast_bp": 69.7826,
+      "mean_gross_bp": 84.606,
+      "n": 1406
+    },
+    "carry_28": {
+      "correlation": 0.38671,
+      "mae_bp": 47.0201,
+      "mean_forecast_bp": 75.6109,
+      "mean_gross_bp": 84.606,
+      "n": 1406
+    },
+    "ridge": {
+      "correlation": 0.59432,
+      "mae_bp": 37.4227,
+      "mean_forecast_bp": 73.8228,
+      "mean_gross_bp": 84.606,
+      "n": 1406
+    },
+    "trees": {
+      "correlation": 0.57629,
+      "mae_bp": 38.9024,
+      "mean_forecast_bp": 76.6865,
+      "mean_gross_bp": 84.606,
+      "n": 1406
+    }
+  },
+  "leaderboard": [
+    {
+      "entry": 38,
+      "exit": 0,
+      "metrics": {
+        "basis": -12.98178,
+        "capital": 100000.0,
+        "closes": 3,
+        "daily_dd_pct": 0.053492,
+        "fees": 219.237897,
+        "funding": 6681.992128,
+        "hourly_dd_pct": 0.634975,
+        "hours_active_pct": 97.1158,
+        "min_margin_ratio": 1.354722,
+        "net": 6391.307993,
+        "nocross": 0,
+        "opens": 3,
+        "proxies": 6,
+        "resizes": 10,
+        "return_pct": 6.391308,
+        "slip": 58.464457,
+        "volume": 292322.28598,
+        "worst_day": -56.940846
+      },
+      "model": "trees",
+      "objective": 6.073821
+    },
+    {
+      "entry": 57,
+      "exit": 19,
+      "metrics": {
+        "basis": 23.47723,
+        "capital": 100000.0,
+        "closes": 5,
+        "daily_dd_pct": 0.124834,
+        "fees": 279.807835,
+        "funding": 5712.226649,
+        "hourly_dd_pct": 0.787899,
+        "hours_active_pct": 71.124,
+        "min_margin_ratio": 1.305615,
+        "net": 5381.279304,
+        "nocross": 0,
+        "opens": 5,
+        "proxies": 6,
+        "resizes": 6,
+        "return_pct": 5.381279,
+        "slip": 74.61674,
+        "volume": 373083.70095,
+        "worst_day": -56.154935
+      },
+      "model": "trees",
+      "objective": 4.98733
+    },
+    {
+      "entry": 76,
+      "exit": 38,
+      "metrics": {
+        "basis": 51.13423,
+        "capital": 100000.0,
+        "closes": 8,
+        "daily_dd_pct": 0.140638,
+        "fees": 409.511952,
+        "funding": 5333.132915,
+        "hourly_dd_pct": 0.833271,
+        "hours_active_pct": 57.2389,
+        "min_margin_ratio": 1.271439,
+        "net": 4865.551198,
+        "nocross": 0,
+        "opens": 8,
+        "proxies": 6,
+        "resizes": 7,
+        "return_pct": 4.865551,
+        "slip": 109.203995,
+        "volume": 546019.97397,
+        "worst_day": -52.900872
+      },
+      "model": "trees",
+      "objective": 4.448916
+    },
+    {
+      "entry": 38,
+      "exit": 0,
+      "metrics": {
+        "basis": 4.878,
+        "capital": 100000.0,
+        "closes": 7,
+        "daily_dd_pct": 0.07475,
+        "fees": 379.612445,
+        "funding": 6414.445318,
+        "hourly_dd_pct": 0.692606,
+        "hours_active_pct": 91.6439,
+        "min_margin_ratio": 1.377787,
+        "net": 5938.482767,
+        "nocross": 0,
+        "opens": 7,
+        "proxies": 3,
+        "resizes": 7,
+        "return_pct": 5.938483,
+        "slip": 101.228106,
+        "volume": 506140.5282,
+        "worst_day": -56.971698
+      },
+      "model": "boost",
+      "objective": 5.59218
+    },
+    {
+      "entry": 57,
+      "exit": 19,
+      "metrics": {
+        "basis": 51.4489,
+        "capital": 100000.0,
+        "closes": 11,
+        "daily_dd_pct": 0.147918,
+        "fees": 567.434219,
+        "funding": 5864.605223,
+        "hourly_dd_pct": 0.787362,
+        "hours_active_pct": 79.8792,
+        "min_margin_ratio": 1.30741,
+        "net": 5197.305374,
+        "nocross": 0,
+        "opens": 11,
+        "proxies": 0,
+        "resizes": 7,
+        "return_pct": 5.197305,
+        "slip": 151.314531,
+        "volume": 756572.65358,
+        "worst_day": -57.798154
+      },
+      "model": "boost",
+      "objective": 4.803624
+    },
+    {
+      "entry": 76,
+      "exit": 38,
+      "metrics": {
+        "basis": 104.31728,
+        "capital": 100000.0,
+        "closes": 15,
+        "daily_dd_pct": 0.242582,
+        "fees": 726.250918,
+        "funding": 4902.969756,
+        "hourly_dd_pct": 0.836306,
+        "hours_active_pct": 50.8778,
+        "min_margin_ratio": 1.319622,
+        "net": 4087.365928,
+        "nocross": 0,
+        "opens": 15,
+        "proxies": 0,
+        "resizes": 6,
+        "return_pct": 4.087366,
+        "slip": 193.67019,
+        "volume": 968350.94864,
+        "worst_day": -62.974473
+      },
+      "model": "boost",
+      "objective": 3.669213
+    },
+    {
+      "entry": 38,
+      "exit": 0,
+      "metrics": {
+        "basis": -15.46411,
+        "capital": 100000.0,
+        "closes": 4,
+        "daily_dd_pct": 0.089229,
+        "fees": 256.787718,
+        "funding": 6883.369113,
+        "hourly_dd_pct": 0.729099,
+        "hours_active_pct": 94.243,
+        "min_margin_ratio": 1.346774,
+        "net": 6542.640196,
+        "nocross": 0,
+        "opens": 4,
+        "proxies": 6,
+        "resizes": 9,
+        "return_pct": 6.54264,
+        "slip": 68.477089,
+        "volume": 342385.44703,
+        "worst_day": -55.88335
+      },
+      "model": "ridge",
+      "objective": 6.17809
+    },
+    {
+      "entry": 57,
+      "exit": 19,
+      "metrics": {
+        "basis": 20.80403,
+        "capital": 100000.0,
+        "closes": 6,
+        "daily_dd_pct": 0.07567,
+        "fees": 342.030102,
+        "funding": 6336.376014,
+        "hourly_dd_pct": 0.784774,
+        "hours_active_pct": 83.0939,
+        "min_margin_ratio": 1.295621,
+        "net": 5923.941694,
+        "nocross": 0,
+        "opens": 6,
+        "proxies": 6,
+        "resizes": 9,
+        "return_pct": 5.923942,
+        "slip": 91.208249,
+        "volume": 456041.24425,
+        "worst_day": -54.560488
+      },
+      "model": "ridge",
+      "objective": 5.531555
+    },
+    {
+      "entry": 76,
+      "exit": 38,
+      "metrics": {
+        "basis": 83.49493,
+        "capital": 100000.0,
+        "closes": 10,
+        "daily_dd_pct": 0.075989,
+        "fees": 499.537211,
+        "funding": 5410.258917,
+        "hourly_dd_pct": 0.738549,
+        "hours_active_pct": 57.0337,
+        "min_margin_ratio": 1.271311,
+        "net": 4861.00588,
+        "nocross": 0,
+        "opens": 10,
+        "proxies": 6,
+        "resizes": 6,
+        "return_pct": 4.861006,
+        "slip": 133.210756,
+        "volume": 666053.78055,
+        "worst_day": -51.986769
+      },
+      "model": "ridge",
+      "objective": 4.491731
+    },
+    {
+      "entry": 38,
+      "exit": 0,
+      "metrics": {
+        "basis": -12.853,
+        "capital": 100000.0,
+        "closes": 3,
+        "daily_dd_pct": 0.055929,
+        "fees": 207.553835,
+        "funding": 6821.404896,
+        "hourly_dd_pct": 0.729099,
+        "hours_active_pct": 97.1158,
+        "min_margin_ratio": 1.382222,
+        "net": 6545.649688,
+        "nocross": 0,
+        "opens": 3,
+        "proxies": 6,
+        "resizes": 8,
+        "return_pct": 6.54565,
+        "slip": 55.348373,
+        "volume": 276741.86364,
+        "worst_day": -59.623598
+      },
+      "model": "carry_28",
+      "objective": 6.181101
+    },
+    {
+      "entry": 38,
+      "exit": 0,
+      "metrics": {
+        "basis": -12.06993,
+        "capital": 100000.0,
+        "closes": 2,
+        "daily_dd_pct": 0.05873,
+        "fees": 163.30216,
+        "funding": 6936.66558,
+        "hourly_dd_pct": 0.729099,
+        "hours_active_pct": 99.9886,
+        "min_margin_ratio": 1.382222,
+        "net": 6717.744772,
+        "nocross": 0,
+        "opens": 2,
+        "proxies": 6,
+        "resizes": 8,
+        "return_pct": 6.717745,
+        "slip": 43.548718,
+        "volume": 217743.58871,
+        "worst_day": -62.711644
+      },
+      "model": "always",
+      "objective": 6.353195
+    },
+    {
+      "entry": 38,
+      "exit": 0,
+      "metrics": {
+        "basis": 0.0,
+        "capital": 100000.0,
+        "closes": 0,
+        "daily_dd_pct": 0.0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "hourly_dd_pct": 0.0,
+        "hours_active_pct": 0.0,
+        "min_margin_ratio": null,
+        "net": 0.0,
+        "nocross": 0,
+        "opens": 0,
+        "proxies": 0,
+        "resizes": 0,
+        "return_pct": 0.0,
+        "slip": 0.0,
+        "volume": 0.0,
+        "worst_day": 0.0
+      },
+      "model": "cash",
+      "objective": 0.0
+    }
+  ],
+  "period": [
+    "2023-01-01",
+    "2024-12-31"
+  ],
+  "selected": {
+    "entry": 38,
+    "exit": 0,
+    "model": "ridge"
+  },
+  "windows": [
+    {
+      "first": "2023-01-01",
+      "last": "2023-01-31",
+      "last_label_end": "2022-12-30",
+      "scored_n": 62,
+      "train_n": 1286
+    },
+    {
+      "first": "2023-02-01",
+      "last": "2023-02-28",
+      "last_label_end": "2023-01-30",
+      "scored_n": 56,
+      "train_n": 1348
+    },
+    {
+      "first": "2023-03-01",
+      "last": "2023-03-31",
+      "last_label_end": "2023-02-27",
+      "scored_n": 62,
+      "train_n": 1404
+    },
+    {
+      "first": "2023-04-01",
+      "last": "2023-04-30",
+      "last_label_end": "2023-03-30",
+      "scored_n": 60,
+      "train_n": 1466
+    },
+    {
+      "first": "2023-05-01",
+      "last": "2023-05-31",
+      "last_label_end": "2023-04-29",
+      "scored_n": 62,
+      "train_n": 1526
+    },
+    {
+      "first": "2023-06-01",
+      "last": "2023-06-30",
+      "last_label_end": "2023-05-30",
+      "scored_n": 60,
+      "train_n": 1588
+    },
+    {
+      "first": "2023-07-01",
+      "last": "2023-07-31",
+      "last_label_end": "2023-06-29",
+      "scored_n": 62,
+      "train_n": 1648
+    },
+    {
+      "first": "2023-08-01",
+      "last": "2023-08-31",
+      "last_label_end": "2023-07-30",
+      "scored_n": 62,
+      "train_n": 1710
+    },
+    {
+      "first": "2023-09-01",
+      "last": "2023-09-30",
+      "last_label_end": "2023-08-30",
+      "scored_n": 60,
+      "train_n": 1772
+    },
+    {
+      "first": "2023-10-01",
+      "last": "2023-10-31",
+      "last_label_end": "2023-09-29",
+      "scored_n": 62,
+      "train_n": 1832
+    },
+    {
+      "first": "2023-11-01",
+      "last": "2023-11-30",
+      "last_label_end": "2023-10-30",
+      "scored_n": 60,
+      "train_n": 1894
+    },
+    {
+      "first": "2023-12-01",
+      "last": "2023-12-31",
+      "last_label_end": "2023-11-29",
+      "scored_n": 62,
+      "train_n": 1954
+    },
+    {
+      "first": "2024-01-01",
+      "last": "2024-01-31",
+      "last_label_end": "2023-12-30",
+      "scored_n": 62,
+      "train_n": 2016
+    },
+    {
+      "first": "2024-02-01",
+      "last": "2024-02-29",
+      "last_label_end": "2024-01-30",
+      "scored_n": 58,
+      "train_n": 2078
+    },
+    {
+      "first": "2024-03-01",
+      "last": "2024-03-31",
+      "last_label_end": "2024-02-28",
+      "scored_n": 62,
+      "train_n": 2136
+    },
+    {
+      "first": "2024-04-01",
+      "last": "2024-04-30",
+      "last_label_end": "2024-03-30",
+      "scored_n": 60,
+      "train_n": 2198
+    },
+    {
+      "first": "2024-05-01",
+      "last": "2024-05-31",
+      "last_label_end": "2024-04-29",
+      "scored_n": 62,
+      "train_n": 2258
+    },
+    {
+      "first": "2024-06-01",
+      "last": "2024-06-30",
+      "last_label_end": "2024-05-30",
+      "scored_n": 60,
+      "train_n": 2320
+    },
+    {
+      "first": "2024-07-01",
+      "last": "2024-07-31",
+      "last_label_end": "2024-06-29",
+      "scored_n": 62,
+      "train_n": 2380
+    },
+    {
+      "first": "2024-08-01",
+      "last": "2024-08-31",
+      "last_label_end": "2024-07-30",
+      "scored_n": 62,
+      "train_n": 2442
+    },
+    {
+      "first": "2024-09-01",
+      "last": "2024-09-30",
+      "last_label_end": "2024-08-30",
+      "scored_n": 60,
+      "train_n": 2504
+    },
+    {
+      "first": "2024-10-01",
+      "last": "2024-10-31",
+      "last_label_end": "2024-09-29",
+      "scored_n": 62,
+      "train_n": 2564
+    },
+    {
+      "first": "2024-11-01",
+      "last": "2024-11-30",
+      "last_label_end": "2024-10-30",
+      "scored_n": 60,
+      "train_n": 2626
+    },
+    {
+      "first": "2024-12-01",
+      "last": "2024-12-31",
+      "last_label_end": "2024-11-29",
+      "scored_n": 62,
+      "train_n": 2686
+    }
+  ]
+}
