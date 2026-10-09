@@ -29,12 +29,14 @@ def grid(day: str) -> np.ndarray:
     return day0 + DECISION_SECONDS * US
 
 
-def read_day(root: Path, day: str, venue: str, pins):
+def read_day(root: Path, day: str, venue: str, pins, *, symbol="BTCUSDT"):
     """Read only required columns. Side is the aggressor. Never use a trade ID as a feature."""
     feeds = {}
     audit = {}
     for kind in KINDS:
-        k = key(day, venue, kind)
+        if symbol not in ("BTCUSDT", "ETHUSDT"):
+            raise ValueError("Unsupported symbol")
+        k = key(day, venue, kind).replace("BTCUSDT", symbol)
         path = root / "raw" / k
         digest = sha(path)
         if pins is not None and digest != pins[k]["sha256"]:
