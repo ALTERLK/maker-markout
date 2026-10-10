@@ -140,11 +140,70 @@ def economics():
     return fig.finish()
 
 
+def carry_curve():
+    data = read(EVIDENCE, "carry")
+    monthly = data["monthly"]
+    capital = data["aggregate"]["capital"]
+    fig = Plot("Matched spot and perpetual positions. Net return after costs versus controls.", 488)
+    fig.text(30, 40, "The hedge earned funding. Trading less kept more of it.", 26, INK, bold=True)
+    fig.text(30, 75, "Cumulative return at month end, % of the full 100,000 USDT account", 18)
+    fig.text(804, 75, "Net return under stress", 18, INK, bold=True)
+
+    def x(i):
+        return 75 + 535 * i / len(monthly)
+
+    def y(pct):
+        return 384 - 120 * pct
+
+    for pct in (0, 0.5, 1.0, 1.5, 2.0):
+        fig.text(60, y(pct) + 6, f"{pct:.1f}", 16, SUB, "end")
+        fig.line(x(0), y(pct), x(23), y(pct), SLATE if pct == 0 else RULE)
+    for i, month in ((0, "Start"), (6, "Jun 2025"), (12, "Dec"), (18, "Jun 2026"), (23, "Nov")):
+        fig.text(x(i), 414, month, 16, SUB, "middle")
+    for col, key, title in (
+        (SLATE, "always", "Passive"),
+        (GOLD, "carry_28", "Trailing"),
+        (TEAL, "net", "Ridge"),
+    ):
+        total = 0.0
+        for i, row in enumerate(monthly, 1):
+            change = 100 * row[key] / capital
+            fig.line(x(i - 1), y(total), x(i), y(total + change), col, 4 if key == "net" else 2.5)
+            total += change
+        fig.dot(x(len(monthly)), y(total), 5, col)
+        fig.text(626, y(total) + 6, title, 17, col, bold=True)
+        fig.text(771, y(total) + 6, f"{total:.2f}%", 17, col, "end", True)
+    fig.line(790, 90, 790, 423)
+    for i, (key, label) in enumerate(
+        (
+            ("base", "Base, 2 bp per leg"),
+            ("both_legs_5bp", "5 bp per leg"),
+            ("both_legs_10bp", "10 bp per leg"),
+            ("double_fees", "Double fees"),
+            ("one_hour_later", "One hour later"),
+            ("half_positive_receipts", "Half positive funding"),
+            ("joint", "Combined stress"),
+        )
+    ):
+        row = 122 + 44 * i
+        value = data["stress"][key]["ml"]["return_pct"]
+        fig.text(807, row, label, 17, INK)
+        fig.text(1167, row, f"{value:+.2f}%", 18, TEAL if value > 0.1 else GOLD, "end", True)
+        fig.line(807, row + 14, 1167, row + 14)
+    fig.text(
+        30,
+        463,
+        "Jan 2025 to Nov 2026 UTC. Combined stress uses 5 bp slippage on each leg, a one-hour delay and half the positive funding.",
+        17,
+    )
+    return fig.finish()
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
     options = parser.parse_args()
-    for name, content in (("tail-risk", tails()), ("execution", economics())):
+    for name, content in (("tail-risk", tails()), ("execution", economics()), ("carry", carry_curve())):
         path = EVIDENCE.parent / "docs" / (name + ".svg")
         if options.check:
             if path.read_text(encoding="utf8") != content:

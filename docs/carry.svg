@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="488" viewBox="0 0 1200 488" role="img">
+<title>Matched spot and perpetual positions. Net return after costs versus controls.</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" font-variant-numeric="tabular-nums">
+<text x="30.0" y="40.0" font-size="26" fill="#112D44" text-anchor="start" font-weight="700">The hedge earned funding. Trading less kept more of it.</text>
+<text x="30.0" y="75.0" font-size="18" fill="#445E73" text-anchor="start" font-weight="400">Cumulative return at month end, % of the full 100,000 USDT account</text>
+<text x="804.0" y="75.0" font-size="18" fill="#112D44" text-anchor="start" font-weight="700">Net return under stress</text>
+<text x="60.0" y="390.0" font-size="16" fill="#445E73" text-anchor="end" font-weight="400">0.0</text>
+<line x1="75.00" y1="384.00" x2="610.00" y2="384.00" stroke="#537693" stroke-width="1.5"/>
+<text x="60.0" y="330.0" font-size="16" fill="#445E73" text-anchor="end" font-weight="400">0.5</text>
+<line x1="75.00" y1="324.00" x2="610.00" y2="324.00" stroke="#DDE6EA" stroke-width="1.5"/>
+<text x="60.0" y="270.0" font-size="16" fill="#445E73" text-anchor="end" font-weight="400">1.0</text>
+<line x1="75.00" y1="264.00" x2="610.00" y2="264.00" stroke="#DDE6EA" stroke-width="1.5"/>
+<text x="60.0" y="210.0" font-size="16" fill="#445E73" text-anchor="end" font-weight="400">1.5</text>
+<line x1="75.00" y1="204.00" x2="610.00" y2="204.00" stroke="#DDE6EA" stroke-width="1.5"/>
+<text x="60.0" y="150.0" font-size="16" fill="#445E73" text-anchor="end" font-weight="400">2.0</text>
+<line x1="75.00" y1="144.00" x2="610.00" y2="144.00" stroke="#DDE6EA" stroke-width="1.5"/>
+<text x="75.0" y="414.0" font-size="16" fill="#445E73" text-anchor="middle" font-weight="400">Start</text>
+<text x="214.6" y="414.0" font-size="16" fill="#445E73" text-anchor="middle" font-weight="400">Jun 2025</text>
+<text x="354.1" y="414.0" font-size="16" fill="#445E73" text-anchor="middle" font-weight="400">Dec</text>
+<text x="493.7" y="414.0" font-size="16" fill="#445E73" text-anchor="middle" font-weight="400">Jun 2026</text>
+<text x="610.0" y="414.0" font-size="16" fill="#445E73" text-anchor="middle" font-weight="400">Nov</text>
+<line x1="75.00" y1="384.00" x2="98.26" y2="362.10" stroke="#537693" stroke-width="2.5"/>
+<line x1="98.26" y1="362.10" x2="121.52" y2="351.74" stroke="#537693" stroke-width="2.5"/>
+<line x1="121.52" y1="351.74" x2="144.78" y2="347.05" stroke="#537693" stroke-width="2.5"/>
+<line x1="144.78" y1="347.05" x2="168.04" y2="341.29" stroke="#537693" stroke-width="2.5"/>
+<line x1="168.04" y1="341.29" x2="191.30" y2="323.16" stroke="#537693" stroke-width="2.5"/>
+<line x1="191.30" y1="323.16" x2="214.57" y2="309.57" stroke="#537693" stroke-width="2.5"/>
+<line x1="214.57" y1="309.57" x2="237.83" y2="278.65" stroke="#537693" stroke-width="2.5"/>
+<line x1="237.83" y1="278.65" x2="261.09" y2="255.83" stroke="#537693" stroke-width="2.5"/>
+<line x1="261.09" y1="255.83" x2="284.35" y2="240.32" stroke="#537693" stroke-width="2.5"/>
+<line x1="284.35" y1="240.32" x2="307.61" y2="228.17" stroke="#537693" stroke-width="2.5"/>
+<line x1="307.61" y1="228.17" x2="330.87" y2="213.78" stroke="#537693" stroke-width="2.5"/>
+<line x1="330.87" y1="213.78" x2="354.13" y2="201.59" stroke="#537693" stroke-width="2.5"/>
+<line x1="354.13" y1="201.59" x2="377.39" y2="187.76" stroke="#537693" stroke-width="2.5"/>
+<line x1="377.39" y1="187.76" x2="400.65" y2="196.54" stroke="#537693" stroke-width="2.5"/>
+<line x1="400.65" y1="196.54" x2="423.91" y2="199.51" stroke="#537693" stroke-width="2.5"/>
+<line x1="423.91" y1="199.51" x2="447.17" y2="205.78" stroke="#537693" stroke-width="2.5"/>
+<line x1="447.17" y1="205.78" x2="470.43" y2="196.96" stroke="#537693" stroke-width="2.5"/>
+<line x1="470.43" y1="196.96" x2="493.70" y2="194.03" stroke="#537693" stroke-width="2.5"/>
+<line x1="493.70" y1="194.03" x2="516.96" y2="175.59" stroke="#537693" stroke-width="2.5"/>
+<line x1="516.96" y1="175.59" x2="540.22" y2="154.12" stroke="#537693" stroke-width="2.5"/>
+<line x1="540.22" y1="154.12" x2="563.48" y2="136.39" stroke="#537693" stroke-width="2.5"/>
+<line x1="563.48" y1="136.39" x2="586.74" y2="123.59" stroke="#537693" stroke-width="2.5"/>
+<line x1="586.74" y1="123.59" x2="610.00" y2="117.72" stroke="#537693" stroke-width="2.5"/>
+<circle cx="610.00" cy="117.72" r="5" fill="#537693" stroke="none" stroke-width="3"/>
+<text x="626.0" y="123.7" font-size="17" fill="#537693" text-anchor="start" font-weight="700">Passive</text>
+<text x="771.0" y="123.7" font-size="17" fill="#537693" text-anchor="end" font-weight="700">2.22%</text>
+<line x1="75.00" y1="384.00" x2="98.26" y2="362.10" stroke="#AD501E" stroke-width="2.5"/>
+<line x1="98.26" y1="362.10" x2="121.52" y2="351.74" stroke="#AD501E" stroke-width="2.5"/>
+<line x1="121.52" y1="351.74" x2="144.78" y2="347.05" stroke="#AD501E" stroke-width="2.5"/>
+<line x1="144.78" y1="347.05" x2="168.04" y2="341.29" stroke="#AD501E" stroke-width="2.5"/>
+<line x1="168.04" y1="341.29" x2="191.30" y2="323.16" stroke="#AD501E" stroke-width="2.5"/>
+<line x1="191.30" y1="323.16" x2="214.57" y2="309.57" stroke="#AD501E" stroke-width="2.5"/>
+<line x1="214.57" y1="309.57" x2="237.83" y2="278.65" stroke="#AD501E" stroke-width="2.5"/>
+<line x1="237.83" y1="278.65" x2="261.09" y2="255.83" stroke="#AD501E" stroke-width="2.5"/>
+<line x1="261.09" y1="255.83" x2="284.35" y2="240.32" stroke="#AD501E" stroke-width="2.5"/>
+<line x1="284.35" y1="240.32" x2="307.61" y2="228.17" stroke="#AD501E" stroke-width="2.5"/>
+<line x1="307.61" y1="228.17" x2="330.87" y2="213.78" stroke="#AD501E" stroke-width="2.5"/>
+<line x1="330.87" y1="213.78" x2="354.13" y2="201.59" stroke="#AD501E" stroke-width="2.5"/>
+<line x1="354.13" y1="201.59" x2="377.39" y2="187.76" stroke="#AD501E" stroke-width="2.5"/>
+<line x1="377.39" y1="187.76" x2="400.65" y2="200.95" stroke="#AD501E" stroke-width="2.5"/>
+<line x1="400.65" y1="200.95" x2="423.91" y2="200.95" stroke="#AD501E" stroke-width="2.5"/>
+<line x1="423.91" y1="200.95" x2="447.17" y2="200.95" stroke="#AD501E" stroke-width="2.5"/>
+<line x1="447.17" y1="200.95" x2="470.43" y2="200.95" stroke="#AD501E" stroke-width="2.5"/>
+<line x1="470.43" y1="200.95" x2="493.70" y2="205.33" stroke="#AD501E" stroke-width="2.5"/>
+<line x1="493.70" y1="205.33" x2="516.96" y2="206.05" stroke="#AD501E" stroke-width="2.5"/>
+<line x1="516.96" y1="206.05" x2="540.22" y2="193.90" stroke="#AD501E" stroke-width="2.5"/>
+<line x1="540.22" y1="193.90" x2="563.48" y2="176.92" stroke="#AD501E" stroke-width="2.5"/>
+<line x1="563.48" y1="176.92" x2="586.74" y2="164.65" stroke="#AD501E" stroke-width="2.5"/>
+<line x1="586.74" y1="164.65" x2="610.00" y2="160.99" stroke="#AD501E" stroke-width="2.5"/>
+<circle cx="610.00" cy="160.99" r="5" fill="#AD501E" stroke="none" stroke-width="3"/>
+<text x="626.0" y="167.0" font-size="17" fill="#AD501E" text-anchor="start" font-weight="700">Trailing</text>
+<text x="771.0" y="167.0" font-size="17" fill="#AD501E" text-anchor="end" font-weight="700">1.86%</text>
+<line x1="75.00" y1="384.00" x2="98.26" y2="362.10" stroke="#007969" stroke-width="4"/>
+<line x1="98.26" y1="362.10" x2="121.52" y2="361.26" stroke="#007969" stroke-width="4"/>
+<line x1="121.52" y1="361.26" x2="144.78" y2="365.72" stroke="#007969" stroke-width="4"/>
+<line x1="144.78" y1="365.72" x2="168.04" y2="368.27" stroke="#007969" stroke-width="4"/>
+<line x1="168.04" y1="368.27" x2="191.30" y2="351.27" stroke="#007969" stroke-width="4"/>
+<line x1="191.30" y1="351.27" x2="214.57" y2="343.52" stroke="#007969" stroke-width="4"/>
+<line x1="214.57" y1="343.52" x2="237.83" y2="320.95" stroke="#007969" stroke-width="4"/>
+<line x1="237.83" y1="320.95" x2="261.09" y2="301.04" stroke="#007969" stroke-width="4"/>
+<line x1="261.09" y1="301.04" x2="284.35" y2="288.04" stroke="#007969" stroke-width="4"/>
+<line x1="284.35" y1="288.04" x2="307.61" y2="282.96" stroke="#007969" stroke-width="4"/>
+<line x1="307.61" y1="282.96" x2="330.87" y2="275.97" stroke="#007969" stroke-width="4"/>
+<line x1="330.87" y1="275.97" x2="354.13" y2="264.15" stroke="#007969" stroke-width="4"/>
+<line x1="354.13" y1="264.15" x2="377.39" y2="250.61" stroke="#007969" stroke-width="4"/>
+<line x1="377.39" y1="250.61" x2="400.65" y2="257.16" stroke="#007969" stroke-width="4"/>
+<line x1="400.65" y1="257.16" x2="423.91" y2="264.92" stroke="#007969" stroke-width="4"/>
+<line x1="423.91" y1="264.92" x2="447.17" y2="270.80" stroke="#007969" stroke-width="4"/>
+<line x1="447.17" y1="270.80" x2="470.43" y2="262.19" stroke="#007969" stroke-width="4"/>
+<line x1="470.43" y1="262.19" x2="493.70" y2="264.73" stroke="#007969" stroke-width="4"/>
+<line x1="493.70" y1="264.73" x2="516.96" y2="255.21" stroke="#007969" stroke-width="4"/>
+<line x1="516.96" y1="255.21" x2="540.22" y2="233.25" stroke="#007969" stroke-width="4"/>
+<line x1="540.22" y1="233.25" x2="563.48" y2="217.25" stroke="#007969" stroke-width="4"/>
+<line x1="563.48" y1="217.25" x2="586.74" y2="204.26" stroke="#007969" stroke-width="4"/>
+<line x1="586.74" y1="204.26" x2="610.00" y2="198.90" stroke="#007969" stroke-width="4"/>
+<circle cx="610.00" cy="198.90" r="5" fill="#007969" stroke="none" stroke-width="3"/>
+<text x="626.0" y="204.9" font-size="17" fill="#007969" text-anchor="start" font-weight="700">Ridge</text>
+<text x="771.0" y="204.9" font-size="17" fill="#007969" text-anchor="end" font-weight="700">1.54%</text>
+<line x1="790.00" y1="90.00" x2="790.00" y2="423.00" stroke="#DDE6EA" stroke-width="1.5"/>
+<text x="807.0" y="122.0" font-size="17" fill="#112D44" text-anchor="start" font-weight="400">Base, 2 bp per leg</text>
+<text x="1167.0" y="122.0" font-size="18" fill="#007969" text-anchor="end" font-weight="700">+1.54%</text>
+<line x1="807.00" y1="136.00" x2="1167.00" y2="136.00" stroke="#DDE6EA" stroke-width="1.5"/>
+<text x="807.0" y="166.0" font-size="17" fill="#112D44" text-anchor="start" font-weight="400">5 bp per leg</text>
+<text x="1167.0" y="166.0" font-size="18" fill="#007969" text-anchor="end" font-weight="700">+1.32%</text>
+<line x1="807.00" y1="180.00" x2="1167.00" y2="180.00" stroke="#DDE6EA" stroke-width="1.5"/>
+<text x="807.0" y="210.0" font-size="17" fill="#112D44" text-anchor="start" font-weight="400">10 bp per leg</text>
+<text x="1167.0" y="210.0" font-size="18" fill="#007969" text-anchor="end" font-weight="700">+0.96%</text>
+<line x1="807.00" y1="224.00" x2="1167.00" y2="224.00" stroke="#DDE6EA" stroke-width="1.5"/>
+<text x="807.0" y="254.0" font-size="17" fill="#112D44" text-anchor="start" font-weight="400">Double fees</text>
+<text x="1167.0" y="254.0" font-size="18" fill="#007969" text-anchor="end" font-weight="700">+1.00%</text>
+<line x1="807.00" y1="268.00" x2="1167.00" y2="268.00" stroke="#DDE6EA" stroke-width="1.5"/>
+<text x="807.0" y="298.0" font-size="17" fill="#112D44" text-anchor="start" font-weight="400">One hour later</text>
+<text x="1167.0" y="298.0" font-size="18" fill="#007969" text-anchor="end" font-weight="700">+1.53%</text>
+<line x1="807.00" y1="312.00" x2="1167.00" y2="312.00" stroke="#DDE6EA" stroke-width="1.5"/>
+<text x="807.0" y="342.0" font-size="17" fill="#112D44" text-anchor="start" font-weight="400">Half positive funding</text>
+<text x="1167.0" y="342.0" font-size="18" fill="#007969" text-anchor="end" font-weight="700">+0.30%</text>
+<line x1="807.00" y1="356.00" x2="1167.00" y2="356.00" stroke="#DDE6EA" stroke-width="1.5"/>
+<text x="807.0" y="386.0" font-size="17" fill="#112D44" text-anchor="start" font-weight="400">Combined stress</text>
+<text x="1167.0" y="386.0" font-size="18" fill="#AD501E" text-anchor="end" font-weight="700">+0.07%</text>
+<line x1="807.00" y1="400.00" x2="1167.00" y2="400.00" stroke="#DDE6EA" stroke-width="1.5"/>
+<text x="30.0" y="463.0" font-size="17" fill="#445E73" text-anchor="start" font-weight="400">Jan 2025 to Nov 2026 UTC. Combined stress uses 5 bp slippage on each leg, a one-hour delay and half the positive funding.</text>
+</g>
+</svg>
