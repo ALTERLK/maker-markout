@@ -1,0 +1,578 @@
+{
+  "binance-futures/derivative_ticker/2024/12/01/ETHUSDT.csv.gz": {
+    "bytes": 1957049,
+    "sha256": "42dec442726cf2d869bace5ba58efc7f419af579656a8f3195769da2c16a53c5"
+  },
+  "binance-futures/derivative_ticker/2025/01/01/ETHUSDT.csv.gz": {
+    "bytes": 1906674,
+    "sha256": "70bd326da507686a2a13bceabf9164494f7e7dcb8bb28e5d2baf3d6cd25b3d76"
+  },
+  "binance-futures/derivative_ticker/2025/02/01/ETHUSDT.csv.gz": {
+    "bytes": 1972882,
+    "sha256": "e75231597dafb97de3eef33e6062f7904ce6511fa71ffac16b8de368d54d6ee7"
+  },
+  "binance-futures/derivative_ticker/2025/03/01/ETHUSDT.csv.gz": {
+    "bytes": 2082938,
+    "sha256": "e2843201a9becbc17058767c01e4fae2ebf548ab07ce4449ab86250ab4dea1cb"
+  },
+  "binance-futures/derivative_ticker/2025/04/01/ETHUSDT.csv.gz": {
+    "bytes": 1929853,
+    "sha256": "f0c2f44e18164c1c1fc1bf081e820fc08715e514e62cfb9552ff7414b654aaed"
+  },
+  "binance-futures/derivative_ticker/2025/05/01/ETHUSDT.csv.gz": {
+    "bytes": 2018814,
+    "sha256": "38e2637f518af7e6928d002463774e9295c5f75ee56493632c60e06a979cc1c7"
+  },
+  "binance-futures/derivative_ticker/2025/06/01/ETHUSDT.csv.gz": {
+    "bytes": 1944912,
+    "sha256": "432da198cddf0d5aea53ca744b9fa712fbb8c8eacbcec47cb19316cef3d172e7"
+  },
+  "binance-futures/derivative_ticker/2025/07/01/ETHUSDT.csv.gz": {
+    "bytes": 1926993,
+    "sha256": "6deac6ff60724e9e957f22965699fdbe424e28c0ec81b17fcfea6ee8c7089587"
+  },
+  "binance-futures/derivative_ticker/2025/08/01/ETHUSDT.csv.gz": {
+    "bytes": 2183963,
+    "sha256": "ecc3e1df2cc8256b8feb04c836d1362b5850b6657ad44ba633bd0a95d89e1a7b"
+  },
+  "binance-futures/derivative_ticker/2025/09/01/ETHUSDT.csv.gz": {
+    "bytes": 2109537,
+    "sha256": "9ed1d94325234bdf4725e615531beec78ecec40368b7db7468d5927051e7125f"
+  },
+  "binance-futures/derivative_ticker/2025/10/01/ETHUSDT.csv.gz": {
+    "bytes": 1904318,
+    "sha256": "4d4fb745763f4d36f8985988f23c8c3de0214ade0ab4b28f9ef5c82eb4e8ed45"
+  },
+  "binance-futures/derivative_ticker/2025/11/01/ETHUSDT.csv.gz": {
+    "bytes": 1643268,
+    "sha256": "0197373723b824df2168a59246ff7faba7d103e2cb1594e4e584f701f6b1deb2"
+  },
+  "binance-futures/derivative_ticker/2025/12/01/ETHUSDT.csv.gz": {
+    "bytes": 2028918,
+    "sha256": "83087e38c005afeb8fcdeeac29bffd2aaeeb3da444a6278da4367fa47f3d7139"
+  },
+  "binance-futures/derivative_ticker/2026/01/01/ETHUSDT.csv.gz": {
+    "bytes": 1544370,
+    "sha256": "b9964ca8c04fa80b1227f1fab5e2aedd38c460b1e49c99a850f26bd7cc12d64a"
+  },
+  "binance-futures/derivative_ticker/2026/02/01/ETHUSDT.csv.gz": {
+    "bytes": 2089319,
+    "sha256": "5b692432e974a41a2be9a8cc283c23455d1abc28a6e17a0cd84c70f8125be592"
+  },
+  "binance-futures/derivative_ticker/2026/03/01/ETHUSDT.csv.gz": {
+    "bytes": 1949662,
+    "sha256": "e67d987a366dd2987c05d888b1fe47a619c2b7022cfbdb61b21807974d8d824d"
+  },
+  "binance-futures/derivative_ticker/2026/04/01/ETHUSDT.csv.gz": {
+    "bytes": 1897748,
+    "sha256": "91b7e55d403d835cb8586af4759d59aeaa92cd2c4b2deb9df5613d80cc9d8571"
+  },
+  "binance-futures/derivative_ticker/2026/05/01/ETHUSDT.csv.gz": {
+    "bytes": 1670732,
+    "sha256": "f5a300a0ba807b67923d83f0c8df551cc3ecf7f0a4f195dd95e6e6a407738679"
+  },
+  "binance-futures/derivative_ticker/2026/06/01/ETHUSDT.csv.gz": {
+    "bytes": 1775457,
+    "sha256": "3ad241661aa1bdf117d3f122e71d45ff64eb92b9c15269b86db7532b500f8782"
+  },
+  "binance-futures/derivative_ticker/2026/07/01/ETHUSDT.csv.gz": {
+    "bytes": 1845325,
+    "sha256": "152c68ae07705b2c9e02c0ed3215a6cb51bd082555a9efdfa74ea4c8d0dce1c7"
+  },
+  "binance-futures/derivative_ticker/2026/08/01/ETHUSDT.csv.gz": {
+    "bytes": 1347247,
+    "sha256": "cf8099e7fc9d4b4951dfd91af7bfcba6de95ca460144c05de6edd8415dc85724"
+  },
+  "binance-futures/derivative_ticker/2026/09/01/ETHUSDT.csv.gz": {
+    "bytes": 1735505,
+    "sha256": "c1c1de2fbb2d587091d05bd3cb3141321172617aa0dd81ccf747c10443b489db"
+  },
+  "binance-futures/derivative_ticker/2026/10/01/ETHUSDT.csv.gz": {
+    "bytes": 1702015,
+    "sha256": "c9f95e68710ed8a509c7c35e4c1cb8b51c34f02b3bfacb634e793374b9b32330"
+  },
+  "binance-futures/derivative_ticker/2026/11/01/ETHUSDT.csv.gz": {
+    "bytes": 1385895,
+    "sha256": "6fd89a6d683110fdbd6188c06d2ab07c7545ae4b4a7249ac4b6dc2088135c6e3"
+  },
+  "binance-futures/quotes/2024/12/01/ETHUSDT.csv.gz": {
+    "bytes": 20528610,
+    "sha256": "ca44a8bf82cceb94195014ec50d0005dc2b2362ce2c5c0b786f81af4cb0a1bec"
+  },
+  "binance-futures/quotes/2025/01/01/ETHUSDT.csv.gz": {
+    "bytes": 17440405,
+    "sha256": "89e860e24bbd324b218b69d1d4b9e84d37d6ca14704625db3cea6cd61fa1f268"
+  },
+  "binance-futures/quotes/2025/02/01/ETHUSDT.csv.gz": {
+    "bytes": 19804105,
+    "sha256": "3ca714c6b61d9321af030647fdfb3849a5eb9f34db893b55aceadf8b8d0cced6"
+  },
+  "binance-futures/quotes/2025/03/01/ETHUSDT.csv.gz": {
+    "bytes": 22355380,
+    "sha256": "33f4afc5466a100b6e8f11489f01b3e2076ecb9c6c87d794a447608d52f3645b"
+  },
+  "binance-futures/quotes/2025/04/01/ETHUSDT.csv.gz": {
+    "bytes": 21567787,
+    "sha256": "e1f4ebc7a28f67240ae0601e99e9f03d370d2c22902fea0d2621b9baa4924779"
+  },
+  "binance-futures/quotes/2025/05/01/ETHUSDT.csv.gz": {
+    "bytes": 19167784,
+    "sha256": "4d0b65bcb427414cdc73ea8fdee756692a150e0ca789b62bfbb5e3d64e26ac0e"
+  },
+  "binance-futures/quotes/2025/06/01/ETHUSDT.csv.gz": {
+    "bytes": 19687082,
+    "sha256": "9c75ea9e7e12a00da7eafc315c5d25174112cb319941c2df9ec3a9011ca7aef6"
+  },
+  "binance-futures/quotes/2025/07/01/ETHUSDT.csv.gz": {
+    "bytes": 20033727,
+    "sha256": "19fd361d8ae1165161fab04d7e99118d6480c832232e89779e58333a2440bd17"
+  },
+  "binance-futures/quotes/2025/08/01/ETHUSDT.csv.gz": {
+    "bytes": 25715088,
+    "sha256": "766b11ebcbf26bf397f82520ce507cde1983f0712f765203b3ce60133d1f9206"
+  },
+  "binance-futures/quotes/2025/09/01/ETHUSDT.csv.gz": {
+    "bytes": 22487653,
+    "sha256": "15a82d6d141b7db5e57bf846998e0b1a68a0848c8b1622a9d8967afe9a913d1e"
+  },
+  "binance-futures/quotes/2025/10/01/ETHUSDT.csv.gz": {
+    "bytes": 20452251,
+    "sha256": "6f3dd6cb48446f21649bad089ec79230e2dd5a3d9d829844d5f7ee22879ecc90"
+  },
+  "binance-futures/quotes/2025/11/01/ETHUSDT.csv.gz": {
+    "bytes": 15050159,
+    "sha256": "60fdb1d6f9686def15ffd46e61005068328d0871a587f86d7807e21461732447"
+  },
+  "binance-futures/quotes/2025/12/01/ETHUSDT.csv.gz": {
+    "bytes": 23072620,
+    "sha256": "f4895bf566b481c81df0f8c11f11804e1cc7150218c2f4b22d166512fc230942"
+  },
+  "binance-futures/quotes/2026/01/01/ETHUSDT.csv.gz": {
+    "bytes": 12258477,
+    "sha256": "8fc0e438c64f5dc1e1e2996ad286b680f5c6894f547f1ddae78981324b353dc4"
+  },
+  "binance-futures/quotes/2026/02/01/ETHUSDT.csv.gz": {
+    "bytes": 22709680,
+    "sha256": "5d9cd370c8806c46029c4efc92024d378d6014e1c3cc2581fa3900651c4dc441"
+  },
+  "binance-futures/quotes/2026/03/01/ETHUSDT.csv.gz": {
+    "bytes": 19016048,
+    "sha256": "582b3f1fca43040f521c4e0a23187012eaa47524156e50bb3d135386e949c3ca"
+  },
+  "binance-futures/quotes/2026/04/01/ETHUSDT.csv.gz": {
+    "bytes": 20139267,
+    "sha256": "6990c4ced3ad7ba501872d0c7f67e02aed9ca43476afe7ced45e0cb0f87791ff"
+  },
+  "binance-futures/quotes/2026/05/01/ETHUSDT.csv.gz": {
+    "bytes": 16512605,
+    "sha256": "342f47faa64275bbbf60cca72c54c69bb89a4a93d261ef7df370bcb988e9be91"
+  },
+  "binance-futures/quotes/2026/06/01/ETHUSDT.csv.gz": {
+    "bytes": 28292271,
+    "sha256": "342a0ee1c2b1dababab1c614e1f0ea1ee4b1c61dfa9a9e5a8a388d6810b45c37"
+  },
+  "binance-futures/quotes/2026/07/01/ETHUSDT.csv.gz": {
+    "bytes": 31148462,
+    "sha256": "48d5a212f802506e7aac3b5a5142afb2f8aae45a48084abd549bedeb53ff65e5"
+  },
+  "binance-futures/quotes/2026/08/01/ETHUSDT.csv.gz": {
+    "bytes": 17071715,
+    "sha256": "bbd78cb682d9b1b264980978561cec7d78cbacbdac16713d35358551424413e0"
+  },
+  "binance-futures/quotes/2026/09/01/ETHUSDT.csv.gz": {
+    "bytes": 29367897,
+    "sha256": "b997a8d9d2aa93bb2f427f0a06232816082c1a48804f23e404524e0b88693ed3"
+  },
+  "binance-futures/quotes/2026/10/01/ETHUSDT.csv.gz": {
+    "bytes": 30812625,
+    "sha256": "5e70a888ffc46fe6716331c2de67d6336986fa929992d286f44e0c3aab2507e8"
+  },
+  "binance-futures/quotes/2026/11/01/ETHUSDT.csv.gz": {
+    "bytes": 20477484,
+    "sha256": "798bbed224a71fef1e4ece89d2c5255d6cd0526efd43c01d1f55b3b4a26cec7b"
+  },
+  "binance-futures/trades/2024/12/01/ETHUSDT.csv.gz": {
+    "bytes": 36888581,
+    "sha256": "3665b3acee6f7e57f1e9ad4e877a0c837e36fab242aa352754abbce0633ad434"
+  },
+  "binance-futures/trades/2025/01/01/ETHUSDT.csv.gz": {
+    "bytes": 23191271,
+    "sha256": "ed30f2ba0cc675e3570ae3fb349ed01fbca3a6e958e1202073b2a9b073cffa2d"
+  },
+  "binance-futures/trades/2025/02/01/ETHUSDT.csv.gz": {
+    "bytes": 40466721,
+    "sha256": "9401520f8c6da4913c5ca7725eeee2d4e4ed420295b8dcdf06e4709a381a870c"
+  },
+  "binance-futures/trades/2025/03/01/ETHUSDT.csv.gz": {
+    "bytes": 45148757,
+    "sha256": "7c1af1ca8cc45069aabfd4cc3b81bc858e0d8f7b36537cd7772b152d5074120e"
+  },
+  "binance-futures/trades/2025/04/01/ETHUSDT.csv.gz": {
+    "bytes": 38576365,
+    "sha256": "a27fa9cd6d73e32c8194d692ce48c5f411d2c046ee83642be0c4b9a256013820"
+  },
+  "binance-futures/trades/2025/05/01/ETHUSDT.csv.gz": {
+    "bytes": 36356217,
+    "sha256": "6232caea76a188beea34733561e65f1c7c527cd19d13f82e059470f5333bb111"
+  },
+  "binance-futures/trades/2025/06/01/ETHUSDT.csv.gz": {
+    "bytes": 33156055,
+    "sha256": "93425e61267e0730aba95c1a4a569d1e236fdcefdac41f051c779e28a0e01d09"
+  },
+  "binance-futures/trades/2025/07/01/ETHUSDT.csv.gz": {
+    "bytes": 33920823,
+    "sha256": "cfd5548a9a56e33640fb46297090e9df11e2b788024eab3172b7c502e6a41dc3"
+  },
+  "binance-futures/trades/2025/08/01/ETHUSDT.csv.gz": {
+    "bytes": 99111503,
+    "sha256": "3e134af9b0321a6adda4e81bc389f9a81ac95af84127d7b85f9ece9245dc6a1c"
+  },
+  "binance-futures/trades/2025/09/01/ETHUSDT.csv.gz": {
+    "bytes": 61852646,
+    "sha256": "cb6822e4ebea7fbf2181c63f6a0ed2d2b6548025664514e2d792a338cd14b4e6"
+  },
+  "binance-futures/trades/2025/10/01/ETHUSDT.csv.gz": {
+    "bytes": 50367687,
+    "sha256": "7ad9ba308255e69a864646b8e449d87d9cdca9b67bcbcdba7ae6aa50e0dbcbf6"
+  },
+  "binance-futures/trades/2025/11/01/ETHUSDT.csv.gz": {
+    "bytes": 22702112,
+    "sha256": "eff4158840da0c13018d693911de81a0985818708cc99d0a39e16c287e71eded"
+  },
+  "binance-futures/trades/2025/12/01/ETHUSDT.csv.gz": {
+    "bytes": 94497812,
+    "sha256": "5d74fac85deaa4b296bb7e23a0c660204b3980594f6c50e25033fd7c0e559bf8"
+  },
+  "binance-futures/trades/2026/01/01/ETHUSDT.csv.gz": {
+    "bytes": 15099967,
+    "sha256": "d9f24aae596d58e05170457b22f27f03805a586271129dad603c640de5460375"
+  },
+  "binance-futures/trades/2026/02/01/ETHUSDT.csv.gz": {
+    "bytes": 128864322,
+    "sha256": "34e33d88b177b1ebb9003a332716d5c16dbcfe48af15db5a688845ebb1ec4faf"
+  },
+  "binance-futures/trades/2026/03/01/ETHUSDT.csv.gz": {
+    "bytes": 89210813,
+    "sha256": "92159fa1f140c7a73a919ae45175f402fc576bf61c95821872b926d2fcaa608a"
+  },
+  "binance-futures/trades/2026/04/01/ETHUSDT.csv.gz": {
+    "bytes": 54250917,
+    "sha256": "cd692beb9d0ef1d9ef4368c08e70a87e6cf481a5e127a818e3b6c33e71196991"
+  },
+  "binance-futures/trades/2026/05/01/ETHUSDT.csv.gz": {
+    "bytes": 29292268,
+    "sha256": "b05202494ffd922ebdb0e0d167e28af0cc3ed8ed7a4b25fce8a9edbd5d30d327"
+  },
+  "binance-futures/trades/2026/06/01/ETHUSDT.csv.gz": {
+    "bytes": 44460412,
+    "sha256": "f8d9b06fa4339e86ac8d56b7a0e173217040e4af8437aec0fb842a6971755999"
+  },
+  "binance-futures/trades/2026/07/01/ETHUSDT.csv.gz": {
+    "bytes": 49056939,
+    "sha256": "5497ceec5357779a7e14e3c9f13ae9be5af323a2d615dd8cacb71bea52ce14a1"
+  },
+  "binance-futures/trades/2026/08/01/ETHUSDT.csv.gz": {
+    "bytes": 15352472,
+    "sha256": "7cb5701502d7d24b92e70c2921812e9ae3fe7ec4f366b4d5b8783f01cb8eea37"
+  },
+  "binance-futures/trades/2026/09/01/ETHUSDT.csv.gz": {
+    "bytes": 37867579,
+    "sha256": "ab99308c5e79a637ec69ab942a78ac7aec385f3f4173dedc2b6cd78c28700234"
+  },
+  "binance-futures/trades/2026/10/01/ETHUSDT.csv.gz": {
+    "bytes": 31553635,
+    "sha256": "b96a5742f171812bfe4c6389eb10bb1a51997c5c7b43be1e1cf816816008f5d1"
+  },
+  "binance-futures/trades/2026/11/01/ETHUSDT.csv.gz": {
+    "bytes": 12950839,
+    "sha256": "4379645aa8e5c0172a284e3d138629bcb1348296b10bf794f1fb9ff98a5627bb"
+  },
+  "bybit/derivative_ticker/2024/12/01/ETHUSDT.csv.gz": {
+    "bytes": 1847248,
+    "sha256": "227495084c5a8661f71caa032a656fa22469b1e4a37257d625fc17a5b9151f4d"
+  },
+  "bybit/derivative_ticker/2025/01/01/ETHUSDT.csv.gz": {
+    "bytes": 1287123,
+    "sha256": "2fdcc15826ce354ac3b662a4d6f4593802f6b8a4cffbfdfec090272b4b0df35a"
+  },
+  "bybit/derivative_ticker/2025/02/01/ETHUSDT.csv.gz": {
+    "bytes": 1963819,
+    "sha256": "556086817c39dc332d2956aa8887f32b00f70082611f2d4cd17e70dd85c994e8"
+  },
+  "bybit/derivative_ticker/2025/03/01/ETHUSDT.csv.gz": {
+    "bytes": 2185758,
+    "sha256": "cfe402a351f7fa5d1a2acad943e69ccce54b0bb2f152e4a3f86d7f9b9aefc2f2"
+  },
+  "bybit/derivative_ticker/2025/04/01/ETHUSDT.csv.gz": {
+    "bytes": 2181391,
+    "sha256": "77127e8609ce415b6b343924ef137a2ea1e8246583b76c2b88f5dd8314c63c1d"
+  },
+  "bybit/derivative_ticker/2025/05/01/ETHUSDT.csv.gz": {
+    "bytes": 2012302,
+    "sha256": "b6d7138c9cbee3691549e001fb5aa44cf2c82de8eef7a59f25f3636e871b9a09"
+  },
+  "bybit/derivative_ticker/2025/06/01/ETHUSDT.csv.gz": {
+    "bytes": 1973031,
+    "sha256": "f27cf0ed3eb7413106409b45c36073ad27b5beb8eb2b47615def705ae7425960"
+  },
+  "bybit/derivative_ticker/2025/07/01/ETHUSDT.csv.gz": {
+    "bytes": 2791427,
+    "sha256": "6627286a4489c825a172dddbc93e283880eac55a4ac6a6093443ac88361b277d"
+  },
+  "bybit/derivative_ticker/2025/08/01/ETHUSDT.csv.gz": {
+    "bytes": 4853082,
+    "sha256": "f41954ea1cdfd0457f8925dce413aecdd7a3f000ebf79d1441166fd185ff53b0"
+  },
+  "bybit/derivative_ticker/2025/09/01/ETHUSDT.csv.gz": {
+    "bytes": 4216103,
+    "sha256": "59e4a0891304e0b68ce1763d50e4bb3d94bbaf1d26c416ebbf717d7248e82599"
+  },
+  "bybit/derivative_ticker/2025/10/01/ETHUSDT.csv.gz": {
+    "bytes": 3130669,
+    "sha256": "65df02c72e0e158ad80538313b20f946a541de12522260deab7a4b380c70e75e"
+  },
+  "bybit/derivative_ticker/2025/11/01/ETHUSDT.csv.gz": {
+    "bytes": 2016660,
+    "sha256": "8522db336251c8c49c4763f2e4cbbe3376c5dcce8a4c5214c9c5e5f03b7329b7"
+  },
+  "bybit/derivative_ticker/2025/12/01/ETHUSDT.csv.gz": {
+    "bytes": 3908491,
+    "sha256": "248d62b0b89e2f7e4b0a1040a6ebcf0b2b09fba561b80406a7ec93a86e248f98"
+  },
+  "bybit/derivative_ticker/2026/01/01/ETHUSDT.csv.gz": {
+    "bytes": 1429598,
+    "sha256": "6035c8af64abe9cdce77906e4bdd074e8515012d69ee5bbe6b7973772ba840b6"
+  },
+  "bybit/derivative_ticker/2026/02/01/ETHUSDT.csv.gz": {
+    "bytes": 4391324,
+    "sha256": "ac719972f82c11162edef73876aa70d5764a178745e8df0e08a526712e82b906"
+  },
+  "bybit/derivative_ticker/2026/03/01/ETHUSDT.csv.gz": {
+    "bytes": 3408649,
+    "sha256": "c9c0c1ab4cc842dab8203fd1faf07ba7a5314133026e7cd104667015d17ae8f5"
+  },
+  "bybit/derivative_ticker/2026/04/01/ETHUSDT.csv.gz": {
+    "bytes": 3242090,
+    "sha256": "7b6c404a1dfdc82992946724092149eda7c3f32f80849825a93ee38b9c2ac174"
+  },
+  "bybit/derivative_ticker/2026/05/01/ETHUSDT.csv.gz": {
+    "bytes": 2214365,
+    "sha256": "d9bb70b97756f112219a6bc95e85019e4f837e4b8d71d5eb20307baa6bbd53ba"
+  },
+  "bybit/derivative_ticker/2026/06/01/ETHUSDT.csv.gz": {
+    "bytes": 2834980,
+    "sha256": "4dbe16c604bdd8262cc04fbb8faac2926731eb9e39afb9a64029efeff1171d7e"
+  },
+  "bybit/derivative_ticker/2026/07/01/ETHUSDT.csv.gz": {
+    "bytes": 3282308,
+    "sha256": "d5aa0007d3e5f85277cb7a69b033f849df8e2faab254c338cb0c0d979f958b99"
+  },
+  "bybit/derivative_ticker/2026/08/01/ETHUSDT.csv.gz": {
+    "bytes": 1318449,
+    "sha256": "3085c80e6579fd1febf84dd72cd1f3df311b01432f7275d8c7e239701f7534fe"
+  },
+  "bybit/derivative_ticker/2026/09/01/ETHUSDT.csv.gz": {
+    "bytes": 2703901,
+    "sha256": "6369d952a88fb91f50d07575390616dd7d346818bdbdfd801360f7c047602e0b"
+  },
+  "bybit/derivative_ticker/2026/10/01/ETHUSDT.csv.gz": {
+    "bytes": 2749457,
+    "sha256": "f8c1ac50e337f4e746c513f4125dd386cb5f381de1f056f437a40a2347b0e341"
+  },
+  "bybit/derivative_ticker/2026/11/01/ETHUSDT.csv.gz": {
+    "bytes": 1379414,
+    "sha256": "dac7e4da3c41d452286f135199a74f58e5fa85afcd5618c3e447c6cdd87beee7"
+  },
+  "bybit/quotes/2024/12/01/ETHUSDT.csv.gz": {
+    "bytes": 18591924,
+    "sha256": "31152758905db3a68089875223b2de7dee44bee8203a6def11de3aaa3ca4c2f3"
+  },
+  "bybit/quotes/2025/01/01/ETHUSDT.csv.gz": {
+    "bytes": 12125837,
+    "sha256": "d0effe02af0135ff587e0f04e3ff8b25ef56c8f380e1397cc084f75a8342aefa"
+  },
+  "bybit/quotes/2025/02/01/ETHUSDT.csv.gz": {
+    "bytes": 19973313,
+    "sha256": "c0ec8ee27b2f6f73e6eb83ea4dff20d654795f5c6275b9fcc63a23fee7131e2d"
+  },
+  "bybit/quotes/2025/03/01/ETHUSDT.csv.gz": {
+    "bytes": 24431481,
+    "sha256": "42a1442153ee62991f5272ed70f69fb1eba1cc03204061ff57b6c32da4824dd8"
+  },
+  "bybit/quotes/2025/04/01/ETHUSDT.csv.gz": {
+    "bytes": 19441169,
+    "sha256": "9fbfb231ccf8bf9a4d233d40c2f68ffed706b2576f24f045de60634c887493a0"
+  },
+  "bybit/quotes/2025/05/01/ETHUSDT.csv.gz": {
+    "bytes": 16803847,
+    "sha256": "761625de12717070623129706d9ff30d8cadc872e79a3f04512f1de2572e5e30"
+  },
+  "bybit/quotes/2025/06/01/ETHUSDT.csv.gz": {
+    "bytes": 19506026,
+    "sha256": "c22eb17202943ab223d211b62500c69dd49080d67a68748907ed64dea4b81299"
+  },
+  "bybit/quotes/2025/07/01/ETHUSDT.csv.gz": {
+    "bytes": 20071163,
+    "sha256": "5dfff9bc742fd646fcc2598a9bef83dbf14fd56b49ad8cac2e3256f19a9bfbed"
+  },
+  "bybit/quotes/2025/08/01/ETHUSDT.csv.gz": {
+    "bytes": 34591015,
+    "sha256": "2ee6ff94aa4c9aacd4e1dc1fed571937687c632c864f6a6cd286186decc0dcdf"
+  },
+  "bybit/quotes/2025/09/01/ETHUSDT.csv.gz": {
+    "bytes": 23073135,
+    "sha256": "9eba0abb19c79e763704a728b24c1eccfff2ac9f7331211d66b6be46869f80f9"
+  },
+  "bybit/quotes/2025/10/01/ETHUSDT.csv.gz": {
+    "bytes": 19388537,
+    "sha256": "ba70da28a7dde41a63158eebe17103dcd4e5de3e52be4e0f05e74569e7c2ce34"
+  },
+  "bybit/quotes/2025/11/01/ETHUSDT.csv.gz": {
+    "bytes": 12849167,
+    "sha256": "5a05e35c2494e9eae5bfda9653ed590298275d8c3117789e6fa5b2b078a7ab9d"
+  },
+  "bybit/quotes/2025/12/01/ETHUSDT.csv.gz": {
+    "bytes": 24584322,
+    "sha256": "cd9c162012ba0a3fb5fe70d4a757b8d5f26ded145a138b81432b95bd92ea9ae1"
+  },
+  "bybit/quotes/2026/01/01/ETHUSDT.csv.gz": {
+    "bytes": 9839975,
+    "sha256": "447302ddd32616c07e5226b552e75d61931fe2d60df4b28869a1e0fe594bd5c4"
+  },
+  "bybit/quotes/2026/02/01/ETHUSDT.csv.gz": {
+    "bytes": 27000596,
+    "sha256": "531048c273b86ad388832ffcc622aa405d0d61d1197b44e598d8eacf46f62967"
+  },
+  "bybit/quotes/2026/03/01/ETHUSDT.csv.gz": {
+    "bytes": 19099317,
+    "sha256": "78cbca5c40c7b55085f7edbfe372895442984f55b42263ec90af09367a16dbc9"
+  },
+  "bybit/quotes/2026/04/01/ETHUSDT.csv.gz": {
+    "bytes": 15972146,
+    "sha256": "1619a053bce5fe345013aa65d272d33a1141eda2f2acd4b0ae68beebbf85756d"
+  },
+  "bybit/quotes/2026/05/01/ETHUSDT.csv.gz": {
+    "bytes": 11009790,
+    "sha256": "86c015630dd8d2fbe31213ace3a89e74262b756cce68f5cb2ff806d038f62b89"
+  },
+  "bybit/quotes/2026/06/01/ETHUSDT.csv.gz": {
+    "bytes": 17476717,
+    "sha256": "e9e8a1ae8a4f97192fae53fec249e89ec9cdb893fe3153068994ce151a195247"
+  },
+  "bybit/quotes/2026/07/01/ETHUSDT.csv.gz": {
+    "bytes": 17946546,
+    "sha256": "0e34ca68ee6580d2dbca97c4114b9a29317c671bd536922ec26681536e9981f0"
+  },
+  "bybit/quotes/2026/08/01/ETHUSDT.csv.gz": {
+    "bytes": 8958251,
+    "sha256": "281cafb6afc7bf81a0e446e05bdbf97fcb892db7224e043938793df25384139d"
+  },
+  "bybit/quotes/2026/09/01/ETHUSDT.csv.gz": {
+    "bytes": 14187634,
+    "sha256": "d4a5ea692d722756d8e42b3e2b0467ab49e21e60fffa147ba932bb9afdbbf30b"
+  },
+  "bybit/quotes/2026/10/01/ETHUSDT.csv.gz": {
+    "bytes": 17001428,
+    "sha256": "21d3883d47c68fce6da25790920b5e2ca9921d36dd656bae1024e5cfb4cd6dbe"
+  },
+  "bybit/quotes/2026/11/01/ETHUSDT.csv.gz": {
+    "bytes": 10211325,
+    "sha256": "abce4592aa8c8354b555ad6f8da144aa69efc6970855e56735bcecd4ef835a93"
+  },
+  "bybit/trades/2024/12/01/ETHUSDT.csv.gz": {
+    "bytes": 30599991,
+    "sha256": "c754e9211f78cc46ba7f8c13bd822bce2a031861cdcec0330f3adae38375c6e8"
+  },
+  "bybit/trades/2025/01/01/ETHUSDT.csv.gz": {
+    "bytes": 18105465,
+    "sha256": "a4b5ec216eb710c63f078e928ea6a330666ee1d95da218927205d73b5eaccba4"
+  },
+  "bybit/trades/2025/02/01/ETHUSDT.csv.gz": {
+    "bytes": 40758563,
+    "sha256": "553a694c02e3956eaa721ae113a35798ab67980c4177789b8f15595cf6b6db59"
+  },
+  "bybit/trades/2025/03/01/ETHUSDT.csv.gz": {
+    "bytes": 40088476,
+    "sha256": "ac3eebb0c6a69db8c643ec185d81ec78de077d28e209aa0f8ebb0148c2c76a55"
+  },
+  "bybit/trades/2025/04/01/ETHUSDT.csv.gz": {
+    "bytes": 33133712,
+    "sha256": "a840d8818e4dc1fcca74e80a686b5bfc01f97ed2170af8bba340b1f796a49536"
+  },
+  "bybit/trades/2025/05/01/ETHUSDT.csv.gz": {
+    "bytes": 31753262,
+    "sha256": "2a9e673a556e8c7f3e0b5fa366443b02956c6f32583fff69639da10beca6761a"
+  },
+  "bybit/trades/2025/06/01/ETHUSDT.csv.gz": {
+    "bytes": 32886503,
+    "sha256": "b5b2f62e4faab4a076d2b8f23a7ebfbf9427c33510e5be5e2136686cd7f8d4b1"
+  },
+  "bybit/trades/2025/07/01/ETHUSDT.csv.gz": {
+    "bytes": 33331087,
+    "sha256": "f51668fddfbcd3af6b4c429004e9b82b1a2e45a0518ea0cc39ccfaad9ec3c891"
+  },
+  "bybit/trades/2025/08/01/ETHUSDT.csv.gz": {
+    "bytes": 87921058,
+    "sha256": "5c70103678811652e1e9fdab668985f56d8e9aac4d1133922ec635817e57b076"
+  },
+  "bybit/trades/2025/09/01/ETHUSDT.csv.gz": {
+    "bytes": 62697446,
+    "sha256": "c58bde68b88addde7fe5a38e32482676002f66cda2a7fb21fb7c23cf1f438b6f"
+  },
+  "bybit/trades/2025/10/01/ETHUSDT.csv.gz": {
+    "bytes": 48234606,
+    "sha256": "981ea03a30b02e18cc3141c6be349583ee7e499336802093af5b1a52694f6a59"
+  },
+  "bybit/trades/2025/11/01/ETHUSDT.csv.gz": {
+    "bytes": 22852462,
+    "sha256": "b6182ea8f939db76ed325326d773746baa604171206d95509b9d3475c5702025"
+  },
+  "bybit/trades/2025/12/01/ETHUSDT.csv.gz": {
+    "bytes": 87170097,
+    "sha256": "3a0d4866b934631d8fdaefbe431b6a9897201dd87a16ed42b7ffb74b1912016c"
+  },
+  "bybit/trades/2026/01/01/ETHUSDT.csv.gz": {
+    "bytes": 13398633,
+    "sha256": "7e24c65bd884e995a2ef750b2814ee5060599eec68df6a60ac4e2458474562e1"
+  },
+  "bybit/trades/2026/02/01/ETHUSDT.csv.gz": {
+    "bytes": 101252650,
+    "sha256": "2fffb7b90715e68dd429d8444b5bdd47c53d0996e2b0be16f3f5ccb64faf6dd7"
+  },
+  "bybit/trades/2026/03/01/ETHUSDT.csv.gz": {
+    "bytes": 87266673,
+    "sha256": "bdf9945bc6364c75d27f08444394dbc66a93c917eb6ab5465f636a0ef0166e9d"
+  },
+  "bybit/trades/2026/04/01/ETHUSDT.csv.gz": {
+    "bytes": 64160090,
+    "sha256": "e45a307263563189cdaeb9e62ce3c3ba6d5c8a1c3990fb7849e95e22e8c34204"
+  },
+  "bybit/trades/2026/05/01/ETHUSDT.csv.gz": {
+    "bytes": 37293389,
+    "sha256": "d9884059b76ab8fdd3e1befe8b1ab3edf8ecfee747a8fe43957766d84993dd4f"
+  },
+  "bybit/trades/2026/06/01/ETHUSDT.csv.gz": {
+    "bytes": 66617885,
+    "sha256": "baf2ea3c4639fdf9891f322201d10871a391fe0b5ebaaae07062d6e3dca7dff8"
+  },
+  "bybit/trades/2026/07/01/ETHUSDT.csv.gz": {
+    "bytes": 84951208,
+    "sha256": "578c422b604ddd49870201b453d872769a0a80226e073e23fc8258e07804e3e2"
+  },
+  "bybit/trades/2026/08/01/ETHUSDT.csv.gz": {
+    "bytes": 20029022,
+    "sha256": "868ee25fa91c7db9fb001f1acfda58a4e395e29a569e07156a53e312c7bd122c"
+  },
+  "bybit/trades/2026/09/01/ETHUSDT.csv.gz": {
+    "bytes": 50323817,
+    "sha256": "55eb2dfee5f5556ad6f6e59a2311081fcfe9594493ed8b578660db50fb84fc62"
+  },
+  "bybit/trades/2026/10/01/ETHUSDT.csv.gz": {
+    "bytes": 38208059,
+    "sha256": "932cb024c6b8ca7f0311a82822d24a520240f503ac522c88c07e47b7a1bb4ae6"
+  },
+  "bybit/trades/2026/11/01/ETHUSDT.csv.gz": {
+    "bytes": 12082876,
+    "sha256": "3fd4b24aee6c233c357e08c9267ebfd457985df06adece5b307d47610b1a39ec"
+  }
+}

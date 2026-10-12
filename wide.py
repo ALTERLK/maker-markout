@@ -12,7 +12,7 @@ from threadpoolctl import threadpool_limits
 
 from acquire import DAYS, ROOT, VENUES
 from features import US, grid
-from sweeps import DEPTHS, LOTS, TRANSFER
+from sweeps import DEPTHS, FOLLOWUP, LOTS, TRANSFER
 
 BASE = 100
 SEED = 315
@@ -143,6 +143,8 @@ def record(rows, maker=2.0, taker=5.0, passive_drag=0.5, crossing=1.0):
 def study(root, symbol):
     history = [load_day(root, "BTCUSDT", day) for day in DAYS[:12]]
     panels = {}
+    replication = symbol in FOLLOWUP
+    primary = "24_100_positive" if replication else PRIMARY
     audit = []
     counts = np.zeros((2, 3), dtype=np.int64)
     for n in range(0, len(TRANSFER), 4):
@@ -158,10 +160,10 @@ def study(root, symbol):
             counts += z["counts"]
             scores = estimator.predict(design(z))
             clock = grid(day)
-            for depth in DEPTHS:
+            for depth in (12, 24) if replication else DEPTHS:
                 for ms in (100, 250):
                     candidates = (z["depth"] == depth) & (z["ms"] == ms)
-                    for method in ("all", "positive", "trim"):
+                    for method in ("all", "positive") if replication else ("all", "positive", "trim"):
                         mask = candidates.copy()
                         if method == "positive":
                             mask &= scores > 0
@@ -182,7 +184,7 @@ def study(root, symbol):
             worst=min(r["net"] for r in rows),
             best=max(r["net"] for r in rows),
         )
-    daily = [dict(day=day, **record([row])) for day, row in zip(TRANSFER, panels[PRIMARY], strict=True)]
+    daily = [dict(day=day, **record([row])) for day, row in zip(TRANSFER, panels[primary], strict=True)]
     return dict(
         symbol=symbol,
         dates=list(TRANSFER),
@@ -190,7 +192,7 @@ def study(root, symbol):
         counts=counts.tolist(),
         source_rows=int(counts.sum()),
         results=out,
-        primary=PRIMARY,
+        primary=primary,
         daily=daily,
     ), panels
 

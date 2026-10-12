@@ -26,6 +26,11 @@ def order_fixture():
 
 class WideQuotes(unittest.TestCase):
     def test_transfer_is_disjoint(self):
+        for symbol in ("SOLUSDT", "XRPUSDT"):
+            self.assertEqual(len(set(inputs(symbol))), 144)
+            self.assertTrue(set(inputs(symbol)).isdisjoint(inputs()))
+        with self.assertRaises(ValueError):
+            inputs("BTCUSDT")
         self.assertEqual(len(set(inputs())), 144)
         self.assertTrue(all(x.endswith("/ETHUSDT.csv.gz") for x in inputs()))
 

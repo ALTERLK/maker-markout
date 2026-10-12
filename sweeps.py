@@ -26,9 +26,18 @@ DELAYS = (100, 250)
 LIVE_US = 750_000
 TIMEOUT = 60
 TICK = 0.10
-LOTS = {"BTCUSDT": 0.002, "ETHUSDT": 0.05}
+LOTS = {"BTCUSDT": 0.002, "ETHUSDT": 0.05, "SOLUSDT": 1.0, "XRPUSDT": 50.0}
+FOLLOWUP = {"SOLUSDT": 0.01, "XRPUSDT": 0.0001}
 PINS = ROOT / "evidence" / "transfer_files.json"
 TRANSFER = DAYS[12:]
+
+
+def pin_file(symbol):
+    if symbol in FOLLOWUP:
+        return PINS.with_name(f"transfer_{symbol[:3].lower()}_files.json")
+    if symbol != "ETHUSDT":
+        raise ValueError("Unknown transfer market")
+    return PINS
 
 
 def first_executions(trades, ts, limit, sign, delay, qty):
@@ -92,7 +101,7 @@ def flatten(q, tape, ts, sign, target, delay, qty):
     return price, exit_time, passive, ~good
 
 
-def outcomes(feeds, observed, ts, qty):
+def outcomes(feeds, observed, ts, qty, tick=TICK, depths=DEPTHS):
     q = ordered(feeds["quotes"], "timestamp")
     trades = ordered(feeds["trades"], "timestamp")
     sec = ts // US % 86400
@@ -105,9 +114,9 @@ def outcomes(feeds, observed, ts, qty):
         j, fresh = previous(q["timestamp"], arrival, inclusive=True)
         for sign, opp in ((1, "ask_price"), (-1, "bid_price")):
             home = observed["limit"][:, int(sign < 0)]
-            for depth in DEPTHS:
+            for depth in depths:
                 raw = home * (1 - sign * depth / 1e4)
-                limit = np.floor(sign * raw / TICK + 1e-8) * sign * TICK
+                limit = np.floor(sign * raw / tick + 1e-8) * sign * tick
                 live = valid & fresh & (sign * (q[opp][j] - limit) > 1e-7)
                 rows, stamp = first_executions(trades, ts, limit, sign, latency, qty)
                 legal = live[rows]
@@ -139,7 +148,12 @@ def build(root, symbol, day, pins):
     for venue in VENUES:
         feeds, audit = read_day(root, day, venue, pins, symbol=symbol)
         own = visible_features(feeds, ts)
-        states[venue] = (own, outcomes(feeds, own, ts, LOTS[symbol]), audit)
+        depths = (12, 24) if symbol in FOLLOWUP else DEPTHS
+        states[venue] = (
+            own,
+            outcomes(feeds, own, ts, LOTS[symbol], FOLLOWUP.get(symbol, TICK), depths),
+            audit,
+        )
         del feeds
     result = []
     for venue, other in zip(VENUES, reversed(VENUES)):
@@ -172,7 +186,7 @@ def main():
     )
     args = p.parse_args()
     symbol = args.symbol
-    pins = pinned() if symbol == "BTCUSDT" else json.loads(PINS.read_text(encoding="utf8"))
+    pins = pinned() if symbol == "BTCUSDT" else json.loads(pin_file(symbol).read_text(encoding="utf8"))
     days = DAYS if symbol == "BTCUSDT" else TRANSFER
     for day in days:
         dest = args.cache / "sweeps" / symbol / f"{day}.npz"

@@ -34,7 +34,7 @@ def read_day(root: Path, day: str, venue: str, pins, *, symbol="BTCUSDT"):
     feeds = {}
     audit = {}
     for kind in KINDS:
-        if symbol not in ("BTCUSDT", "ETHUSDT"):
+        if symbol not in ("BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT"):
             raise ValueError("Unsupported symbol")
         k = key(day, venue, kind).replace("BTCUSDT", symbol)
         path = root / "raw" / k
