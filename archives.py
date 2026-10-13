@@ -24,7 +24,8 @@ LOCK_DATE = date(2025, 1, 1)
 END = date(2026, 12, 1)
 DEV = "development"
 TEST = "evaluation"
-SUBSETS = {DEV: (START, LOCK_DATE), TEST: (LOCK_DATE, END)}
+MINUTE = "execution"
+SUBSETS = {DEV: (START, LOCK_DATE), TEST: (LOCK_DATE, END), MINUTE: (LOCK_DATE, END)}
 FEED_PATHS = {
     "spot": "spot/monthly/klines",
     "perp": "futures/um/monthly/klines",
@@ -41,6 +42,10 @@ def archive_name(venue, symbol, month):
 
 
 def filenames(subset):
+    if subset == MINUTE:
+        return [
+            k.replace("/1h/", "/1m/").replace("-1h-", "-1m-") for k in filenames(TEST) if "/klines/" in k
+        ]
     a, b = SUBSETS[subset]
     return [
         archive_name(k, s, f"{m // 12:04d}-{m % 12 + 1:02d}")
@@ -66,10 +71,11 @@ def input_path(cache, name):
 
 
 def records(path):
+    cap = 16_000_000 if "-1m-" in path.name else 4_000_000
     with ZipFile(path) as z:
         files = z.infolist()
-        if len(files) != 1 or not files[0].filename.endswith(".csv") or files[0].file_size > 4_000_000:
-            raise ValueError("Expected one hourly or funding CSV")
+        if len(files) != 1 or not files[0].filename.endswith(".csv") or files[0].file_size > cap:
+            raise ValueError("Expected one candle or funding CSV")
         with z.open(files[0]) as f:
             for i, row in enumerate(csv.reader(TextIOWrapper(f, encoding="utf-8-sig"))):
                 if not row:
@@ -86,8 +92,9 @@ def fetch_payload(name):
         try:
             req = Request(URL + name, headers={"User-Agent": "maker-markout/2.0"})
             with urlopen(req, timeout=40) as res:
-                data = res.read(1_000_001)
-                if res.status != 200 or len(data) > 1_000_000 or not data.startswith(b"PK"):
+                cap = 8_000_000 if "/1m/" in name else 1_000_000
+                data = res.read(cap + 1)
+                if res.status != 200 or len(data) > cap or not data.startswith(b"PK"):
                     raise ValueError("Invalid monthly archive")
                 return data
         except OSError:

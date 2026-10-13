@@ -39,6 +39,26 @@ Model selection used 2023–24 data only. Validation error for the learned rule 
 - There were no missing execution hours. For each asset, 24 missing mark hours required three funding-price proxies. The model held no inventory at those six times. The passive comparison used all six. The hourly mark open is itself an approximation of the settlement reference.
 - The minimum stressed collateral ratio was 1.35 times marked short value for the learned policy. The test omits exchange outages, asynchronous hedge execution, tier-specific liquidation and the opportunity cost of stablecoin balances.
 
+## What if the two legs do not fill together?
+
+The primary return uses a scheduled hourly open plus adverse slippage. After reading the result, I held all 31 paired changes in position fixed and checked them against [92 public minute archives](../evidence/carry_execution_files.json). The check uses each minute’s quote volume divided by base volume as a volume-weighted average price (VWAP). The two legs retain the original fees and pay a further 2 bp of slippage each way. The comparison does not change forecasts, quantities, funding or the primary return.
+
+| Price reference | Ridge net USDT | Always hedged net USDT |
+| --- | ---: | ---: |
+| Hour open, reconstructed from minute data | 1,542.47 | 2,219.00 |
+| Same-minute VWAP | 1,549.94 | 2,230.85 |
+| Spot one minute later | 1,570.43 | 2,187.53 |
+| Perpetual one minute later | 1,514.43 | 2,251.30 |
+| Worst print for each leg in its first minute | 948.33 | 2,021.84 |
+| Five equal-time slices at each minute’s VWAP | 1,541.01 | 2,217.03 |
+| Five slices with adverse prices at each minute’s extremes | 924.70 | 2,049.00 |
+
+The largest spot order represented **17.33% of its minute’s reported volume**. That makes an immediate fill at the average price a weak assumption. I then divided each order into five predetermined matched slices at one-minute intervals. Size is rounded in lots of 0.001 with the remainder allocated to the earliest slices. No slice depends on future volume.
+
+This reduced the largest spot share to **3.47%** and the 95th percentile from 5.39% to 1.16%. The maximum perpetual share fell from 0.84% to 0.19%. The five-minute schedule produced 155 paired child orders and kept the net result within 9 USDT of the single-minute VWAP case. These are **post hoc execution sensitivities** on the same period. Market volume is not available depth. The study cannot estimate queue priority or the impact of an actual order.
+
+[Single-minute sensitivity](../evidence/minute_stress.json) · [Five-minute sensitivity](../evidence/slicing.json) · [Pricing code](../minute_stress.py)
+
 ## Reproduction
 
 From the repository root with the pinned Python packages, use a local cache outside version control. No exchange credentials or trade permissions are used.
@@ -49,6 +69,8 @@ python carry.py design
 python archives.py --subset evaluation --jobs 4
 python carry.py evaluate
 python reconcile.py
+python archives.py --subset execution --jobs 4
+python minute_stress.py
 ```
 
 The first two commands reproduce the selection from development files alone. The next two rebuild the evaluation. The independent [cash-flow implementation](../reconcile.py) books purchases, short proceeds and the outstanding liabilities instead of accumulating price changes. It checked **469,728 hourly balances** across two assets, two policies and seven cost scenarios to within 0.000001 USDT. See [source details](extension.md) for time alignment, data gaps and the limits of the retrospective split.

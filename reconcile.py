@@ -15,7 +15,7 @@ from carry_data import load
 from carry_model import forecasts, simulate
 
 
-def reconstruct(d, days, score, gate, costs):
+def reconstruct(d, days, score, gate, costs, *, orders=None):
     # Carry spot at its full cash purchase price. Track the short with synthetic
     # sale proceeds and an equal mark liability. No use of the P&L loop's deltas.
     free = 50_000.0
@@ -43,6 +43,8 @@ def reconstruct(d, days, score, gate, costs):
                 goal = 0.0 if last_close else target
                 amount = goal - qty
                 if amount and d.available[i]:
+                    if orders is not None:
+                        orders.append((i, amount))
                     adjust = costs.slip_bp / 10_000 * (1 if amount > 0 else -1)
                     spot = amount * lp[i, 0] * (1 + adjust)
                     perp = amount * sp[i, 0] * (1 - adjust)
