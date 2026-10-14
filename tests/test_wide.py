@@ -25,6 +25,16 @@ def order_fixture():
 
 
 class WideQuotes(unittest.TestCase):
+    def test_native_units_and_precision_guard(self):
+        from sweeps import trade_units
+
+        amounts = np.array([1_234_567.1, 0.1, 49.9])
+        sizes, lot = trade_units(amounts, 50.0)
+        self.assertEqual(sizes[-2:].sum(), lot)
+        np.testing.assert_array_equal(sizes / 10_000, amounts)
+        with self.assertRaises(ValueError):
+            trade_units(np.array([0.00001]), 50.0)
+
     def test_transfer_is_disjoint(self):
         for symbol in ("SOLUSDT", "XRPUSDT"):
             self.assertEqual(len(set(inputs(symbol))), 144)

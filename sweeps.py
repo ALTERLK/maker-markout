@@ -40,6 +40,17 @@ def pin_file(symbol):
     return PINS
 
 
+def trade_units(amounts, qty):
+    # SOL and XRP use larger native amounts. Guard the coarser integer grid
+    # by converting every quantity back to its original parsed value.
+    scale = 10_000 if qty >= 1 else 100_000_000
+    values = fixed(amounts, scale)
+    target = int(round(scale * qty))
+    if target / scale != qty or not np.array_equal(values / scale, amounts):
+        raise ValueError("Quantity precision loss")
+    return values, target
+
+
 def first_executions(trades, ts, limit, sign, delay, qty):
     """Opposite prints must strictly penetrate the price and total at least one lot."""
     times = trades["timestamp"]
@@ -56,10 +67,13 @@ def first_executions(trades, ts, limit, sign, delay, qty):
     k = row[hit]
     if len(k) == 0:
         return np.empty(0, dtype=np.int64), np.empty(0, dtype=np.int64)
-    spent = np.r_[0, np.cumsum(fixed(trades["amount"][hit], 100_000_000))]
+    units, lot = trade_units(trades["amount"][hit], qty)
+    spent = np.r_[0, np.cumsum(units)]
+    if (np.diff(spent) < 0).any():
+        raise ArithmeticError("Cumulative trade quantity overflow")
     begin = np.r_[0, np.flatnonzero(np.diff(k)) + 1]
     stops = np.r_[begin[1:], len(k)]
-    end = np.searchsorted(spent, spent[begin] + int(round(1e8 * qty))) - 1
+    end = np.searchsorted(spent, spent[begin] + lot) - 1
     found = end[end < stops]
     return k[found], times[hit][found]
 
@@ -81,11 +95,10 @@ def flatten(q, tape, ts, sign, target, delay, qty):
     good = marketable | timely
     matching = tape["direction"] == sign
     stamps = tape["timestamp"][matching]
-    amounts = fixed(tape["amount"][matching], 100_000_000)
+    amounts, lot = trade_units(tape["amount"][matching], qty)
     prices = tape["price"][matching]
     start = np.searchsorted(stamps, arrival, side="right")
     finish = np.searchsorted(stamps, stop, side="left")
-    lot = int(round(1e8 * qty))
     for i in np.flatnonzero(~marketable & fresh):
         sl = slice(start[i], finish[i])
         penetrating = np.flatnonzero(sign * (prices[sl] - target[i]) > 1e-7)
