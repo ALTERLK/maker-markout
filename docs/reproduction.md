@@ -1,5 +1,7 @@
 # Reproduction guide
 
+Sections 1 and 2 cover all experiments. Sections 3–5 cover the original at-touch study. Jump to sections 6 and 7 for carry, minute pricing and quote transfer.
+
 ## 1. Audit the published evidence
 
 From the repository root, use Python 3.12. The standard library is enough for these two commands.
@@ -81,7 +83,52 @@ The script allows ten seconds to connect and a full minute to populate the featu
 
 The guard suppresses decisions on a disconnected input, during re-warmup, when quotes are over two seconds old, when the most recent trade is over 30 seconds old, when ticker updates are over ten seconds old or when the local decision exceeds 100 ms. A reconnect resets the affected buffers. Only aggregate diagnostics go to `local/shadow.json`. Scheduled-to-ready times exclude order routing, acknowledgements and settlement. This is a live feed check, so the counts will vary.
 
-## Evidence map
+## 6. Reproduce the carry and execution studies
+
+Use Python 3.12 with the same requirements and one OpenMP and BLAS thread. For these extensions the Python code is sufficient. The public files have separate manifests for development, evaluation and the later execution checks.
+
+```bash
+python archives.py --subset development
+python carry.py design
+python archives.py --subset evaluation
+python carry.py evaluate
+python reconcile.py
+python archives.py --subset execution
+python minute_stress.py
+```
+
+The default cache is `local/`. To reuse a different one, supply `--cache PATH` to **every** command. A forward run verifies the published summaries and stops on a changed file or metric. Reference snapshots use the pinned environment. Different numerical libraries may cause small rounding differences. Do not replace the original results to resolve a discrepancy.
+
+- [Decision rule](carry-design.md) and [selection results](../evidence/carry_design.json) define the model and threshold grid.
+- [Evaluation](carry.md) gives the cash reconciliation, collateral guard, time-block resampling, minute checks and limitations.
+- Only prices and rates observable by the decision cutoff enter the model. Minute bars reprice a fixed order list after the study.
+
+## 7. Reproduce quote transfer
+
+Download each pair of venue histories from the public first-of-month archive. Run the BTC feature and trade-through replay before scoring the other symbols. One paired day is processed at a time. Reserve at least 20 GB for compressed inputs and scratch files. A full build of the original BTC study needs additional working space.
+
+```bash
+python acquire.py --jobs 3
+python sweeps.py --symbol BTCUSDT
+python wide.py --symbol BTCUSDT
+python transfer.py --symbol ETHUSDT
+python sweeps.py --symbol ETHUSDT
+python wide.py --symbol ETHUSDT
+python transfer.py --symbol SOLUSDT
+python sweeps.py --symbol SOLUSDT
+python wide.py --symbol SOLUSDT
+python transfer.py --symbol XRPUSDT
+python sweeps.py --symbol XRPUSDT
+python wide.py --symbol XRPUSDT
+python replication.py
+python verify.py
+```
+
+The selection rule and follow-up differ. See [wide-quote mechanics](wide-design.md) and the [instrument transfer record](transfer.md). Each block trains only on earlier BTC observations. The scorer keeps individual candidate outcomes in the local cache and compares aggregate results with the repository. Run a fresh build after changing the code, inputs or environment. Use `--resume` on `sweeps.py` only to finish an interrupted run of the same version.
+
+No source tapes, individual predictions, model binaries, position schedules or raw order logs are included in the repository. Only source code, methodology, file fingerprints, tests and aggregate research outputs are distributed.
+
+## Original BTC evidence map
 
 - [coverage.json](../evidence/coverage.json) reports file digests, excluded records, clock reversals and simulated match counts.
 - [venue_days.json](../evidence/venue_days.json) records one aggregate observation per held-out venue and date, with model diagnostics, inventory and P&L for each scenario.

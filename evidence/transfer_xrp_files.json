@@ -1,0 +1,578 @@
+{
+  "binance-futures/derivative_ticker/2024/12/01/XRPUSDT.csv.gz": {
+    "bytes": 2024224,
+    "sha256": "7b0dcc70455367d903e9c19b3a9794dad3aacc8ec245f31af0da4f7515375abd"
+  },
+  "binance-futures/derivative_ticker/2025/01/01/XRPUSDT.csv.gz": {
+    "bytes": 1956351,
+    "sha256": "87636d7a2b76bd8f25ac69bc500150f386827871e948d968dceb75d8d70f8d9f"
+  },
+  "binance-futures/derivative_ticker/2025/02/01/XRPUSDT.csv.gz": {
+    "bytes": 1800263,
+    "sha256": "9e1c0e9c34297b17213f568ddfc0a15ffdbf78ba19d0b12478ba05c252b3951d"
+  },
+  "binance-futures/derivative_ticker/2025/03/01/XRPUSDT.csv.gz": {
+    "bytes": 1882771,
+    "sha256": "13ee95212b5ae6c31454cdfc34e0ac4c297cea41cd46612645fc605a1ad4fc15"
+  },
+  "binance-futures/derivative_ticker/2025/04/01/XRPUSDT.csv.gz": {
+    "bytes": 1848487,
+    "sha256": "e98090c2f11d0b2968b856cc51d207e371fed9702f1643e06e1bd98c6833e29b"
+  },
+  "binance-futures/derivative_ticker/2025/05/01/XRPUSDT.csv.gz": {
+    "bytes": 1700261,
+    "sha256": "2702095424f77f455450acfb0ed12f39706fbaef09f67d4b1797b85723a04fda"
+  },
+  "binance-futures/derivative_ticker/2025/06/01/XRPUSDT.csv.gz": {
+    "bytes": 1620880,
+    "sha256": "2f56167d820c51f29aa98b2ce53ea20c6677ed8f218f20dc2c312d4d2e3b15bc"
+  },
+  "binance-futures/derivative_ticker/2025/07/01/XRPUSDT.csv.gz": {
+    "bytes": 1651083,
+    "sha256": "5b8059dfe3b9b08510ec3cc330b9d731b37ada9ea66069478bd325fbeefe55a3"
+  },
+  "binance-futures/derivative_ticker/2025/08/01/XRPUSDT.csv.gz": {
+    "bytes": 1963959,
+    "sha256": "8d3bf31236fd0c74929e279b3a79e7b184d309b780debe2976a46d01e25e3fb4"
+  },
+  "binance-futures/derivative_ticker/2025/09/01/XRPUSDT.csv.gz": {
+    "bytes": 1775888,
+    "sha256": "8c30354f42d2c1cb5da4d97b732c7e0e15d91afcd738b1f52eee69156281e551"
+  },
+  "binance-futures/derivative_ticker/2025/10/01/XRPUSDT.csv.gz": {
+    "bytes": 1557471,
+    "sha256": "ca058acbcc0e2953c48693aa1d0add451ddbb0527be997a4160146dc656fb229"
+  },
+  "binance-futures/derivative_ticker/2025/11/01/XRPUSDT.csv.gz": {
+    "bytes": 1434454,
+    "sha256": "a02314b09b8d101376d90c0484956e95b0032ea6223bf1a330c89832e3a0fe73"
+  },
+  "binance-futures/derivative_ticker/2025/12/01/XRPUSDT.csv.gz": {
+    "bytes": 1866136,
+    "sha256": "126caa03feb92537f83bc26ad3e730a852ebacf805925c53aea3e196533e6771"
+  },
+  "binance-futures/derivative_ticker/2026/01/01/XRPUSDT.csv.gz": {
+    "bytes": 1633679,
+    "sha256": "b5a02dd636280bcdd700b7f12d64f77b6208b21ce1482f1bd85b34504aa17ace"
+  },
+  "binance-futures/derivative_ticker/2026/02/01/XRPUSDT.csv.gz": {
+    "bytes": 1876543,
+    "sha256": "25fee44cb2630841f73f11b694d5dce233a8bf8ad009db1a88ed528aa69d550c"
+  },
+  "binance-futures/derivative_ticker/2026/03/01/XRPUSDT.csv.gz": {
+    "bytes": 1768856,
+    "sha256": "1f1a2de3babd47c7648f1ee925129f15d0084ccb511ce705ef7ab1639e4b15eb"
+  },
+  "binance-futures/derivative_ticker/2026/04/01/XRPUSDT.csv.gz": {
+    "bytes": 1618353,
+    "sha256": "6d78a841fb42530e661334c06856ab7a01660b2cc324317dc39aaa1e7368e04e"
+  },
+  "binance-futures/derivative_ticker/2026/05/01/XRPUSDT.csv.gz": {
+    "bytes": 1590719,
+    "sha256": "d710e7875495b8f73f2fd40b7d3f4993a2af42144d13aad6b371088d4ac8625c"
+  },
+  "binance-futures/derivative_ticker/2026/06/01/XRPUSDT.csv.gz": {
+    "bytes": 1648717,
+    "sha256": "416e78a57314ad97f4138ce958288b3d24d6f73faf074b655b0f54bbe7facf70"
+  },
+  "binance-futures/derivative_ticker/2026/07/01/XRPUSDT.csv.gz": {
+    "bytes": 1603528,
+    "sha256": "19651ccbafd438c5f31a820bcd2be51842b0bf0856a2cb01d423ae5cb74882bd"
+  },
+  "binance-futures/derivative_ticker/2026/08/01/XRPUSDT.csv.gz": {
+    "bytes": 1468275,
+    "sha256": "975464600017831b98041b4eedf70b5d9be6bd09a696d27f7ea473c350f29d83"
+  },
+  "binance-futures/derivative_ticker/2026/09/01/XRPUSDT.csv.gz": {
+    "bytes": 1659364,
+    "sha256": "dbfac43cc4dd8a54cf6d3b1972b7ff0d302d38ecfc70f3817ccfcf844bed9c7c"
+  },
+  "binance-futures/derivative_ticker/2026/10/01/XRPUSDT.csv.gz": {
+    "bytes": 1672818,
+    "sha256": "fc7762744b1841c308206897d20f7e194340d26bb3269957c177f48f61209e09"
+  },
+  "binance-futures/derivative_ticker/2026/11/01/XRPUSDT.csv.gz": {
+    "bytes": 1494539,
+    "sha256": "90243b96e9d46834cf5a8a3c951ae9090531576265f36b9e1d82dc3c0878d825"
+  },
+  "binance-futures/quotes/2024/12/01/XRPUSDT.csv.gz": {
+    "bytes": 23724435,
+    "sha256": "d64d87dfa0cf6efdb9708734dac75f646bfccc8941403b3805a5243854a958e8"
+  },
+  "binance-futures/quotes/2025/01/01/XRPUSDT.csv.gz": {
+    "bytes": 21145763,
+    "sha256": "aee635e8a2a01da80a53f6705396b0b572f6c7ddeaa8a512f1ea42b939da23b0"
+  },
+  "binance-futures/quotes/2025/02/01/XRPUSDT.csv.gz": {
+    "bytes": 18225712,
+    "sha256": "b4dde7744a0d8d97f1738cd7fc3009949d2b9b57246dfe39901678fd5339fba5"
+  },
+  "binance-futures/quotes/2025/03/01/XRPUSDT.csv.gz": {
+    "bytes": 18768127,
+    "sha256": "244682649820eb43b249eee5710aa15fc6ef7adbe389297965e069d385b3db1c"
+  },
+  "binance-futures/quotes/2025/04/01/XRPUSDT.csv.gz": {
+    "bytes": 17913387,
+    "sha256": "36dea96a13ae56a84b66c09a5a2c8dd2d82c2d0729098058a4823a9c06b1bc9a"
+  },
+  "binance-futures/quotes/2025/05/01/XRPUSDT.csv.gz": {
+    "bytes": 15289941,
+    "sha256": "354992506f9585d9f6a715328d1483aba009d8a1fd8e8f9caccb39c3b7319366"
+  },
+  "binance-futures/quotes/2025/06/01/XRPUSDT.csv.gz": {
+    "bytes": 14721422,
+    "sha256": "94e64404b6feac2509625b466423a70ba880f08f127e859fd1db11b404e11720"
+  },
+  "binance-futures/quotes/2025/07/01/XRPUSDT.csv.gz": {
+    "bytes": 17107471,
+    "sha256": "a55d79387abeddc24bad4b5ae4eddcc4d1544fdcc8570aca21e5a1775b051740"
+  },
+  "binance-futures/quotes/2025/08/01/XRPUSDT.csv.gz": {
+    "bytes": 22778189,
+    "sha256": "398a2a7a6e6d5abf43f239fb201e3b3b157e890c212039e30b76e24b042cf457"
+  },
+  "binance-futures/quotes/2025/09/01/XRPUSDT.csv.gz": {
+    "bytes": 19028012,
+    "sha256": "0624a71001e025c5eee3265805c9afc2cdb3239ce8e26864eea64e37291ad7f0"
+  },
+  "binance-futures/quotes/2025/10/01/XRPUSDT.csv.gz": {
+    "bytes": 15823033,
+    "sha256": "5e6327bab15960620e7daf759c4fc0d71bba8e8f54547d1d8845eb70f4592c2d"
+  },
+  "binance-futures/quotes/2025/11/01/XRPUSDT.csv.gz": {
+    "bytes": 11799812,
+    "sha256": "e4ef683cb0e3a1788b11a024de808e559b58e167aaf511f6077ac600661b4108"
+  },
+  "binance-futures/quotes/2025/12/01/XRPUSDT.csv.gz": {
+    "bytes": 19621549,
+    "sha256": "6efd87e74278b2214a518ba936a7175cf296af0ad37469b1ca21481efd10dc9b"
+  },
+  "binance-futures/quotes/2026/01/01/XRPUSDT.csv.gz": {
+    "bytes": 10736033,
+    "sha256": "06f2fc3f760ef7b80d09505193d2224ff6ed64a890d81b1bc22a8ae3c3486f82"
+  },
+  "binance-futures/quotes/2026/02/01/XRPUSDT.csv.gz": {
+    "bytes": 16917221,
+    "sha256": "4dba17ef2ebd70b0ec1f36e7300c1a85de6227f2d80abb5b1fd16a3b3d015e40"
+  },
+  "binance-futures/quotes/2026/03/01/XRPUSDT.csv.gz": {
+    "bytes": 14607291,
+    "sha256": "65028f4efe93368efa0cdccb9aac2c3a9f336f1eb71b621cd89eb4792f32dddd"
+  },
+  "binance-futures/quotes/2026/04/01/XRPUSDT.csv.gz": {
+    "bytes": 11806797,
+    "sha256": "2f9643e6892fc501af2d4cdb46f98d0c0badad73bb6a99188fd80c673ff566dc"
+  },
+  "binance-futures/quotes/2026/05/01/XRPUSDT.csv.gz": {
+    "bytes": 11717446,
+    "sha256": "98ee3b1d95706da5e920bebcff2fd780695e280fbe9d4d332733a7eb88f2c6ce"
+  },
+  "binance-futures/quotes/2026/06/01/XRPUSDT.csv.gz": {
+    "bytes": 19223633,
+    "sha256": "6aa6e695ed87a386316f09c05d44d9c4612ac013e1655ab56b1250532768e9c9"
+  },
+  "binance-futures/quotes/2026/07/01/XRPUSDT.csv.gz": {
+    "bytes": 16952837,
+    "sha256": "aaaefd6aa589f8f9413d04940508b4f56971d60ce57e6cd74ba7886787190f4e"
+  },
+  "binance-futures/quotes/2026/08/01/XRPUSDT.csv.gz": {
+    "bytes": 12570172,
+    "sha256": "76309186d605c14e6ced0fb1d9e2cce2859c43aab60ea252211ed73018eaba9c"
+  },
+  "binance-futures/quotes/2026/09/01/XRPUSDT.csv.gz": {
+    "bytes": 17954128,
+    "sha256": "a5c277d5098e23f9e0b1ebe49d2448c9c5c51d56f542065ac50a23fe8b84b4e7"
+  },
+  "binance-futures/quotes/2026/10/01/XRPUSDT.csv.gz": {
+    "bytes": 22919626,
+    "sha256": "f1384b260ee33bcc6e535320293463939270bb141a6b4e1ca996cc935d1710d4"
+  },
+  "binance-futures/quotes/2026/11/01/XRPUSDT.csv.gz": {
+    "bytes": 13956176,
+    "sha256": "a3d3f904886ee63cb8c2ac4b2a23ebf48b8d8dcfce8986ccdc8dd07229396397"
+  },
+  "binance-futures/trades/2024/12/01/XRPUSDT.csv.gz": {
+    "bytes": 84068217,
+    "sha256": "a034cf3dbc4772e4a925baedadd2bb7e39fb53a93fc8bed60087d8ecb3ec863c"
+  },
+  "binance-futures/trades/2025/01/01/XRPUSDT.csv.gz": {
+    "bytes": 36887318,
+    "sha256": "23e66768a4f291e921d09fdcb2befc63d1b4659eb6e7449e8b90b4758320f946"
+  },
+  "binance-futures/trades/2025/02/01/XRPUSDT.csv.gz": {
+    "bytes": 21821824,
+    "sha256": "03e99d94acb392c22ae11657a9219ed34f7106ee1b8983bcaf3c6eed33097151"
+  },
+  "binance-futures/trades/2025/03/01/XRPUSDT.csv.gz": {
+    "bytes": 19774980,
+    "sha256": "1b3089aceed01762f89750503230f0aa335c0804a9170646a15d450bc394c6d2"
+  },
+  "binance-futures/trades/2025/04/01/XRPUSDT.csv.gz": {
+    "bytes": 24649905,
+    "sha256": "ce872c8168e8c3d45b2ff367980bc3d3d1e5232ad5c57c4e37abe808be41ea00"
+  },
+  "binance-futures/trades/2025/05/01/XRPUSDT.csv.gz": {
+    "bytes": 14030247,
+    "sha256": "b8af6ce85feaf21d638a9c8ac1b45fe3a467a0d129fda6455ecd32a1be3765af"
+  },
+  "binance-futures/trades/2025/06/01/XRPUSDT.csv.gz": {
+    "bytes": 12674989,
+    "sha256": "665dfffd4f0ecb44bdf3f99e41382b76b13b0d5699c55498a8fb7afeaa85d561"
+  },
+  "binance-futures/trades/2025/07/01/XRPUSDT.csv.gz": {
+    "bytes": 18457120,
+    "sha256": "08bfeb78f799838533fc3d41164d7390d226c2244b0140a2fb2a1f599ea75ae8"
+  },
+  "binance-futures/trades/2025/08/01/XRPUSDT.csv.gz": {
+    "bytes": 47561363,
+    "sha256": "1960d4236cc9a33772ae2e4cf2133951c6e7dce056cd4fc74bede324c895105a"
+  },
+  "binance-futures/trades/2025/09/01/XRPUSDT.csv.gz": {
+    "bytes": 25227159,
+    "sha256": "c7c585211667406fd54fc2e4370f7e50477fe54b2ba31d23dca2a83377b7e1a2"
+  },
+  "binance-futures/trades/2025/10/01/XRPUSDT.csv.gz": {
+    "bytes": 15903816,
+    "sha256": "ddae0f5db7e3f68434f22ac70eda92ee6b8137101cdf8920f3616b4ce208ece3"
+  },
+  "binance-futures/trades/2025/11/01/XRPUSDT.csv.gz": {
+    "bytes": 8750211,
+    "sha256": "e8474186ed7f0a182445ecdd5a338ea6a02a8a269cc5496c24f6ebbb6d86d40a"
+  },
+  "binance-futures/trades/2025/12/01/XRPUSDT.csv.gz": {
+    "bytes": 27881156,
+    "sha256": "c5100b6c5f4a0aca861a828b9f642ad8d34c9107af5346db74f5c70f4da040ff"
+  },
+  "binance-futures/trades/2026/01/01/XRPUSDT.csv.gz": {
+    "bytes": 7892377,
+    "sha256": "727519ef71cbd13137f7ffa89e20dc1d28c0b2d9308dd5e19755d5d75e98cd14"
+  },
+  "binance-futures/trades/2026/02/01/XRPUSDT.csv.gz": {
+    "bytes": 25644996,
+    "sha256": "d26e867508c713d2d939e918dff0d1a9e122bb3df86c9fd4a92dca5603972ec6"
+  },
+  "binance-futures/trades/2026/03/01/XRPUSDT.csv.gz": {
+    "bytes": 20734624,
+    "sha256": "7c7c10e14b9e51eb2dc53e5cf2b8db25adea93297fce5dd91f82383bb99b22c9"
+  },
+  "binance-futures/trades/2026/04/01/XRPUSDT.csv.gz": {
+    "bytes": 9150543,
+    "sha256": "7197c0fdc46387771baa63d7d6f5450265b8faca0806d9dddc8d1d95b2b67cb4"
+  },
+  "binance-futures/trades/2026/05/01/XRPUSDT.csv.gz": {
+    "bytes": 6895867,
+    "sha256": "e3d4fbceac6080f94f7ba06821e873ec1b570e905a3fc15a21c86ab2c648ae57"
+  },
+  "binance-futures/trades/2026/06/01/XRPUSDT.csv.gz": {
+    "bytes": 10837218,
+    "sha256": "a6540456749be5982ad29e9d6acf5a19e911565546b9f326ce3cf8993a64e10e"
+  },
+  "binance-futures/trades/2026/07/01/XRPUSDT.csv.gz": {
+    "bytes": 9516079,
+    "sha256": "fc24e1d534407aefdf62741e18aa60fd65d52f99aacdc656722e657050e6a272"
+  },
+  "binance-futures/trades/2026/08/01/XRPUSDT.csv.gz": {
+    "bytes": 4555367,
+    "sha256": "a04e47fbaf89b86db720b3e51496403c6fb6f6d5f9890ee7181e6c51d71f1182"
+  },
+  "binance-futures/trades/2026/09/01/XRPUSDT.csv.gz": {
+    "bytes": 15827933,
+    "sha256": "4b6b25c2ed051c3b259755daf72a74176b51135784156c7bca5a94963675ab06"
+  },
+  "binance-futures/trades/2026/10/01/XRPUSDT.csv.gz": {
+    "bytes": 15493346,
+    "sha256": "37d664dc7f44deb179d46290696563c2b4ec63411f4ad38415da5286ca653125"
+  },
+  "binance-futures/trades/2026/11/01/XRPUSDT.csv.gz": {
+    "bytes": 5693020,
+    "sha256": "86bf2685fe241c3392ae77c81589c4b20f190e7b5e4db8e7cd84f56c9102f2b4"
+  },
+  "bybit/derivative_ticker/2024/12/01/XRPUSDT.csv.gz": {
+    "bytes": 3149262,
+    "sha256": "f316f93841f4baac780491f4c306cc90142ec6629458e51250f5079573366473"
+  },
+  "bybit/derivative_ticker/2025/01/01/XRPUSDT.csv.gz": {
+    "bytes": 2040093,
+    "sha256": "1e295689347823258c5fc30a3e426b0474e5fe21afafd2a94af0b62d2b0be5c1"
+  },
+  "bybit/derivative_ticker/2025/02/01/XRPUSDT.csv.gz": {
+    "bytes": 1451242,
+    "sha256": "695bd6bbf64b3482b2bed4328e9d90c59b1ca9985e7e8fd006af956772d8a325"
+  },
+  "bybit/derivative_ticker/2025/03/01/XRPUSDT.csv.gz": {
+    "bytes": 1494483,
+    "sha256": "9cf2b174707350d0a2e1a59cc64e136c5b9383e26cfd99643ad49e32427e2201"
+  },
+  "bybit/derivative_ticker/2025/04/01/XRPUSDT.csv.gz": {
+    "bytes": 1989840,
+    "sha256": "75245f5b0a17e73abe5d2fd8664fc47c9242bd0185a41374ee986a014aa816a6"
+  },
+  "bybit/derivative_ticker/2025/05/01/XRPUSDT.csv.gz": {
+    "bytes": 1274698,
+    "sha256": "a1c87ba2b47a31430d88b3d38400b704ecc6588c4081eccf873dc21090639540"
+  },
+  "bybit/derivative_ticker/2025/06/01/XRPUSDT.csv.gz": {
+    "bytes": 1235948,
+    "sha256": "3503629ae623349d9414c8517230cdfc617dfabb39057df51fc4fa0942963556"
+  },
+  "bybit/derivative_ticker/2025/07/01/XRPUSDT.csv.gz": {
+    "bytes": 1697022,
+    "sha256": "61ee2138cc420533d2d75763dad53f27ca59e141beca9f432cc57c18aa2b48d4"
+  },
+  "bybit/derivative_ticker/2025/08/01/XRPUSDT.csv.gz": {
+    "bytes": 3727385,
+    "sha256": "8844020a5854d40fe3ae0624d38814d9f94a7d74cd95b3c0f7c8878686f72de8"
+  },
+  "bybit/derivative_ticker/2025/09/01/XRPUSDT.csv.gz": {
+    "bytes": 2491279,
+    "sha256": "7e3f84c8094bc65d4faed12c2ebed7ad12b203b0919e3c2f642c5ed5d00b8c90"
+  },
+  "bybit/derivative_ticker/2025/10/01/XRPUSDT.csv.gz": {
+    "bytes": 1845810,
+    "sha256": "15f40161b2cee6bf2c912d13b4d33983774fa9aa258563336d04c3ff18592fdd"
+  },
+  "bybit/derivative_ticker/2025/11/01/XRPUSDT.csv.gz": {
+    "bytes": 1260057,
+    "sha256": "ad427fed4b4f21f09ed4f71a0502dbfe08f0c9a21313ff5cb8d320ac0e70634f"
+  },
+  "bybit/derivative_ticker/2025/12/01/XRPUSDT.csv.gz": {
+    "bytes": 2508888,
+    "sha256": "df0caa51bfbc40eaa774b4e40bc75ec37df19a580329e14dd2c7bc0263aa5d82"
+  },
+  "bybit/derivative_ticker/2026/01/01/XRPUSDT.csv.gz": {
+    "bytes": 962569,
+    "sha256": "ec83268d88e4eea782725df16b8558059832cc5eb159225f93ea3b62a6c34aa3"
+  },
+  "bybit/derivative_ticker/2026/02/01/XRPUSDT.csv.gz": {
+    "bytes": 2405234,
+    "sha256": "f79b3bf1231e1ef91ff9127cdebc76077d45eb5bfbfc4f5348833cbcd01404e7"
+  },
+  "bybit/derivative_ticker/2026/03/01/XRPUSDT.csv.gz": {
+    "bytes": 1923027,
+    "sha256": "d20ceeb8871f73a3fc92ccd5f380d1e2b610092d0082e840944892eeba213ade"
+  },
+  "bybit/derivative_ticker/2026/04/01/XRPUSDT.csv.gz": {
+    "bytes": 1211135,
+    "sha256": "384d8dd9af1b597ac051dc86c5d03251a46d42ad43d77ee2ef6b500c0c08e64f"
+  },
+  "bybit/derivative_ticker/2026/05/01/XRPUSDT.csv.gz": {
+    "bytes": 843248,
+    "sha256": "a744f95c038ec4a19e130a65516a96e12738b790c73066d9d62c016527011b7f"
+  },
+  "bybit/derivative_ticker/2026/06/01/XRPUSDT.csv.gz": {
+    "bytes": 1294267,
+    "sha256": "353f94cf214aabcdb6ae62d1d8982e8f02ad1352d8ad2b716c9772bd272ac72e"
+  },
+  "bybit/derivative_ticker/2026/07/01/XRPUSDT.csv.gz": {
+    "bytes": 1010326,
+    "sha256": "bf7c136ef8fe5674d4147e9fe8d6a40b7c814467ce3799972f03a9d8eca73e2f"
+  },
+  "bybit/derivative_ticker/2026/08/01/XRPUSDT.csv.gz": {
+    "bytes": 474213,
+    "sha256": "ce6a2b5859f0c5bd9740bd6eb1739a5356146020c6fc485c00ef818270c4165a"
+  },
+  "bybit/derivative_ticker/2026/09/01/XRPUSDT.csv.gz": {
+    "bytes": 1448803,
+    "sha256": "e2a556a902d374493795a8577b60657b781bb122c28766c8ee9313ba426b5175"
+  },
+  "bybit/derivative_ticker/2026/10/01/XRPUSDT.csv.gz": {
+    "bytes": 1471084,
+    "sha256": "8cb31e557ddee26b1e32d7f5b2783e32245177d9bddee2cde3e88fbdda0d2aa4"
+  },
+  "bybit/derivative_ticker/2026/11/01/XRPUSDT.csv.gz": {
+    "bytes": 626910,
+    "sha256": "06b21452188d2a40a224a23618af5dedc160ec2cd429a3d69625c938156e938b"
+  },
+  "bybit/quotes/2024/12/01/XRPUSDT.csv.gz": {
+    "bytes": 30471380,
+    "sha256": "2eca5625581889ef37493b828152f2b6bdf303a9274532215fd04e00ed464237"
+  },
+  "bybit/quotes/2025/01/01/XRPUSDT.csv.gz": {
+    "bytes": 21864712,
+    "sha256": "e5a4ed554bcaed0387fadcfad3459bd7a21abcde2e93fa3a9948382ec4673210"
+  },
+  "bybit/quotes/2025/02/01/XRPUSDT.csv.gz": {
+    "bytes": 19048442,
+    "sha256": "511abd07a55f28ba0a14c247a41eb0fcccbe047de53954efa54e30da7e4b2f6d"
+  },
+  "bybit/quotes/2025/03/01/XRPUSDT.csv.gz": {
+    "bytes": 19912064,
+    "sha256": "80c7e506f1ea063d3ef87877eba4b8d05cc374c82750be64464014020330a40a"
+  },
+  "bybit/quotes/2025/04/01/XRPUSDT.csv.gz": {
+    "bytes": 20502294,
+    "sha256": "2ebc33fd0e0f39612ff64b377b2af6ba98fec467ecc9015d87f7592696c8ac2a"
+  },
+  "bybit/quotes/2025/05/01/XRPUSDT.csv.gz": {
+    "bytes": 13649501,
+    "sha256": "f3620231ee7b81db9e2bbdb69530a0576e6ea49d963948c7437c1fb6290304e6"
+  },
+  "bybit/quotes/2025/06/01/XRPUSDT.csv.gz": {
+    "bytes": 14458200,
+    "sha256": "2472f1af9e0259c5494ac009649b6464c99b9578927f9bde57753fcae1fa051c"
+  },
+  "bybit/quotes/2025/07/01/XRPUSDT.csv.gz": {
+    "bytes": 16723341,
+    "sha256": "5a934e2a0ee5844e17c59c0eb1c2bebefe196169b9a37d53dc6222874b2e5c86"
+  },
+  "bybit/quotes/2025/08/01/XRPUSDT.csv.gz": {
+    "bytes": 29805215,
+    "sha256": "29383ed3b65941e827632b79458ee407bf2479f4bb7e9cde28ed6fae65a11d36"
+  },
+  "bybit/quotes/2025/09/01/XRPUSDT.csv.gz": {
+    "bytes": 21847503,
+    "sha256": "24997db92b04036392473eb196e6b539bc7c9424ff01c490fa7d48d78ea46590"
+  },
+  "bybit/quotes/2025/10/01/XRPUSDT.csv.gz": {
+    "bytes": 16871521,
+    "sha256": "434e0e528ba97e97abcda1d5c692e18f283f749695a0a471f816e5b5df16cf5d"
+  },
+  "bybit/quotes/2025/11/01/XRPUSDT.csv.gz": {
+    "bytes": 12411037,
+    "sha256": "c0972b532dd93d02728f842768d68304abf1bddd3fa04d4c95b570b53f793c85"
+  },
+  "bybit/quotes/2025/12/01/XRPUSDT.csv.gz": {
+    "bytes": 21216794,
+    "sha256": "5c962ba304b057b002bed4f9f3adb1353e31bbf3bd43b051abab1d2fb124caff"
+  },
+  "bybit/quotes/2026/01/01/XRPUSDT.csv.gz": {
+    "bytes": 9997576,
+    "sha256": "ca5bb2c07b140bcab63a0a03859ce4e3e2b13d3fe7216ab1ad8d594bbdfd49e2"
+  },
+  "bybit/quotes/2026/02/01/XRPUSDT.csv.gz": {
+    "bytes": 23408154,
+    "sha256": "63d63bd325d517d98aa35a1bfec52409fac5a755d8bc346883faea97f880802e"
+  },
+  "bybit/quotes/2026/03/01/XRPUSDT.csv.gz": {
+    "bytes": 16088257,
+    "sha256": "039aefb5c5baca2114b9cc1c6029aad5773550c60c5b53b93e9182eaf4b74503"
+  },
+  "bybit/quotes/2026/04/01/XRPUSDT.csv.gz": {
+    "bytes": 11266094,
+    "sha256": "109cdf27fb0df687c73e64733180006c05cdb0aeb4bf0dfd8e19e89463e89fd7"
+  },
+  "bybit/quotes/2026/05/01/XRPUSDT.csv.gz": {
+    "bytes": 9707990,
+    "sha256": "05ee65b0dd09ee904eb45363b8ce3c6994c9cdbb79a991740c98b091f934c502"
+  },
+  "bybit/quotes/2026/06/01/XRPUSDT.csv.gz": {
+    "bytes": 14600376,
+    "sha256": "b6d1182d112a0ca6febe95e1eb50949eb355cf2a33fd7939a56ecc4749e5315a"
+  },
+  "bybit/quotes/2026/07/01/XRPUSDT.csv.gz": {
+    "bytes": 11239957,
+    "sha256": "f72f0f0520df59bf88b3058f2b21107a94fdca885180aba80bb645dad51e122d"
+  },
+  "bybit/quotes/2026/08/01/XRPUSDT.csv.gz": {
+    "bytes": 6764937,
+    "sha256": "d3e5a40a9c25d1694a707870f305dcb2673704fea16edce408e23cc1d474b0e9"
+  },
+  "bybit/quotes/2026/09/01/XRPUSDT.csv.gz": {
+    "bytes": 10560279,
+    "sha256": "3230d5529ff8e2d408f4a07bed7e629c57ce709fa76716ad3e66400b5b94163a"
+  },
+  "bybit/quotes/2026/10/01/XRPUSDT.csv.gz": {
+    "bytes": 13568068,
+    "sha256": "724d2299f73d0716241c4e22beee2571fbbc0435fed86cd275fe337f4377ec04"
+  },
+  "bybit/quotes/2026/11/01/XRPUSDT.csv.gz": {
+    "bytes": 7252656,
+    "sha256": "30e54157e83a0853e386c7d842cfed98a9ed3d3319253a4b509e607e64de3a79"
+  },
+  "bybit/trades/2024/12/01/XRPUSDT.csv.gz": {
+    "bytes": 99538797,
+    "sha256": "ffcada3e7d5429d653a9201a05bdd58a7337508cacb5af9c295ae960c4193a82"
+  },
+  "bybit/trades/2025/01/01/XRPUSDT.csv.gz": {
+    "bytes": 42410242,
+    "sha256": "852fe771668541d96aad690ab6af1849fc7ddbc4bb442fd1e39d4ce82485820e"
+  },
+  "bybit/trades/2025/02/01/XRPUSDT.csv.gz": {
+    "bytes": 28963826,
+    "sha256": "027c3c2e354013a2d8ab94a49473f7f6d804e9b0e4ceabeceafcae41f091a774"
+  },
+  "bybit/trades/2025/03/01/XRPUSDT.csv.gz": {
+    "bytes": 24291807,
+    "sha256": "05bb1751ab8f90d3989bac38e01388a03d3b4ef5f72bbf2dff71395e77f4f7fa"
+  },
+  "bybit/trades/2025/04/01/XRPUSDT.csv.gz": {
+    "bytes": 32346390,
+    "sha256": "f178ff6a4add12f832b59f34dae4cbf5b2d09d1942d7c616805b104d4cee58b5"
+  },
+  "bybit/trades/2025/05/01/XRPUSDT.csv.gz": {
+    "bytes": 13861626,
+    "sha256": "6e2089dd48a4d29b3e0a4cf94a8ffd86b069d50c70326a235e266ebedaf2b816"
+  },
+  "bybit/trades/2025/06/01/XRPUSDT.csv.gz": {
+    "bytes": 12763002,
+    "sha256": "085c3479d06b4fc55e61c9bbb08fb69d94dcd3916cd4115f5356e93444404c72"
+  },
+  "bybit/trades/2025/07/01/XRPUSDT.csv.gz": {
+    "bytes": 17180637,
+    "sha256": "accd4a3bb10f7ef686a1f7d3328cb00dbffa02f1cda189cbee31f397d8c7ad03"
+  },
+  "bybit/trades/2025/08/01/XRPUSDT.csv.gz": {
+    "bytes": 51008245,
+    "sha256": "d8c4405a8be040ac242221b2e03a98e57b51cd7c9b71e2ea227b9146ed9eb3b9"
+  },
+  "bybit/trades/2025/09/01/XRPUSDT.csv.gz": {
+    "bytes": 32068923,
+    "sha256": "785a1dda777c89fdc507195f8588d067896230421b7009a64a9ee7a009db1f01"
+  },
+  "bybit/trades/2025/10/01/XRPUSDT.csv.gz": {
+    "bytes": 23387694,
+    "sha256": "f48274719e1e6419b25f2764ef52c993a9032ae3e7099b715bd816a9a5d2e8d0"
+  },
+  "bybit/trades/2025/11/01/XRPUSDT.csv.gz": {
+    "bytes": 10721546,
+    "sha256": "ccc332648cd0cb19e1adbb21ab916bab1326ab5c0c2f06232f67ad550ea3f40d"
+  },
+  "bybit/trades/2025/12/01/XRPUSDT.csv.gz": {
+    "bytes": 33897655,
+    "sha256": "82f96c8032b762bd47c77f5efae35517f23557b3385fde8a7f6f5d4ad3db9057"
+  },
+  "bybit/trades/2026/01/01/XRPUSDT.csv.gz": {
+    "bytes": 7468782,
+    "sha256": "ae0343cd3cf631ca6c13170848f3274f7e29328bfc9bb908586ba80ce6fcf53a"
+  },
+  "bybit/trades/2026/02/01/XRPUSDT.csv.gz": {
+    "bytes": 33738147,
+    "sha256": "801ef1299db93a8f1ada5721e299debc88246e9a973bce210914584fcd501e53"
+  },
+  "bybit/trades/2026/03/01/XRPUSDT.csv.gz": {
+    "bytes": 25162466,
+    "sha256": "8f2511534ffcc70280bea83566d8f99974c23edb7d6e7b087b1e97035b27825c"
+  },
+  "bybit/trades/2026/04/01/XRPUSDT.csv.gz": {
+    "bytes": 11046845,
+    "sha256": "053bd3afb6b83bc630e61d67d980e94c05bfe56661d973b7d2aafe8b91548ef6"
+  },
+  "bybit/trades/2026/05/01/XRPUSDT.csv.gz": {
+    "bytes": 7744015,
+    "sha256": "b22a10809480686d9dcd800f14844f6040c9ea10f2a68fa1d39b193bd4258ca8"
+  },
+  "bybit/trades/2026/06/01/XRPUSDT.csv.gz": {
+    "bytes": 14176150,
+    "sha256": "308dee42c60d45397c801fd0db58c2ac87d42185372f6eb8b14d0fc3007c6a33"
+  },
+  "bybit/trades/2026/07/01/XRPUSDT.csv.gz": {
+    "bytes": 10799496,
+    "sha256": "e69ccae15ac0c693aa8e54c82df44e764924775cb4b2c76912b9df79a4ce351d"
+  },
+  "bybit/trades/2026/08/01/XRPUSDT.csv.gz": {
+    "bytes": 3483239,
+    "sha256": "9fc706b9b44855ec48348a395ed55b377eaf8845a727aeff52d1d9464ca607bc"
+  },
+  "bybit/trades/2026/09/01/XRPUSDT.csv.gz": {
+    "bytes": 19806436,
+    "sha256": "27684bc58576343d57bebd24ee0c67442bfd9893a93687477cc36f6f95a04ca8"
+  },
+  "bybit/trades/2026/10/01/XRPUSDT.csv.gz": {
+    "bytes": 16378194,
+    "sha256": "0889774b99858fce5053db10c8637218a1ebd4d01e3e857fbeb3e3eb92b506db"
+  },
+  "bybit/trades/2026/11/01/XRPUSDT.csv.gz": {
+    "bytes": 5040912,
+    "sha256": "f5bb61ca577fe611d07bf75c5bc293b269312934aad6b62526c3f366e4ddcf9e"
+  }
+}

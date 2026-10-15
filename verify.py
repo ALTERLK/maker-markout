@@ -259,3 +259,7 @@ if __name__ == "__main__":
     )
     options = parser.parse_args()
     verify(options.cache, bootstrap=options.bootstrap)
+    if options.cache == EVIDENCE:
+        from check_results import main as check_extensions
+
+        check_extensions()

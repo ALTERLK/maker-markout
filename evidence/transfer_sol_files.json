@@ -1,0 +1,578 @@
+{
+  "binance-futures/derivative_ticker/2024/12/01/SOLUSDT.csv.gz": {
+    "bytes": 1825942,
+    "sha256": "fec9e26065b157b145766835657fd382d3b405bf01d4abd361e6567fe1a31f15"
+  },
+  "binance-futures/derivative_ticker/2025/01/01/SOLUSDT.csv.gz": {
+    "bytes": 1891218,
+    "sha256": "ceea6a57984076b6f38d0dc4dfb2297681d172954c91f63a055839cec9bda0e1"
+  },
+  "binance-futures/derivative_ticker/2025/02/01/SOLUSDT.csv.gz": {
+    "bytes": 1920543,
+    "sha256": "79fe169e1c989a274ef2a339374ef4feaade03546ebc9b634fa4eea1bf38ea3f"
+  },
+  "binance-futures/derivative_ticker/2025/03/01/SOLUSDT.csv.gz": {
+    "bytes": 1920272,
+    "sha256": "448bc4ce535016b402c09c27e7dc80320160b1e09bf7039bdbc21a0336a94390"
+  },
+  "binance-futures/derivative_ticker/2025/04/01/SOLUSDT.csv.gz": {
+    "bytes": 1812036,
+    "sha256": "c8da35789caeba42ebf8ee847ba94b2f103318d254c0a53a245bb6e69b74155b"
+  },
+  "binance-futures/derivative_ticker/2025/05/01/SOLUSDT.csv.gz": {
+    "bytes": 1788189,
+    "sha256": "6a9c00e4ee43360e161dddbd769c51d99db984ae7537e8469c809ebb7b9f6bb6"
+  },
+  "binance-futures/derivative_ticker/2025/06/01/SOLUSDT.csv.gz": {
+    "bytes": 1731010,
+    "sha256": "b5a69b61ba4263a0eb1863e31bdb7f6401d94fea248559207e3481f29e6ad49d"
+  },
+  "binance-futures/derivative_ticker/2025/07/01/SOLUSDT.csv.gz": {
+    "bytes": 1728229,
+    "sha256": "902749c9d4bd1f4e9f5f7e52fc33040f57b517a98db78599cd2fe30dc1bf8b08"
+  },
+  "binance-futures/derivative_ticker/2025/08/01/SOLUSDT.csv.gz": {
+    "bytes": 2048727,
+    "sha256": "f7f9fbf9c8c6efaf717f5bfdf95f7006bcc1234009dc26bf7155daab6d8e4ad1"
+  },
+  "binance-futures/derivative_ticker/2025/09/01/SOLUSDT.csv.gz": {
+    "bytes": 1934757,
+    "sha256": "048a754be51400aa5dd447318cd126661d7e7e30ad5052e5f8a6c0680c1c366f"
+  },
+  "binance-futures/derivative_ticker/2025/10/01/SOLUSDT.csv.gz": {
+    "bytes": 1760864,
+    "sha256": "03fe95b80fb897c447e862e45367a404352c3616429e540456d5519439743f12"
+  },
+  "binance-futures/derivative_ticker/2025/11/01/SOLUSDT.csv.gz": {
+    "bytes": 1509094,
+    "sha256": "3e784122fae43a5372926a787475bfaaa9a8b6f9d9d4b2dc4d5a33e59de3757b"
+  },
+  "binance-futures/derivative_ticker/2025/12/01/SOLUSDT.csv.gz": {
+    "bytes": 1935649,
+    "sha256": "cbc0ccb30d9ec04f6968339cea386c1529d9e752e4b951182198ba3230d4d587"
+  },
+  "binance-futures/derivative_ticker/2026/01/01/SOLUSDT.csv.gz": {
+    "bytes": 1767503,
+    "sha256": "e7a4c02ff2ee7c6837967c107a6dbc80919a98f96dd502cd31898800bbbbd568"
+  },
+  "binance-futures/derivative_ticker/2026/02/01/SOLUSDT.csv.gz": {
+    "bytes": 1982678,
+    "sha256": "d875cc3ce5b91a5a0f1e42e3c3bbe459296e417348ae8aa125b72723e717d6fd"
+  },
+  "binance-futures/derivative_ticker/2026/03/01/SOLUSDT.csv.gz": {
+    "bytes": 1851798,
+    "sha256": "29d2c0b5f5e313bf66522da0f68e7eaf602ed8ca7ca546007d0b9da20d2f89aa"
+  },
+  "binance-futures/derivative_ticker/2026/04/01/SOLUSDT.csv.gz": {
+    "bytes": 1820497,
+    "sha256": "64b3e6bfee50bd6a5b5798c17226d4b34c8b066725291dc15c9e1c751c453839"
+  },
+  "binance-futures/derivative_ticker/2026/05/01/SOLUSDT.csv.gz": {
+    "bytes": 1711039,
+    "sha256": "b8d3ea6eb70deb93da4e70ab638f082e66e2c38863b0d5d39dcb85e864b0d04a"
+  },
+  "binance-futures/derivative_ticker/2026/06/01/SOLUSDT.csv.gz": {
+    "bytes": 1745076,
+    "sha256": "9658daaa00592ea66913064d9f5a2d46483a7fffd0d1cfcee216020cd582ad96"
+  },
+  "binance-futures/derivative_ticker/2026/07/01/SOLUSDT.csv.gz": {
+    "bytes": 1863320,
+    "sha256": "76bb5a539c36653719b10c2bc17864717a2e717b70a7228900fd9add4f6094bf"
+  },
+  "binance-futures/derivative_ticker/2026/08/01/SOLUSDT.csv.gz": {
+    "bytes": 1632912,
+    "sha256": "81aa9a0078fae46b17883f42061910a661ad6cf6d94433eeb39f694774d9d4f8"
+  },
+  "binance-futures/derivative_ticker/2026/09/01/SOLUSDT.csv.gz": {
+    "bytes": 1789386,
+    "sha256": "4970ae89092dc201020a4a2779c3a1fa2d10feaff864b151fe99f3bf3651f812"
+  },
+  "binance-futures/derivative_ticker/2026/10/01/SOLUSDT.csv.gz": {
+    "bytes": 1791425,
+    "sha256": "c957bd3d28b36522838cf829cf3afceef0814edd2d1320cbb2fef959f0b97730"
+  },
+  "binance-futures/derivative_ticker/2026/11/01/SOLUSDT.csv.gz": {
+    "bytes": 1624049,
+    "sha256": "91b73fc1583479cd06c4adb315b797fae6a21bcfd7df258dc4b3fec5ee2209e3"
+  },
+  "binance-futures/quotes/2024/12/01/SOLUSDT.csv.gz": {
+    "bytes": 12832871,
+    "sha256": "e1fabbb66ef5d1d49d3ed1cd196c70d540e3c5c903978aabacb9c6f76ba1be8b"
+  },
+  "binance-futures/quotes/2025/01/01/SOLUSDT.csv.gz": {
+    "bytes": 12155373,
+    "sha256": "e591bd7d694b9a772d1c3a3cf21553b69c74839cdf2d5ef256766f4ddeb9174f"
+  },
+  "binance-futures/quotes/2025/02/01/SOLUSDT.csv.gz": {
+    "bytes": 13026213,
+    "sha256": "00080cd84e567df3728a68ef49938c7362bf99d9b73cbb99085b7d2348312fe7"
+  },
+  "binance-futures/quotes/2025/03/01/SOLUSDT.csv.gz": {
+    "bytes": 14752383,
+    "sha256": "cc72a4082e5b2f5b41769289f5f00d6de0f893b598c13a9abed6cb58b35f330d"
+  },
+  "binance-futures/quotes/2025/04/01/SOLUSDT.csv.gz": {
+    "bytes": 12687854,
+    "sha256": "395fe70103a6c7d222b3e59196a7662450c7a92c6dd0d1b7846a18adebd78983"
+  },
+  "binance-futures/quotes/2025/05/01/SOLUSDT.csv.gz": {
+    "bytes": 17947043,
+    "sha256": "4812c514823cd8c573c7e1bd9755b3ad9e9dd5a02a100835286eb12106f9babc"
+  },
+  "binance-futures/quotes/2025/06/01/SOLUSDT.csv.gz": {
+    "bytes": 17568957,
+    "sha256": "32ce5e568ae11ee14d6d2d0324f24ec5783e67c09ca4dc834696156915dc4010"
+  },
+  "binance-futures/quotes/2025/07/01/SOLUSDT.csv.gz": {
+    "bytes": 19013430,
+    "sha256": "d45857724d2720ce6d4d437f1bd113d76849d5ae5aeb606ba8f406e9505237e9"
+  },
+  "binance-futures/quotes/2025/08/01/SOLUSDT.csv.gz": {
+    "bytes": 23207409,
+    "sha256": "fa30cbf0d47a6a0472e040a8c25e7bcdde4c67ca9bbac8e37c0f94fb2d5554ae"
+  },
+  "binance-futures/quotes/2025/09/01/SOLUSDT.csv.gz": {
+    "bytes": 20797380,
+    "sha256": "97636ea146c6a28e180151c07f60690c0be78dd43b9323acc9ff72fc2be52b98"
+  },
+  "binance-futures/quotes/2025/10/01/SOLUSDT.csv.gz": {
+    "bytes": 19072471,
+    "sha256": "3655c2cc4f9f9de21ede106cf0135f5cf1d38032269b821301ab18dc2947a8fd"
+  },
+  "binance-futures/quotes/2025/11/01/SOLUSDT.csv.gz": {
+    "bytes": 14845291,
+    "sha256": "519a4d3151eaff41740415054abc6e662e141e47444f156bb413788c8f981b65"
+  },
+  "binance-futures/quotes/2025/12/01/SOLUSDT.csv.gz": {
+    "bytes": 19659258,
+    "sha256": "41e8723bdde6a0d470a2906105282d718e5a71649e809788b17f1b21f2f21d2f"
+  },
+  "binance-futures/quotes/2026/01/01/SOLUSDT.csv.gz": {
+    "bytes": 12437571,
+    "sha256": "4a770e02fb3728999b2168379633355d63fcfc924448e58bd94ffc2a93289149"
+  },
+  "binance-futures/quotes/2026/02/01/SOLUSDT.csv.gz": {
+    "bytes": 17481726,
+    "sha256": "ab10d20eea7682c0d5ada5355079ea08e5c9f6a9f72aa91463cc36d47f735060"
+  },
+  "binance-futures/quotes/2026/03/01/SOLUSDT.csv.gz": {
+    "bytes": 16199604,
+    "sha256": "dd5ccc11c88f8ab99eb534887104a7ad3a84cb439901846070a81688833b2e16"
+  },
+  "binance-futures/quotes/2026/04/01/SOLUSDT.csv.gz": {
+    "bytes": 16066257,
+    "sha256": "04d1cbd3ee1fc1a6b9597fc955aeb5053443110f094503c64366d041afe326c7"
+  },
+  "binance-futures/quotes/2026/05/01/SOLUSDT.csv.gz": {
+    "bytes": 17162069,
+    "sha256": "b8a434774275b009298c27e29a374e1f8eb5ed3dca85d3573275107c6bb3508c"
+  },
+  "binance-futures/quotes/2026/06/01/SOLUSDT.csv.gz": {
+    "bytes": 23543983,
+    "sha256": "1e5cfbcc5a10a15d4fbea1eedfafb0e6509f21a6cf08a82b5c55a8fb9be5899a"
+  },
+  "binance-futures/quotes/2026/07/01/SOLUSDT.csv.gz": {
+    "bytes": 24978180,
+    "sha256": "9ccd93eaddd66d3d07c66a4944e74c7e32bbbcb624761b62aa2a861007287274"
+  },
+  "binance-futures/quotes/2026/08/01/SOLUSDT.csv.gz": {
+    "bytes": 14992031,
+    "sha256": "a191d0e582d4e7a4e815751c32f47d3fbdf2d01b655343f9eab94941eec40731"
+  },
+  "binance-futures/quotes/2026/09/01/SOLUSDT.csv.gz": {
+    "bytes": 20119039,
+    "sha256": "e0b7671876fe2df6c05f97f64450d99fa71c3ef0585784a79d94c03a74b93cc8"
+  },
+  "binance-futures/quotes/2026/10/01/SOLUSDT.csv.gz": {
+    "bytes": 22425580,
+    "sha256": "89109b4a2dc0286d1fadd6c29e37b8f53470b2e6fa6c129253b999d2a2c1457f"
+  },
+  "binance-futures/quotes/2026/11/01/SOLUSDT.csv.gz": {
+    "bytes": 15483912,
+    "sha256": "e8cd4afc103adf440e7bac44566abc2ff295ac289f8c97c87db1876be200587a"
+  },
+  "binance-futures/trades/2024/12/01/SOLUSDT.csv.gz": {
+    "bytes": 9538993,
+    "sha256": "4500e16ed9c9a6d71de5933a8baa59c5c1bed63842cd43506a8d27a8846adfd3"
+  },
+  "binance-futures/trades/2025/01/01/SOLUSDT.csv.gz": {
+    "bytes": 8458537,
+    "sha256": "cf1b60cebc9e2f42ffed56cce02062cb73eb847c1d9986bf94c092e51cd48f4c"
+  },
+  "binance-futures/trades/2025/02/01/SOLUSDT.csv.gz": {
+    "bytes": 12350640,
+    "sha256": "0019c8823709ddb7bc58ff1d79e65992db55ad6264325c468fccb8a58b6baa0d"
+  },
+  "binance-futures/trades/2025/03/01/SOLUSDT.csv.gz": {
+    "bytes": 15851582,
+    "sha256": "defed8cc511538c8d745c55803f494f16363de48b255447ccc8ba042c7256f76"
+  },
+  "binance-futures/trades/2025/04/01/SOLUSDT.csv.gz": {
+    "bytes": 13615837,
+    "sha256": "057a30d229db461cd8f37e7e4c5bcf9895e14efa3cb26f1afd0ea60b01c205c9"
+  },
+  "binance-futures/trades/2025/05/01/SOLUSDT.csv.gz": {
+    "bytes": 18849344,
+    "sha256": "9aee270d5b3e909ac950fe346171cc8fee32c87895f49d1ee491e85f60841729"
+  },
+  "binance-futures/trades/2025/06/01/SOLUSDT.csv.gz": {
+    "bytes": 18588650,
+    "sha256": "cb365fd1f8afdc5d52288d5fded81f0df6a803cebc4898d6f0f6d4097e3d57f0"
+  },
+  "binance-futures/trades/2025/07/01/SOLUSDT.csv.gz": {
+    "bytes": 21016428,
+    "sha256": "a195ff12c9adc74fd6acad6474a691ebee7684d7bd2c5611431acd1b9e707f90"
+  },
+  "binance-futures/trades/2025/08/01/SOLUSDT.csv.gz": {
+    "bytes": 39267370,
+    "sha256": "e78b14128fe4afefd65d433700db653a922a66a47ea5460f5d3a7a09ab8d0215"
+  },
+  "binance-futures/trades/2025/09/01/SOLUSDT.csv.gz": {
+    "bytes": 35277099,
+    "sha256": "ef60c313ddbbe31455685be8d33ce5e6205d951b58b34de8ab111cdaf7617cb8"
+  },
+  "binance-futures/trades/2025/10/01/SOLUSDT.csv.gz": {
+    "bytes": 28391711,
+    "sha256": "2dde0303a4cc1276b84e0b975abe5209a79b8f7a3a4632bb521e800656a9f84d"
+  },
+  "binance-futures/trades/2025/11/01/SOLUSDT.csv.gz": {
+    "bytes": 13798443,
+    "sha256": "93c14c40d940afb8a36e245387df4f9012be1a353b9aebb855238678c89a5f0c"
+  },
+  "binance-futures/trades/2025/12/01/SOLUSDT.csv.gz": {
+    "bytes": 34906031,
+    "sha256": "2376d31aa92363d7fb33d0624457e53cc9d8ffcd54041914bc2ad7aa71cfc746"
+  },
+  "binance-futures/trades/2026/01/01/SOLUSDT.csv.gz": {
+    "bytes": 9798463,
+    "sha256": "ae4549d3fb7ba3e3622d9c196b9936552c325a4e8aad5441036659928cb9bffa"
+  },
+  "binance-futures/trades/2026/02/01/SOLUSDT.csv.gz": {
+    "bytes": 31869538,
+    "sha256": "d1002500036c1155f4b266f4a2f206ec9af009cce4b7d1a33cbf6ec3547d04f3"
+  },
+  "binance-futures/trades/2026/03/01/SOLUSDT.csv.gz": {
+    "bytes": 24780976,
+    "sha256": "2c1e2e418ddf28429e1f53edded64578b2b3d638f331c086b18a1d2b686b7de2"
+  },
+  "binance-futures/trades/2026/04/01/SOLUSDT.csv.gz": {
+    "bytes": 19579013,
+    "sha256": "fd739856303a697956c5456772e8a93d413c8f856ba5b344a05ae1db2a7b3cb4"
+  },
+  "binance-futures/trades/2026/05/01/SOLUSDT.csv.gz": {
+    "bytes": 9510173,
+    "sha256": "279e0f2ba638d80672f75e6b8ab4674b3f76823bf25e26f2af4c97a18e141394"
+  },
+  "binance-futures/trades/2026/06/01/SOLUSDT.csv.gz": {
+    "bytes": 14171719,
+    "sha256": "6301e4016b6432dee5b12ec0dbee027d7c30699d67d7c8e7c64d75d75719906f"
+  },
+  "binance-futures/trades/2026/07/01/SOLUSDT.csv.gz": {
+    "bytes": 20886372,
+    "sha256": "0190edad20b2a0c448c1329f050985a198ca57b42a4cf1c302b3498732fcfbcb"
+  },
+  "binance-futures/trades/2026/08/01/SOLUSDT.csv.gz": {
+    "bytes": 6923530,
+    "sha256": "f147387fd354b4b080ee3adc60ddffecf156f99297c51aa5714acd2a25b85195"
+  },
+  "binance-futures/trades/2026/09/01/SOLUSDT.csv.gz": {
+    "bytes": 16720098,
+    "sha256": "00caa81324a3872eb85233070320a41f7090358e4e3e6557c9a177e1cc1aa06b"
+  },
+  "binance-futures/trades/2026/10/01/SOLUSDT.csv.gz": {
+    "bytes": 14394837,
+    "sha256": "d45cdff8c386ff503854bd4a0a03dbaadd30f764ea786888181628c55e3a4356"
+  },
+  "binance-futures/trades/2026/11/01/SOLUSDT.csv.gz": {
+    "bytes": 8445014,
+    "sha256": "c7bafcd7fbe93025bc42ae5625c9e7f52222e1232346a775103bfc48837682eb"
+  },
+  "bybit/derivative_ticker/2024/12/01/SOLUSDT.csv.gz": {
+    "bytes": 1253117,
+    "sha256": "139cafc420bada31c0cbc05d055fe7feb8dc3ac09ef45cb376760dcc2bfcc827"
+  },
+  "bybit/derivative_ticker/2025/01/01/SOLUSDT.csv.gz": {
+    "bytes": 1149529,
+    "sha256": "e929920d667ceacde3d6408fbe679cdd0d4702e7c192382869740fe0e6ce2c2a"
+  },
+  "bybit/derivative_ticker/2025/02/01/SOLUSDT.csv.gz": {
+    "bytes": 1540839,
+    "sha256": "1be598dc30a25a18b963e8bc641d3b1e998b1f20da263c433611d173a134b293"
+  },
+  "bybit/derivative_ticker/2025/03/01/SOLUSDT.csv.gz": {
+    "bytes": 1593411,
+    "sha256": "e93fa454850cfd3129a03e8f9aac3f795af612f4163c660ad417f364367a848a"
+  },
+  "bybit/derivative_ticker/2025/04/01/SOLUSDT.csv.gz": {
+    "bytes": 1948697,
+    "sha256": "cfbebf08f7568743a0ca1c231139a32b63225728a46ff117f9821e8cdc366869"
+  },
+  "bybit/derivative_ticker/2025/05/01/SOLUSDT.csv.gz": {
+    "bytes": 1842285,
+    "sha256": "9ba9a115a9628d57a4448670ef9f8ad179d2626682565eb52abab94a4515f9de"
+  },
+  "bybit/derivative_ticker/2025/06/01/SOLUSDT.csv.gz": {
+    "bytes": 1736144,
+    "sha256": "3c731c340f98f60cced7e91672347334868d24ed5b1fc4ba4f2d18e8f27a62d9"
+  },
+  "bybit/derivative_ticker/2025/07/01/SOLUSDT.csv.gz": {
+    "bytes": 2604427,
+    "sha256": "ca65038dff9e55d8bc9eeaa6c80d99298781bda22ec39133613f052861d2c04f"
+  },
+  "bybit/derivative_ticker/2025/08/01/SOLUSDT.csv.gz": {
+    "bytes": 3843185,
+    "sha256": "0bc2e88572d8472c9b97c8be3ea81839cec1c8d0fbd68b2403c40c6129585acf"
+  },
+  "bybit/derivative_ticker/2025/09/01/SOLUSDT.csv.gz": {
+    "bytes": 3576561,
+    "sha256": "abd48ae660e3a86778c465a4bf217c0bff7bbb30b1003683e45ec0ff633d68f7"
+  },
+  "bybit/derivative_ticker/2025/10/01/SOLUSDT.csv.gz": {
+    "bytes": 3168313,
+    "sha256": "dbc9812dd1d84a578ba4f664d96dfe5b74e1a546dec0313bd1e2bde4b12da67d"
+  },
+  "bybit/derivative_ticker/2025/11/01/SOLUSDT.csv.gz": {
+    "bytes": 2217972,
+    "sha256": "10dbf70bd6c1f2f7f1ae9b80e6b9b0b7ae2909111ad0472af7a5a2d82d1c7b50"
+  },
+  "bybit/derivative_ticker/2025/12/01/SOLUSDT.csv.gz": {
+    "bytes": 3180432,
+    "sha256": "ddf315c57508b1b3ab60083f97835701088104faa0735bc0d6916879d06212e1"
+  },
+  "bybit/derivative_ticker/2026/01/01/SOLUSDT.csv.gz": {
+    "bytes": 1555533,
+    "sha256": "769521ab9808e8bb26ed3e9469b4873e460d3426841e76bdeb4e6b2f26004e83"
+  },
+  "bybit/derivative_ticker/2026/02/01/SOLUSDT.csv.gz": {
+    "bytes": 3202553,
+    "sha256": "447b6a9fe06e8a135029a2514d440bfbfd835e2384871a6351c184c0f918c0ce"
+  },
+  "bybit/derivative_ticker/2026/03/01/SOLUSDT.csv.gz": {
+    "bytes": 2668900,
+    "sha256": "3d42079f56966eb2143a51e51e4e243aeb2caca365a273e2528c002fd67e39fe"
+  },
+  "bybit/derivative_ticker/2026/04/01/SOLUSDT.csv.gz": {
+    "bytes": 2328936,
+    "sha256": "63e718c1a6e017028e7700cbbdcb60e6b309c69de4e922a4d34bb1a823c552df"
+  },
+  "bybit/derivative_ticker/2026/05/01/SOLUSDT.csv.gz": {
+    "bytes": 1542125,
+    "sha256": "e9961d4178341139a8d86597fe590cfe5a0257329edf5c10fd9273af5c6b4fd8"
+  },
+  "bybit/derivative_ticker/2026/06/01/SOLUSDT.csv.gz": {
+    "bytes": 1935677,
+    "sha256": "7dca847bcacd4a2816b061a887b93c3abe5e8afdad610ebfa44e8571e61361be"
+  },
+  "bybit/derivative_ticker/2026/07/01/SOLUSDT.csv.gz": {
+    "bytes": 2361508,
+    "sha256": "c999bd48f2ff1c6188dfa47bd52727c4799d84e3d1095b0b5b695669ead3d999"
+  },
+  "bybit/derivative_ticker/2026/08/01/SOLUSDT.csv.gz": {
+    "bytes": 1100854,
+    "sha256": "dfe544a60d70b0a0c5a99b7c643704ff39fca01e1132ee0c55b5b9b9905ecca4"
+  },
+  "bybit/derivative_ticker/2026/09/01/SOLUSDT.csv.gz": {
+    "bytes": 2162342,
+    "sha256": "b10abb7f4a38c554a15381227423b48219ac0f2300b9730d426a74b255b35d68"
+  },
+  "bybit/derivative_ticker/2026/10/01/SOLUSDT.csv.gz": {
+    "bytes": 2274617,
+    "sha256": "1fadbfd742c877decd122eca7d6dfe76a8712a1eac0c106afa7f89bfee3b2491"
+  },
+  "bybit/derivative_ticker/2026/11/01/SOLUSDT.csv.gz": {
+    "bytes": 1280749,
+    "sha256": "94b235d0c09146fb035d9b9c3463cf6abd6b218a8b85e329061eae58ac11afac"
+  },
+  "bybit/quotes/2024/12/01/SOLUSDT.csv.gz": {
+    "bytes": 15693244,
+    "sha256": "6da4736670e087cf461d3c729bcc61c72ce7df5111dcba88d243eedc938221d1"
+  },
+  "bybit/quotes/2025/01/01/SOLUSDT.csv.gz": {
+    "bytes": 13520769,
+    "sha256": "910661f93b7f5b0b2eb9241eb73d83136b9b216df7bb7f7442b62aa07bfc04e0"
+  },
+  "bybit/quotes/2025/02/01/SOLUSDT.csv.gz": {
+    "bytes": 17350214,
+    "sha256": "dc88c66b8c506cbb27ad11a895b8c2a9eed0995500369b3fed1d565732211366"
+  },
+  "bybit/quotes/2025/03/01/SOLUSDT.csv.gz": {
+    "bytes": 21282981,
+    "sha256": "ffa9d2804b97a4da0c0d5a3379b064d0f163d81f77b212807c86ebc7a90c6189"
+  },
+  "bybit/quotes/2025/04/01/SOLUSDT.csv.gz": {
+    "bytes": 18939815,
+    "sha256": "724605b438e2d6600d23faddd0ff45e6c79810bfedcc47903dda62678acf913b"
+  },
+  "bybit/quotes/2025/05/01/SOLUSDT.csv.gz": {
+    "bytes": 16919530,
+    "sha256": "a01974347995232f64c8388ca94029fc99904bbd3bbb096e87cd3927f4bef8fa"
+  },
+  "bybit/quotes/2025/06/01/SOLUSDT.csv.gz": {
+    "bytes": 18140606,
+    "sha256": "5d44e0747ce89782629da55cbc7f130f1071b608eea48d5c412ab982b5d87dd7"
+  },
+  "bybit/quotes/2025/07/01/SOLUSDT.csv.gz": {
+    "bytes": 20015863,
+    "sha256": "c2472f59bf3e3a31e6f039d710591e9a681138b3e76bf89af91ac38a212e791b"
+  },
+  "bybit/quotes/2025/08/01/SOLUSDT.csv.gz": {
+    "bytes": 28147236,
+    "sha256": "63cc1e85fc5b856d377f4f567ecf5fbc176069e68fc33df251345ab2b0c7936a"
+  },
+  "bybit/quotes/2025/09/01/SOLUSDT.csv.gz": {
+    "bytes": 22198041,
+    "sha256": "e611d5a98a31f36c449657fd5a528bd372e3abd3f8557ffb5b28eda430bf9924"
+  },
+  "bybit/quotes/2025/10/01/SOLUSDT.csv.gz": {
+    "bytes": 17334009,
+    "sha256": "2a3f1f7c29a45ebc8fb7fbdf99769e445ba32ca17417b9fb0d6d1879d408bb42"
+  },
+  "bybit/quotes/2025/11/01/SOLUSDT.csv.gz": {
+    "bytes": 10809253,
+    "sha256": "51a0c7c74728c3012a69069e0a0eb695f56b5e15fa4fcc59bbc3548a7a15c7e6"
+  },
+  "bybit/quotes/2025/12/01/SOLUSDT.csv.gz": {
+    "bytes": 17375756,
+    "sha256": "b9499dbbdce15be9be34ba2a5beb4b29c6f27a2012e2be91a25ed42d1191d959"
+  },
+  "bybit/quotes/2026/01/01/SOLUSDT.csv.gz": {
+    "bytes": 8323724,
+    "sha256": "d999e04dd7b4410bd9d93c9423c33a42141707aa558dfdafbb9c1139c2d2c3d0"
+  },
+  "bybit/quotes/2026/02/01/SOLUSDT.csv.gz": {
+    "bytes": 19594075,
+    "sha256": "6c7d1b28b713159fe10738f9a30c5fbe8c08e19b0429bdf8ad1f3ee52487f8a1"
+  },
+  "bybit/quotes/2026/03/01/SOLUSDT.csv.gz": {
+    "bytes": 16315760,
+    "sha256": "8ae13a766ee7b93a199de95f634dc13f2ac85cef161dbc210967a47234c9b2d6"
+  },
+  "bybit/quotes/2026/04/01/SOLUSDT.csv.gz": {
+    "bytes": 13549174,
+    "sha256": "45b443feb828c362df7c7e140123f3c24999aaf3b7d936c6ca8f9da5c5bdd627"
+  },
+  "bybit/quotes/2026/05/01/SOLUSDT.csv.gz": {
+    "bytes": 8742721,
+    "sha256": "09d0466c1640a0c6e7f079f5db711fbb7e8348f92e7d45ddebcaadc8768f0fa5"
+  },
+  "bybit/quotes/2026/06/01/SOLUSDT.csv.gz": {
+    "bytes": 11938807,
+    "sha256": "b24eb0d7ebad010be85274374e008e9f6445e18d9c3ef1c9b6c4819c17ab73d1"
+  },
+  "bybit/quotes/2026/07/01/SOLUSDT.csv.gz": {
+    "bytes": 14896498,
+    "sha256": "e3b3b241074dcb0f8173fd84e09cf557f64cba724d502a8348d26f74bee1889e"
+  },
+  "bybit/quotes/2026/08/01/SOLUSDT.csv.gz": {
+    "bytes": 7095910,
+    "sha256": "154639f50ebd1b29d037d894a8167a34baf1980215f4216447d2310901e3d423"
+  },
+  "bybit/quotes/2026/09/01/SOLUSDT.csv.gz": {
+    "bytes": 11811499,
+    "sha256": "5c43b04f512393ebfd34e2299e81322aef80007e66788977adb5f990948fe909"
+  },
+  "bybit/quotes/2026/10/01/SOLUSDT.csv.gz": {
+    "bytes": 12581700,
+    "sha256": "79a006a129af10b096a713f578fd39b65cef028a2e8ba71a324b377ebd80a4bc"
+  },
+  "bybit/quotes/2026/11/01/SOLUSDT.csv.gz": {
+    "bytes": 8443966,
+    "sha256": "7b2f3f4cb5b9f607a729fe02062f52c0863fa7c5c2bc7c9f1c3a37412e37fb59"
+  },
+  "bybit/trades/2024/12/01/SOLUSDT.csv.gz": {
+    "bytes": 19050701,
+    "sha256": "8ae7ffa0ff60e21382b55cb27468d17e239cfefb65f5dce9a86817cc4f8572f6"
+  },
+  "bybit/trades/2025/01/01/SOLUSDT.csv.gz": {
+    "bytes": 15635234,
+    "sha256": "95c23edd9068c89ea0d8e9c38a0e4b1bf8c9f37de52a25cc45ee564caff913ed"
+  },
+  "bybit/trades/2025/02/01/SOLUSDT.csv.gz": {
+    "bytes": 28450371,
+    "sha256": "6d70efc0514810f68bfc52161c73ad22e2b9ed5eb3f925b2c2bb5b15f4fd624d"
+  },
+  "bybit/trades/2025/03/01/SOLUSDT.csv.gz": {
+    "bytes": 27330056,
+    "sha256": "5f80950793c173341320b129f0140430eb1abbf28f2f40303989f287b95025b1"
+  },
+  "bybit/trades/2025/04/01/SOLUSDT.csv.gz": {
+    "bytes": 24968745,
+    "sha256": "4b32f074f70b01d10faf069992fafccbd128e8965e2707ba97ce1f1bdec2b27e"
+  },
+  "bybit/trades/2025/05/01/SOLUSDT.csv.gz": {
+    "bytes": 20309403,
+    "sha256": "635a087bd758b1bf411e727b59c3722fba7170c2fb097462ed501d45afe6acb7"
+  },
+  "bybit/trades/2025/06/01/SOLUSDT.csv.gz": {
+    "bytes": 20158560,
+    "sha256": "fb1428ff9ca293f00ada264b3b7b493948e16230220806a03463338b595fce70"
+  },
+  "bybit/trades/2025/07/01/SOLUSDT.csv.gz": {
+    "bytes": 22792117,
+    "sha256": "b283829b12216d8d4bc52fca6fbd42b89fccb6357891628f1cb9a2113a228223"
+  },
+  "bybit/trades/2025/08/01/SOLUSDT.csv.gz": {
+    "bytes": 41092294,
+    "sha256": "52681ada094f607b135e1ade5e1fc01d4f19d1fa33d38365d18c1f3c31ad334f"
+  },
+  "bybit/trades/2025/09/01/SOLUSDT.csv.gz": {
+    "bytes": 38021201,
+    "sha256": "644eb1960e1801e304e06e578aa91f54d6c04523b5cd3d947cf0d1378ceb31fe"
+  },
+  "bybit/trades/2025/10/01/SOLUSDT.csv.gz": {
+    "bytes": 34088046,
+    "sha256": "08415da6495b928c951364aa4d914e2856d3851f2a806080cc5200c0f3d9ef01"
+  },
+  "bybit/trades/2025/11/01/SOLUSDT.csv.gz": {
+    "bytes": 15443531,
+    "sha256": "42c182c9efbc5b7a5bfce7953b0b502f9812fcf3d00442175b285cd7e9710e50"
+  },
+  "bybit/trades/2025/12/01/SOLUSDT.csv.gz": {
+    "bytes": 33307131,
+    "sha256": "8b3afef3ea0b55c82daf9e39d7b781d369589e65d76041cbd863a1609fdf1dfd"
+  },
+  "bybit/trades/2026/01/01/SOLUSDT.csv.gz": {
+    "bytes": 8869150,
+    "sha256": "1dbe1c4d0fd925c8e311511819324fb3f1965a4f4e2547c37327c941c8cf7bc9"
+  },
+  "bybit/trades/2026/02/01/SOLUSDT.csv.gz": {
+    "bytes": 36672954,
+    "sha256": "6afef1fdaa5515a983f1cd7a67e25fbfcf8e0d31a88e8de47722aea7381ef356"
+  },
+  "bybit/trades/2026/03/01/SOLUSDT.csv.gz": {
+    "bytes": 28790085,
+    "sha256": "ac8ee72fe910687abf9087d01328911ab361b0f464981b4ecab9dfd45ca5f179"
+  },
+  "bybit/trades/2026/04/01/SOLUSDT.csv.gz": {
+    "bytes": 20806660,
+    "sha256": "f32e936f08d5847cbab9b822f2e2bb1af40ca29310aff6fd7da432e463410892"
+  },
+  "bybit/trades/2026/05/01/SOLUSDT.csv.gz": {
+    "bytes": 8682854,
+    "sha256": "4bcc581f0220912575c4c30762097d320e08f86e1fa40c23481fcd8f8bb32e97"
+  },
+  "bybit/trades/2026/06/01/SOLUSDT.csv.gz": {
+    "bytes": 13969794,
+    "sha256": "fe0d220bdc2bb6ab3966e45cc75963c271106c4cbd40db403aa202778d7a0a5a"
+  },
+  "bybit/trades/2026/07/01/SOLUSDT.csv.gz": {
+    "bytes": 23554341,
+    "sha256": "cc571f2b9c1c25ab1a3e5e02f251310b5a6df9eb9486691d8a55fec1c5d8eb9e"
+  },
+  "bybit/trades/2026/08/01/SOLUSDT.csv.gz": {
+    "bytes": 4780672,
+    "sha256": "6056c496d8774fb9e8d69585b72a398bd5d35832cb3e7b1aadb5d67f44d98b71"
+  },
+  "bybit/trades/2026/09/01/SOLUSDT.csv.gz": {
+    "bytes": 16084702,
+    "sha256": "42a2dd386992e9765f9a291009c087689468765fb602c9c8c3152c72f92a9cb4"
+  },
+  "bybit/trades/2026/10/01/SOLUSDT.csv.gz": {
+    "bytes": 13304192,
+    "sha256": "0cd66dee33e7d20f31f4117df8b049373ff04256a044d15d81ad8e9a0a9691d2"
+  },
+  "bybit/trades/2026/11/01/SOLUSDT.csv.gz": {
+    "bytes": 7928604,
+    "sha256": "ec7ad6fb3612f950e399f5e19e39db6297e103f81f14c2ffc6aa1ccd2db79573"
+  }
+}

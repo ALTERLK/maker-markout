@@ -1,0 +1,23 @@
+{
+  "both_positive": false,
+  "date_interval_bp": [
+    -11.899676,
+    1.798058
+  ],
+  "dates": 24,
+  "draws": 10000,
+  "empty_draws": 0,
+  "mean_bp": -6.705681,
+  "net_bp": [
+    -3.874454,
+    -9.536909
+  ],
+  "symbols": [
+    "SOLUSDT",
+    "XRPUSDT"
+  ],
+  "without_best_date_bp": [
+    -6.943827,
+    -10.119437
+  ]
+}
