@@ -42,7 +42,7 @@ def utc_ms(t):
     return t // 1000 if t >= 10**14 else t
 
 
-def read_feed(names, cache, n, kind):
+def read_feed(names, cache, n, kind, *, exclude_ms=()):
     funding = kind == "funding"
     block = np.full((n, 1 if funding else 6), np.nan)
     base = (START - EPOCH).days * 86_400_000
@@ -56,6 +56,8 @@ def read_feed(names, cache, n, kind):
             if i <= previous or i >= n or late > (60_000 if funding else 0):
                 raise ValueError(f"Outside expected grid in {key} at {r[0]}")
             previous = i
+            if not funding and utc_ms(r[0]) in exclude_ms:
+                continue
             if funding:
                 if i % 8 or int(r[1]) != 8 or not abs(float(r[2])) < 1:
                     raise ValueError("Unexpected funding schedule or value")

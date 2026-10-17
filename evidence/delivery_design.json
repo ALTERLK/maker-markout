@@ -1,0 +1,2339 @@
+{
+  "comparison": {
+    "average_blend": {
+      "adverse": {
+        "basis": 3396.19241,
+        "by_asset_excess": [
+          -2.8818,
+          384.412796
+        ],
+        "by_year_excess": [
+          -283.502119,
+          665.033116
+        ],
+        "capital": 100000.0,
+        "changes": 21,
+        "dated_pct": 18.040356,
+        "dated_volume": 269578.61444,
+        "ex_top_month": -1578.777852,
+        "excess": 381.530996,
+        "fees": 326.040557,
+        "funding": 4377.531574,
+        "mark_dd_pct": 1.286297,
+        "min_margin_ratio": 1.382,
+        "missing": 0,
+        "net": 7041.27225,
+        "proxy": 48,
+        "return_pct": 7.041272,
+        "slip": 406.411178,
+        "switches": 9,
+        "trade_dd_pct": 1.277206,
+        "volume": 543243.74089,
+        "worst_day": -685.14843
+      },
+      "base": {
+        "basis": 3399.90509,
+        "by_asset_excess": [
+          92.57465,
+          451.355453
+        ],
+        "by_year_excess": [
+          -265.168143,
+          809.098246
+        ],
+        "capital": 100000.0,
+        "changes": 21,
+        "dated_pct": 18.046056,
+        "dated_volume": 270018.19793,
+        "ex_top_month": -1463.980363,
+        "excess": 543.930103,
+        "fees": 326.091887,
+        "funding": 4377.531574,
+        "mark_dd_pct": 1.285082,
+        "min_margin_ratio": 1.382222,
+        "missing": 0,
+        "net": 7261.674875,
+        "proxy": 48,
+        "return_pct": 7.261675,
+        "slip": 189.669902,
+        "switches": 9,
+        "trade_dd_pct": 1.275999,
+        "volume": 543322.21147,
+        "worst_day": -685.14843
+      }
+    },
+    "average_ridge": {
+      "adverse": {
+        "basis": 3754.81683,
+        "by_asset_excess": [
+          303.794981,
+          596.218157
+        ],
+        "by_year_excess": [
+          -306.046141,
+          1206.059279
+        ],
+        "capital": 100000.0,
+        "changes": 27,
+        "dated_pct": 16.740766,
+        "dated_volume": 349720.01316,
+        "ex_top_month": -1060.29571,
+        "excess": 900.013138,
+        "fees": 416.816026,
+        "funding": 4759.012607,
+        "mark_dd_pct": 1.27739,
+        "min_margin_ratio": 1.382,
+        "missing": 0,
+        "net": 7559.754391,
+        "proxy": 48,
+        "return_pct": 7.559754,
+        "slip": 537.25902,
+        "switches": 15,
+        "trade_dd_pct": 1.268361,
+        "volume": 724798.02595,
+        "worst_day": -685.14843
+      },
+      "base": {
+        "basis": 3691.39292,
+        "by_asset_excess": [
+          396.284031,
+          671.201899
+        ],
+        "by_year_excess": [
+          -297.880993,
+          1365.366923
+        ],
+        "capital": 100000.0,
+        "changes": 27,
+        "dated_pct": 16.746466,
+        "dated_volume": 348721.05299,
+        "ex_top_month": -940.424537,
+        "excess": 1067.48593,
+        "fees": 415.950334,
+        "funding": 4759.012607,
+        "mark_dd_pct": 1.275713,
+        "min_margin_ratio": 1.382222,
+        "missing": 0,
+        "net": 7785.230702,
+        "proxy": 48,
+        "return_pct": 7.785231,
+        "slip": 249.224491,
+        "switches": 15,
+        "trade_dd_pct": 1.266696,
+        "volume": 723040.8759,
+        "worst_day": -685.14843
+      }
+    },
+    "average_trailing28": {
+      "adverse": {
+        "basis": 1340.9983,
+        "by_asset_excess": [
+          -1845.607154,
+          -1383.506777
+        ],
+        "by_year_excess": [
+          -590.428692,
+          -2638.685239
+        ],
+        "capital": 100000.0,
+        "changes": 34,
+        "dated_pct": 48.290014,
+        "dated_volume": 548681.96116,
+        "ex_top_month": -3868.30414,
+        "excess": -3229.113931,
+        "fees": 531.464629,
+        "funding": 3372.476486,
+        "mark_dd_pct": 1.413715,
+        "min_margin_ratio": 1.255985,
+        "missing": 0,
+        "net": 3430.627323,
+        "proxy": 48,
+        "return_pct": 3.430627,
+        "slip": 751.382835,
+        "switches": 22,
+        "trade_dd_pct": 1.408025,
+        "volume": 954083.70878,
+        "worst_day": -392.34009
+      },
+      "base": {
+        "basis": 1411.73161,
+        "by_asset_excess": [
+          -1643.939482,
+          -1177.373928
+        ],
+        "by_year_excess": [
+          -483.971326,
+          -2337.342084
+        ],
+        "capital": 100000.0,
+        "changes": 34,
+        "dated_pct": 48.290014,
+        "dated_volume": 549288.18141,
+        "ex_top_month": -3484.134545,
+        "excess": -2821.31341,
+        "fees": 531.97393,
+        "funding": 3372.476486,
+        "mark_dd_pct": 1.380748,
+        "min_margin_ratio": 1.2643,
+        "missing": 0,
+        "net": 3896.431362,
+        "proxy": 48,
+        "return_pct": 3.896431,
+        "slip": 355.802804,
+        "switches": 22,
+        "trade_dd_pct": 1.379788,
+        "volume": 955081.74893,
+        "worst_day": -392.34009
+      }
+    },
+    "average_trailing91": {
+      "adverse": {
+        "basis": 2978.1254,
+        "by_asset_excess": [
+          -1207.783122,
+          -1033.188942
+        ],
+        "by_year_excess": [
+          -2150.783221,
+          -90.188843
+        ],
+        "capital": 100000.0,
+        "changes": 40,
+        "dated_pct": 45.887483,
+        "dated_volume": 571906.70697,
+        "ex_top_month": -3842.359403,
+        "excess": -2240.972064,
+        "fees": 639.333583,
+        "funding": 2950.842799,
+        "mark_dd_pct": 1.59229,
+        "min_margin_ratio": 1.277164,
+        "missing": 0,
+        "net": 4418.76919,
+        "proxy": 48,
+        "return_pct": 4.418769,
+        "slip": 870.865426,
+        "switches": 28,
+        "trade_dd_pct": 1.586322,
+        "volume": 1169824.1443,
+        "worst_day": -685.14843
+      },
+      "base": {
+        "basis": 3023.91305,
+        "by_asset_excess": [
+          -951.374635,
+          -838.001366
+        ],
+        "by_year_excess": [
+          -2044.724193,
+          255.348191
+        ],
+        "capital": 100000.0,
+        "changes": 40,
+        "dated_pct": 45.890333,
+        "dated_volume": 572872.05774,
+        "ex_top_month": -3495.796711,
+        "excess": -1789.376001,
+        "fees": 640.213164,
+        "funding": 2950.842799,
+        "mark_dd_pct": 1.577668,
+        "min_margin_ratio": 1.288653,
+        "missing": 0,
+        "net": 4928.368771,
+        "proxy": 48,
+        "return_pct": 4.928369,
+        "slip": 406.173914,
+        "switches": 28,
+        "trade_dd_pct": 1.571725,
+        "volume": 1171561.48343,
+        "worst_day": -685.14843
+      }
+    },
+    "average_trees": {
+      "adverse": {
+        "basis": 3154.64633,
+        "by_asset_excess": [
+          -139.076768,
+          372.801284
+        ],
+        "by_year_excess": [
+          -283.502119,
+          517.226636
+        ],
+        "capital": 100000.0,
+        "changes": 21,
+        "dated_pct": 17.014364,
+        "dated_volume": 276448.81406,
+        "ex_top_month": -1873.602662,
+        "excess": 233.724517,
+        "fees": 329.588845,
+        "funding": 4481.802489,
+        "mark_dd_pct": 1.397789,
+        "min_margin_ratio": 1.382,
+        "missing": 0,
+        "net": 6893.46577,
+        "proxy": 48,
+        "return_pct": 6.893466,
+        "slip": 413.394204,
+        "switches": 9,
+        "trade_dd_pct": 1.388429,
+        "volume": 550339.59461,
+        "worst_day": -799.73748
+      },
+      "base": {
+        "basis": 3149.05466,
+        "by_asset_excess": [
+          -45.378261,
+          436.038759
+        ],
+        "by_year_excess": [
+          -265.168143,
+          655.828641
+        ],
+        "capital": 100000.0,
+        "changes": 21,
+        "dated_pct": 17.020064,
+        "dated_volume": 276142.59054,
+        "ex_top_month": -1705.976646,
+        "excess": 390.660498,
+        "fees": 329.558213,
+        "funding": 4481.802489,
+        "mark_dd_pct": 1.372231,
+        "min_margin_ratio": 1.382222,
+        "missing": 0,
+        "net": 7108.40527,
+        "proxy": 48,
+        "return_pct": 7.108405,
+        "slip": 192.893667,
+        "switches": 9,
+        "trade_dd_pct": 1.362876,
+        "volume": 550254.44748,
+        "worst_day": -774.202013
+      }
+    },
+    "blend": {
+      "adverse": {
+        "basis": 5451.80419,
+        "by_asset_excess": [
+          -340.646468,
+          598.41906
+        ],
+        "by_year_excess": [
+          -787.141243,
+          1044.913836
+        ],
+        "capital": 100000.0,
+        "changes": 49,
+        "dated_pct": 39.107387,
+        "dated_volume": 913933.73869,
+        "ex_top_month": -2900.667145,
+        "excess": 257.772593,
+        "fees": 807.460145,
+        "funding": 3483.178439,
+        "mark_dd_pct": 1.587959,
+        "min_margin_ratio": 1.346935,
+        "missing": 0,
+        "net": 6917.513846,
+        "proxy": 48,
+        "return_pct": 6.917514,
+        "slip": 1210.008638,
+        "switches": 37,
+        "trade_dd_pct": 1.58539,
+        "volume": 1506083.53811,
+        "worst_day": -976.479224
+      },
+      "base": {
+        "basis": 5419.41705,
+        "by_asset_excess": [
+          -38.416957,
+          839.824097
+        ],
+        "by_year_excess": [
+          -749.753888,
+          1551.161028
+        ],
+        "capital": 100000.0,
+        "changes": 49,
+        "dated_pct": 39.113087,
+        "dated_volume": 914339.2309,
+        "ex_top_month": -2431.564209,
+        "excess": 801.40714,
+        "fees": 807.795797,
+        "funding": 3483.178439,
+        "mark_dd_pct": 1.540067,
+        "min_margin_ratio": 1.360093,
+        "missing": 0,
+        "net": 7519.151912,
+        "proxy": 48,
+        "return_pct": 7.519152,
+        "slip": 575.647781,
+        "switches": 37,
+        "trade_dd_pct": 1.528548,
+        "volume": 1506730.05623,
+        "worst_day": -937.005369
+      }
+    },
+    "cap_blend": {
+      "adverse": {
+        "basis": 4551.23722,
+        "by_asset_excess": [
+          -200.77127,
+          -46.451093
+        ],
+        "by_year_excess": [
+          -681.991849,
+          434.769486
+        ],
+        "capital": 100000.0,
+        "changes": 30,
+        "dated_pct": 43.553352,
+        "dated_volume": 460923.93956,
+        "ex_top_month": -2395.310711,
+        "excess": -247.222363,
+        "fees": 480.761507,
+        "funding": 2998.845543,
+        "mark_dd_pct": 1.290664,
+        "min_margin_ratio": 1.350741,
+        "missing": 0,
+        "net": 6412.51889,
+        "proxy": 48,
+        "return_pct": 6.412519,
+        "slip": 656.802365,
+        "switches": 18,
+        "trade_dd_pct": 1.281542,
+        "volume": 852680.78998,
+        "worst_day": -685.14843
+      },
+      "base": {
+        "basis": 4487.18003,
+        "by_asset_excess": [
+          -114.049171,
+          93.566445
+        ],
+        "by_year_excess": [
+          -668.716146,
+          648.233419
+        ],
+        "capital": 100000.0,
+        "changes": 30,
+        "dated_pct": 43.559052,
+        "dated_volume": 460202.23511,
+        "ex_top_month": -2212.088095,
+        "excess": -20.482726,
+        "fees": 480.339835,
+        "funding": 2998.845543,
+        "mark_dd_pct": 1.28971,
+        "min_margin_ratio": 1.353968,
+        "missing": 0,
+        "net": 6697.262046,
+        "proxy": 48,
+        "return_pct": 6.697262,
+        "slip": 308.423692,
+        "switches": 18,
+        "trade_dd_pct": 1.280594,
+        "volume": 851815.10937,
+        "worst_day": -685.14843
+      }
+    },
+    "cap_ridge": {
+      "adverse": {
+        "basis": 5060.76208,
+        "by_asset_excess": [
+          35.695997,
+          386.969788
+        ],
+        "by_year_excess": [
+          -365.779116,
+          788.444901
+        ],
+        "capital": 100000.0,
+        "changes": 25,
+        "dated_pct": 42.800958,
+        "dated_volume": 382669.42431,
+        "ex_top_month": -1696.829129,
+        "excess": 422.665785,
+        "fees": 394.667048,
+        "funding": 2947.893442,
+        "mark_dd_pct": 1.287318,
+        "min_margin_ratio": 1.362538,
+        "missing": 0,
+        "net": 7082.407039,
+        "proxy": 48,
+        "return_pct": 7.082407,
+        "slip": 531.581435,
+        "switches": 13,
+        "trade_dd_pct": 1.27822,
+        "volume": 680493.4451,
+        "worst_day": -685.14843
+      },
+      "base": {
+        "basis": 5029.1086,
+        "by_asset_excess": [
+          171.221786,
+          442.291927
+        ],
+        "by_year_excess": [
+          -344.582701,
+          958.096415
+        ],
+        "capital": 100000.0,
+        "changes": 25,
+        "dated_pct": 42.806658,
+        "dated_volume": 382680.00913,
+        "ex_top_month": -1543.185252,
+        "excess": 613.513713,
+        "fees": 394.794498,
+        "funding": 2947.893442,
+        "mark_dd_pct": 1.286065,
+        "min_margin_ratio": 1.368911,
+        "missing": 0,
+        "net": 7331.258485,
+        "proxy": 48,
+        "return_pct": 7.331258,
+        "slip": 250.949058,
+        "switches": 13,
+        "trade_dd_pct": 1.276976,
+        "volume": 680725.27706,
+        "worst_day": -685.14843
+      }
+    },
+    "cap_trees": {
+      "adverse": {
+        "basis": 4939.46632,
+        "by_asset_excess": [
+          -126.359586,
+          687.126722
+        ],
+        "by_year_excess": [
+          -703.643746,
+          1264.410882
+        ],
+        "capital": 100000.0,
+        "changes": 30,
+        "dated_pct": 38.491792,
+        "dated_volume": 457311.63309,
+        "ex_top_month": -1696.613775,
+        "excess": 560.767136,
+        "fees": 476.682344,
+        "funding": 3408.644092,
+        "mark_dd_pct": 1.292219,
+        "min_margin_ratio": 1.354329,
+        "missing": 0,
+        "net": 7220.508389,
+        "proxy": 48,
+        "return_pct": 7.220508,
+        "slip": 650.919679,
+        "switches": 18,
+        "trade_dd_pct": 1.283086,
+        "volume": 844527.72566,
+        "worst_day": -685.14843
+      },
+      "base": {
+        "basis": 4875.14375,
+        "by_asset_excess": [
+          -9.261605,
+          793.156034
+        ],
+        "by_year_excess": [
+          -657.065677,
+          1440.960105
+        ],
+        "capital": 100000.0,
+        "changes": 30,
+        "dated_pct": 38.497492,
+        "dated_volume": 456470.13954,
+        "ex_top_month": -1550.399685,
+        "excess": 783.894429,
+        "fees": 476.414225,
+        "funding": 3408.644092,
+        "mark_dd_pct": 1.290991,
+        "min_margin_ratio": 1.359259,
+        "missing": 0,
+        "net": 7501.639201,
+        "proxy": 48,
+        "return_pct": 7.501639,
+        "slip": 305.734417,
+        "switches": 18,
+        "trade_dd_pct": 1.281867,
+        "volume": 843966.87547,
+        "worst_day": -685.14843
+      }
+    },
+    "confirm_blend": {
+      "adverse": {
+        "basis": 1964.32145,
+        "by_asset_excess": [
+          -518.527632,
+          -336.515901
+        ],
+        "by_year_excess": [
+          -306.046141,
+          -548.997392
+        ],
+        "capital": 100000.0,
+        "changes": 21,
+        "dated_pct": 16.672367,
+        "dated_volume": 263550.12411,
+        "ex_top_month": -1514.124309,
+        "excess": -855.043533,
+        "fees": 322.009064,
+        "funding": 4561.748542,
+        "mark_dd_pct": 0.78432,
+        "min_margin_ratio": 1.366911,
+        "missing": 0,
+        "net": 5804.69772,
+        "proxy": 48,
+        "return_pct": 5.804698,
+        "slip": 399.363208,
+        "switches": 9,
+        "trade_dd_pct": 0.781139,
+        "volume": 535176.29227,
+        "worst_day": -156.01409
+      },
+      "base": {
+        "basis": 2018.21494,
+        "by_asset_excess": [
+          -392.201381,
+          -254.734636
+        ],
+        "by_year_excess": [
+          -297.880993,
+          -349.055024
+        ],
+        "capital": 100000.0,
+        "changes": 21,
+        "dated_pct": 16.678067,
+        "dated_volume": 264478.41588,
+        "ex_top_month": -1306.016792,
+        "excess": -646.936017,
+        "fees": 322.560006,
+        "funding": 4561.748542,
+        "mark_dd_pct": 0.775678,
+        "min_margin_ratio": 1.369108,
+        "missing": 0,
+        "net": 6070.808755,
+        "proxy": 48,
+        "return_pct": 6.070809,
+        "slip": 186.594722,
+        "switches": 9,
+        "trade_dd_pct": 0.772498,
+        "volume": 536255.98386,
+        "worst_day": -156.01409
+      }
+    },
+    "confirm_ridge": {
+      "adverse": {
+        "basis": 1868.71382,
+        "by_asset_excess": [
+          -518.660785,
+          -679.501963
+        ],
+        "by_year_excess": [
+          -306.046141,
+          -892.116608
+        ],
+        "capital": 100000.0,
+        "changes": 24,
+        "dated_pct": 18.040356,
+        "dated_volume": 331035.84589,
+        "ex_top_month": -1857.243524,
+        "excess": -1198.162749,
+        "fees": 369.008886,
+        "funding": 4441.978774,
+        "mark_dd_pct": 0.78432,
+        "min_margin_ratio": 1.366911,
+        "missing": 0,
+        "net": 5461.578505,
+        "proxy": 48,
+        "return_pct": 5.461579,
+        "slip": 480.105204,
+        "switches": 12,
+        "trade_dd_pct": 0.781139,
+        "volume": 629174.56244,
+        "worst_day": -189.5076
+      },
+      "base": {
+        "basis": 1842.94632,
+        "by_asset_excess": [
+          -422.178859,
+          -604.907053
+        ],
+        "by_year_excess": [
+          -297.880993,
+          -729.204918
+        ],
+        "capital": 100000.0,
+        "changes": 24,
+        "dated_pct": 18.046056,
+        "dated_volume": 331340.1006,
+        "ex_top_month": -1686.166687,
+        "excess": -1027.085911,
+        "fees": 369.02657,
+        "funding": 4441.978774,
+        "mark_dd_pct": 0.775678,
+        "min_margin_ratio": 1.369108,
+        "missing": 0,
+        "net": 5690.658861,
+        "proxy": 48,
+        "return_pct": 5.690659,
+        "slip": 225.239664,
+        "switches": 12,
+        "trade_dd_pct": 0.772498,
+        "volume": 629188.1694,
+        "worst_day": -189.5076
+      }
+    },
+    "confirm_trees": {
+      "adverse": {
+        "basis": 3360.38305,
+        "by_asset_excess": [
+          -261.953219,
+          543.925826
+        ],
+        "by_year_excess": [
+          -365.779116,
+          647.751723
+        ],
+        "capital": 100000.0,
+        "changes": 23,
+        "dated_pct": 17.843707,
+        "dated_volume": 262742.30134,
+        "ex_top_month": -1453.63651,
+        "excess": 281.972607,
+        "fees": 358.020012,
+        "funding": 4374.322746,
+        "mark_dd_pct": 0.784774,
+        "min_margin_ratio": 1.375889,
+        "missing": 0,
+        "net": 6941.713861,
+        "proxy": 48,
+        "return_pct": 6.941714,
+        "slip": 434.971923,
+        "switches": 11,
+        "trade_dd_pct": 0.781591,
+        "volume": 607201.54511,
+        "worst_day": -562.22678
+      },
+      "base": {
+        "basis": 3366.00456,
+        "by_asset_excess": [
+          -185.054398,
+          649.222296
+        ],
+        "by_year_excess": [
+          -344.582701,
+          808.750599
+        ],
+        "capital": 100000.0,
+        "changes": 23,
+        "dated_pct": 17.846557,
+        "dated_volume": 262763.71306,
+        "ex_top_month": -1351.318076,
+        "excess": 464.167898,
+        "fees": 358.112821,
+        "funding": 4374.322746,
+        "mark_dd_pct": 0.776029,
+        "min_margin_ratio": 1.379028,
+        "missing": 0,
+        "net": 7181.91267,
+        "proxy": 48,
+        "return_pct": 7.181913,
+        "slip": 200.301815,
+        "switches": 11,
+        "trade_dd_pct": 0.772848,
+        "volume": 607363.50546,
+        "worst_day": -562.22678
+      }
+    },
+    "far": {
+      "adverse": {
+        "basis": 4994.68399,
+        "by_asset_excess": [
+          -1370.514778,
+          -1533.850551
+        ],
+        "by_year_excess": [
+          -2735.354254,
+          -169.011075
+        ],
+        "capital": 100000.0,
+        "changes": 32,
+        "dated_pct": 99.572503,
+        "dated_volume": 637065.01136,
+        "ex_top_month": -5182.243344,
+        "excess": -2904.365329,
+        "fees": 493.212184,
+        "funding": 11.220569,
+        "mark_dd_pct": 1.174731,
+        "min_margin_ratio": 1.307119,
+        "missing": 0,
+        "net": 3755.375925,
+        "proxy": 48,
+        "return_pct": 3.755376,
+        "slip": 757.31645,
+        "switches": 20,
+        "trade_dd_pct": 1.172123,
+        "volume": 877567.88893,
+        "worst_day": -685.14843
+      },
+      "base": {
+        "basis": 5036.54533,
+        "by_asset_excess": [
+          -1123.689675,
+          -1406.469752
+        ],
+        "by_year_excess": [
+          -2520.224865,
+          -9.934562
+        ],
+        "capital": 100000.0,
+        "changes": 32,
+        "dated_pct": 99.578203,
+        "dated_volume": 637437.91254,
+        "ex_top_month": -4808.037442,
+        "excess": -2530.159427,
+        "fees": 493.374144,
+        "funding": 11.220569,
+        "mark_dd_pct": 1.143507,
+        "min_margin_ratio": 1.317736,
+        "missing": 0,
+        "net": 4187.585345,
+        "proxy": 48,
+        "return_pct": 4.187585,
+        "slip": 366.806409,
+        "switches": 20,
+        "trade_dd_pct": 1.140905,
+        "volume": 877875.17819,
+        "worst_day": -685.14843
+      }
+    },
+    "hold_blend": {
+      "adverse": {
+        "basis": 4346.14014,
+        "by_asset_excess": [
+          -677.681493,
+          -200.31237
+        ],
+        "by_year_excess": [
+          -787.141243,
+          -90.85262
+        ],
+        "capital": 100000.0,
+        "changes": 24,
+        "dated_pct": 55.454856,
+        "dated_volume": 332100.80719,
+        "ex_top_month": -3155.871878,
+        "excess": -877.993863,
+        "fees": 364.392396,
+        "funding": 2276.019823,
+        "mark_dd_pct": 1.152474,
+        "min_margin_ratio": 1.337788,
+        "missing": 0,
+        "net": 5781.74739,
+        "proxy": 48,
+        "return_pct": 5.781747,
+        "slip": 476.020177,
+        "switches": 12,
+        "trade_dd_pct": 1.149915,
+        "volume": 619939.54636,
+        "worst_day": -685.14843
+      },
+      "base": {
+        "basis": 4321.62065,
+        "by_asset_excess": [
+          -576.211962,
+          -132.118973
+        ],
+        "by_year_excess": [
+          -749.753888,
+          41.422953
+        ],
+        "capital": 100000.0,
+        "changes": 24,
+        "dated_pct": 55.460556,
+        "dated_volume": 332312.92945,
+        "ex_top_month": -2986.208951,
+        "excess": -708.330935,
+        "fees": 364.504308,
+        "funding": 2276.019823,
+        "mark_dd_pct": 1.123832,
+        "min_margin_ratio": 1.341971,
+        "missing": 0,
+        "net": 6009.413837,
+        "proxy": 48,
+        "return_pct": 6.009414,
+        "slip": 223.722328,
+        "switches": 12,
+        "trade_dd_pct": 1.121275,
+        "volume": 620142.24793,
+        "worst_day": -685.14843
+      }
+    },
+    "hold_ridge": {
+      "adverse": {
+        "basis": 3826.20179,
+        "by_asset_excess": [
+          -944.898171,
+          -361.81487
+        ],
+        "by_year_excess": [
+          -754.062501,
+          -552.65054
+        ],
+        "capital": 100000.0,
+        "changes": 24,
+        "dated_pct": 52.992476,
+        "dated_volume": 325766.85833,
+        "ex_top_month": -3584.591056,
+        "excess": -1306.713041,
+        "fees": 359.069291,
+        "funding": 2353.426922,
+        "mark_dd_pct": 1.406526,
+        "min_margin_ratio": 1.288456,
+        "missing": 0,
+        "net": 5353.028212,
+        "proxy": 48,
+        "return_pct": 5.353028,
+        "slip": 467.531209,
+        "switches": 12,
+        "trade_dd_pct": 1.398731,
+        "volume": 609295.55923,
+        "worst_day": -685.14843
+      },
+      "base": {
+        "basis": 3777.63189,
+        "by_asset_excess": [
+          -851.790785,
+          -313.867958
+        ],
+        "by_year_excess": [
+          -753.29678,
+          -412.361963
+        ],
+        "capital": 100000.0,
+        "changes": 24,
+        "dated_pct": 52.998176,
+        "dated_volume": 325972.8895,
+        "ex_top_month": -3443.536758,
+        "excess": -1165.658743,
+        "fees": 359.252803,
+        "funding": 2353.426922,
+        "mark_dd_pct": 1.369119,
+        "min_margin_ratio": 1.29293,
+        "missing": 0,
+        "net": 5552.086029,
+        "proxy": 48,
+        "return_pct": 5.552086,
+        "slip": 219.71998,
+        "switches": 12,
+        "trade_dd_pct": 1.36069,
+        "volume": 609640.56733,
+        "worst_day": -685.14843
+      }
+    },
+    "hold_trailing28": {
+      "adverse": {
+        "basis": 2643.64909,
+        "by_asset_excess": [
+          -1218.583409,
+          -1451.35122
+        ],
+        "by_year_excess": [
+          -719.498733,
+          -1950.435896
+        ],
+        "capital": 100000.0,
+        "changes": 26,
+        "dated_pct": 59.575923,
+        "dated_volume": 320316.27401,
+        "ex_top_month": -4947.812645,
+        "excess": -2669.934629,
+        "fees": 393.140109,
+        "funding": 2238.171483,
+        "mark_dd_pct": 2.325549,
+        "min_margin_ratio": 1.312769,
+        "missing": 0,
+        "net": 3989.806624,
+        "proxy": 48,
+        "return_pct": 3.989807,
+        "slip": 498.87384,
+        "switches": 14,
+        "trade_dd_pct": 2.322418,
+        "volume": 677431.40527,
+        "worst_day": -685.14843
+      },
+      "base": {
+        "basis": 2650.63265,
+        "by_asset_excess": [
+          -1098.363172,
+          -1356.122177
+        ],
+        "by_year_excess": [
+          -658.313514,
+          -1796.171835
+        ],
+        "capital": 100000.0,
+        "changes": 26,
+        "dated_pct": 59.575923,
+        "dated_volume": 320942.01884,
+        "ex_top_month": -4732.363364,
+        "excess": -2454.485349,
+        "fees": 393.596968,
+        "funding": 2238.171483,
+        "mark_dd_pct": 2.286804,
+        "min_margin_ratio": 1.318209,
+        "missing": 0,
+        "net": 4263.259423,
+        "proxy": 48,
+        "return_pct": 4.263259,
+        "slip": 231.947742,
+        "switches": 14,
+        "trade_dd_pct": 2.282951,
+        "volume": 678325.68205,
+        "worst_day": -685.14843
+      }
+    },
+    "hold_trailing91": {
+      "adverse": {
+        "basis": 4571.33666,
+        "by_asset_excess": [
+          -1124.796276,
+          -696.722972
+        ],
+        "by_year_excess": [
+          -1948.979864,
+          127.460617
+        ],
+        "capital": 100000.0,
+        "changes": 30,
+        "dated_pct": 68.596101,
+        "dated_volume": 430970.83372,
+        "ex_top_month": -4099.397263,
+        "excess": -1821.519248,
+        "fees": 462.62264,
+        "funding": 1353.19211,
+        "mark_dd_pct": 1.167018,
+        "min_margin_ratio": 1.317996,
+        "missing": 0,
+        "net": 4838.222006,
+        "proxy": 48,
+        "return_pct": 4.838222,
+        "slip": 623.684125,
+        "switches": 18,
+        "trade_dd_pct": 1.158535,
+        "volume": 816397.41566,
+        "worst_day": -685.14843
+      },
+      "base": {
+        "basis": 4565.05551,
+        "by_asset_excess": [
+          -968.380964,
+          -587.043139
+        ],
+        "by_year_excess": [
+          -1862.707783,
+          307.28368
+        ],
+        "capital": 100000.0,
+        "changes": 30,
+        "dated_pct": 68.598951,
+        "dated_volume": 431563.97408,
+        "ex_top_month": -3833.302118,
+        "excess": -1555.424102,
+        "fees": 463.022386,
+        "funding": 1353.19211,
+        "mark_dd_pct": 1.121926,
+        "min_margin_ratio": 1.324611,
+        "missing": 0,
+        "net": 5162.320669,
+        "proxy": 48,
+        "return_pct": 5.162321,
+        "slip": 292.904565,
+        "switches": 18,
+        "trade_dd_pct": 1.113448,
+        "volume": 817176.86141,
+        "worst_day": -685.14843
+      }
+    },
+    "hold_trees": {
+      "adverse": {
+        "basis": 4581.96571,
+        "by_asset_excess": [
+          -657.184112,
+          24.548556
+        ],
+        "by_year_excess": [
+          -722.42626,
+          89.790703
+        ],
+        "capital": 100000.0,
+        "changes": 24,
+        "dated_pct": 55.112859,
+        "dated_volume": 335065.18244,
+        "ex_top_month": -2910.513572,
+        "excess": -632.635556,
+        "fees": 367.238059,
+        "funding": 2292.726872,
+        "mark_dd_pct": 1.151749,
+        "min_margin_ratio": 1.338696,
+        "missing": 0,
+        "net": 6027.105697,
+        "proxy": 48,
+        "return_pct": 6.027106,
+        "slip": 480.348827,
+        "switches": 12,
+        "trade_dd_pct": 1.149192,
+        "volume": 625632.47129,
+        "worst_day": -685.14843
+      },
+      "base": {
+        "basis": 4574.11678,
+        "by_asset_excess": [
+          -511.608462,
+          67.433023
+        ],
+        "by_year_excess": [
+          -682.364258,
+          238.188819
+        ],
+        "capital": 100000.0,
+        "changes": 24,
+        "dated_pct": 55.118559,
+        "dated_volume": 335386.40975,
+        "ex_top_month": -2722.053454,
+        "excess": -444.175439,
+        "fees": 367.451054,
+        "funding": 2292.726872,
+        "mark_dd_pct": 1.123096,
+        "min_margin_ratio": 1.34483,
+        "missing": 0,
+        "net": 6273.569333,
+        "proxy": 48,
+        "return_pct": 6.273569,
+        "slip": 225.823265,
+        "switches": 12,
+        "trade_dd_pct": 1.120541,
+        "volume": 626036.7124,
+        "worst_day": -685.14843
+      }
+    },
+    "longest": {
+      "adverse": {
+        "basis": 3752.31231,
+        "by_asset_excess": [
+          -2138.195041,
+          -2121.507955
+        ],
+        "by_year_excess": [
+          -3688.989113,
+          -570.713883
+        ],
+        "capital": 100000.0,
+        "changes": 34,
+        "dated_pct": 99.572503,
+        "dated_volume": 712375.25554,
+        "ex_top_month": -7976.603892,
+        "excess": -4259.702996,
+        "fees": 530.867928,
+        "funding": 11.220569,
+        "mark_dd_pct": 3.287671,
+        "min_margin_ratio": 1.23978,
+        "missing": 0,
+        "net": 2400.038257,
+        "proxy": 48,
+        "return_pct": 2.400038,
+        "slip": 832.626694,
+        "switches": 22,
+        "trade_dd_pct": 3.296746,
+        "volume": 952878.13311,
+        "worst_day": -976.479224
+      },
+      "base": {
+        "basis": 3776.00285,
+        "by_asset_excess": [
+          -1865.754665,
+          -2000.51968
+        ],
+        "by_year_excess": [
+          -3461.529507,
+          -404.744839
+        ],
+        "capital": 100000.0,
+        "changes": 34,
+        "dated_pct": 99.578203,
+        "dated_volume": 713010.03586,
+        "ex_top_month": -7583.175241,
+        "excess": -3866.274345,
+        "fees": 531.160521,
+        "funding": 11.220569,
+        "mark_dd_pct": 3.017755,
+        "min_margin_ratio": 1.250686,
+        "missing": 0,
+        "net": 2851.470427,
+        "proxy": 48,
+        "return_pct": 2.85147,
+        "slip": 404.592471,
+        "switches": 22,
+        "trade_dd_pct": 3.026865,
+        "volume": 953447.30151,
+        "worst_day": -937.005369
+      }
+    },
+    "near": {
+      "adverse": {
+        "basis": 4994.68399,
+        "by_asset_excess": [
+          -1370.514778,
+          -1533.850551
+        ],
+        "by_year_excess": [
+          -2735.354254,
+          -169.011075
+        ],
+        "capital": 100000.0,
+        "changes": 32,
+        "dated_pct": 99.572503,
+        "dated_volume": 637065.01136,
+        "ex_top_month": -5182.243344,
+        "excess": -2904.365329,
+        "fees": 493.212184,
+        "funding": 11.220569,
+        "mark_dd_pct": 1.174731,
+        "min_margin_ratio": 1.307119,
+        "missing": 0,
+        "net": 3755.375925,
+        "proxy": 48,
+        "return_pct": 3.755376,
+        "slip": 757.31645,
+        "switches": 20,
+        "trade_dd_pct": 1.172123,
+        "volume": 877567.88893,
+        "worst_day": -685.14843
+      },
+      "base": {
+        "basis": 5036.54533,
+        "by_asset_excess": [
+          -1123.689675,
+          -1406.469752
+        ],
+        "by_year_excess": [
+          -2520.224865,
+          -9.934562
+        ],
+        "capital": 100000.0,
+        "changes": 32,
+        "dated_pct": 99.578203,
+        "dated_volume": 637437.91254,
+        "ex_top_month": -4808.037442,
+        "excess": -2530.159427,
+        "fees": 493.374144,
+        "funding": 11.220569,
+        "mark_dd_pct": 1.143507,
+        "min_margin_ratio": 1.317736,
+        "missing": 0,
+        "net": 4187.585345,
+        "proxy": 48,
+        "return_pct": 4.187585,
+        "slip": 366.806409,
+        "switches": 20,
+        "trade_dd_pct": 1.140905,
+        "volume": 877875.17819,
+        "worst_day": -685.14843
+      }
+    },
+    "perpetual": {
+      "adverse": {
+        "basis": -4.77719,
+        "by_asset_excess": [
+          0.0,
+          0.0
+        ],
+        "by_year_excess": [
+          0.0,
+          0.0
+        ],
+        "capital": 100000.0,
+        "changes": 12,
+        "dated_pct": 0.0,
+        "dated_volume": 0.0,
+        "ex_top_month": 0.0,
+        "excess": 0.0,
+        "fees": 163.282717,
+        "funding": 6936.66558,
+        "mark_dd_pct": 0.737858,
+        "min_margin_ratio": 1.382,
+        "missing": 0,
+        "net": 6659.741253,
+        "proxy": 48,
+        "return_pct": 6.659741,
+        "slip": 108.86442,
+        "switches": 0,
+        "trade_dd_pct": 0.729236,
+        "volume": 217728.83921,
+        "worst_day": -83.719734
+      },
+      "base": {
+        "basis": -12.06993,
+        "by_asset_excess": [
+          0.0,
+          0.0
+        ],
+        "by_year_excess": [
+          0.0,
+          0.0
+        ],
+        "capital": 100000.0,
+        "changes": 12,
+        "dated_pct": 0.0,
+        "dated_volume": 0.0,
+        "ex_top_month": 0.0,
+        "excess": 0.0,
+        "fees": 163.30216,
+        "funding": 6936.66558,
+        "mark_dd_pct": 0.737719,
+        "min_margin_ratio": 1.382222,
+        "missing": 0,
+        "net": 6717.744772,
+        "proxy": 48,
+        "return_pct": 6.717745,
+        "slip": 43.548718,
+        "switches": 0,
+        "trade_dd_pct": 0.729099,
+        "volume": 217743.58871,
+        "worst_day": -62.711644
+      }
+    },
+    "ridge": {
+      "adverse": {
+        "basis": 6165.45835,
+        "by_asset_excess": [
+          -439.395289,
+          1060.023614
+        ],
+        "by_year_excess": [
+          -754.062501,
+          1374.690825
+        ],
+        "capital": 100000.0,
+        "changes": 52,
+        "dated_pct": 44.032148,
+        "dated_volume": 1015547.43279,
+        "ex_top_month": -2670.065429,
+        "excess": 620.628324,
+        "fees": 863.054704,
+        "funding": 3294.377554,
+        "mark_dd_pct": 1.572379,
+        "min_margin_ratio": 1.312476,
+        "missing": 0,
+        "net": 7280.369578,
+        "proxy": 48,
+        "return_pct": 7.28037,
+        "slip": 1316.411622,
+        "switches": 40,
+        "trade_dd_pct": 1.560906,
+        "volume": 1617275.81091,
+        "worst_day": -976.479224
+      },
+      "base": {
+        "basis": 6132.53209,
+        "by_asset_excess": [
+          -108.307376,
+          1323.944971
+        ],
+        "by_year_excess": [
+          -753.29678,
+          1968.934374
+        ],
+        "capital": 100000.0,
+        "changes": 52,
+        "dated_pct": 44.037848,
+        "dated_volume": 1017313.20426,
+        "ex_top_month": -2104.89862,
+        "excess": 1215.637595,
+        "fees": 864.360885,
+        "funding": 3294.377554,
+        "mark_dd_pct": 1.532502,
+        "min_margin_ratio": 1.323992,
+        "missing": 0,
+        "net": 7933.382367,
+        "proxy": 48,
+        "return_pct": 7.933382,
+        "slip": 629.166392,
+        "switches": 40,
+        "trade_dd_pct": 1.521039,
+        "volume": 1619862.15513,
+        "worst_day": -937.005369
+      }
+    },
+    "spread_blend": {
+      "adverse": {
+        "basis": 613.71482,
+        "by_asset_excess": [
+          0.0,
+          436.985988
+        ],
+        "by_year_excess": [
+          0.0,
+          436.985988
+        ],
+        "capital": 100000.0,
+        "changes": 13,
+        "dated_pct": 1.633037,
+        "dated_volume": 38108.64603,
+        "ex_top_month": 0.0,
+        "excess": 436.985988,
+        "fees": 183.969246,
+        "funding": 6815.588065,
+        "mark_dd_pct": 0.737858,
+        "min_margin_ratio": 1.382,
+        "missing": 0,
+        "net": 7096.727242,
+        "proxy": 48,
+        "return_pct": 7.096727,
+        "slip": 148.606398,
+        "switches": 1,
+        "trade_dd_pct": 0.729236,
+        "volume": 259104.14948,
+        "worst_day": -95.353852
+      },
+      "base": {
+        "basis": 615.77132,
+        "by_asset_excess": [
+          0.0,
+          466.267496
+        ],
+        "by_year_excess": [
+          0.0,
+          466.267496
+        ],
+        "capital": 100000.0,
+        "changes": 13,
+        "dated_pct": 1.635887,
+        "dated_volume": 38172.2507,
+        "ex_top_month": 0.0,
+        "excess": 466.267496,
+        "fees": 184.04809,
+        "funding": 6815.588065,
+        "mark_dd_pct": 0.737719,
+        "min_margin_ratio": 1.382222,
+        "missing": 0,
+        "net": 7184.012268,
+        "proxy": 48,
+        "return_pct": 7.184012,
+        "slip": 63.299027,
+        "switches": 1,
+        "trade_dd_pct": 0.729099,
+        "volume": 259236.75908,
+        "worst_day": -95.353852
+      }
+    },
+    "spread_ridge": {
+      "adverse": {
+        "basis": 347.72016,
+        "by_asset_excess": [
+          -71.114594,
+          -107.871898
+        ],
+        "by_year_excess": [
+          0.0,
+          -178.986492
+        ],
+        "capital": 100000.0,
+        "changes": 15,
+        "dated_pct": 3.471272,
+        "dated_volume": 105307.06736,
+        "ex_top_month": -178.986492,
+        "excess": -178.986492,
+        "fees": 215.440451,
+        "funding": 6562.150668,
+        "mark_dd_pct": 0.737858,
+        "min_margin_ratio": 1.382,
+        "missing": 0,
+        "net": 6480.754761,
+        "proxy": 48,
+        "return_pct": 6.480755,
+        "slip": 213.675616,
+        "switches": 3,
+        "trade_dd_pct": 0.729236,
+        "volume": 322044.16418,
+        "worst_day": -117.989802
+      },
+      "base": {
+        "basis": 384.79276,
+        "by_asset_excess": [
+          -58.664563,
+          -24.025008
+        ],
+        "by_year_excess": [
+          0.0,
+          -82.689571
+        ],
+        "capital": 100000.0,
+        "changes": 15,
+        "dated_pct": 3.476972,
+        "dated_volume": 105712.1298,
+        "ex_top_month": -146.831252,
+        "excess": -82.689571,
+        "fees": 215.676252,
+        "funding": 6562.150668,
+        "mark_dd_pct": 0.737719,
+        "min_margin_ratio": 1.382222,
+        "missing": 0,
+        "net": 6635.055201,
+        "proxy": 48,
+        "return_pct": 6.635055,
+        "slip": 96.211975,
+        "switches": 3,
+        "trade_dd_pct": 0.729099,
+        "volume": 322491.68114,
+        "worst_day": -95.492119
+      }
+    },
+    "spread_trees": {
+      "adverse": {
+        "basis": -4.77719,
+        "by_asset_excess": [
+          0.0,
+          0.0
+        ],
+        "by_year_excess": [
+          0.0,
+          0.0
+        ],
+        "capital": 100000.0,
+        "changes": 12,
+        "dated_pct": 0.0,
+        "dated_volume": 0.0,
+        "ex_top_month": 0.0,
+        "excess": 0.0,
+        "fees": 163.282717,
+        "funding": 6936.66558,
+        "mark_dd_pct": 0.737858,
+        "min_margin_ratio": 1.382,
+        "missing": 0,
+        "net": 6659.741253,
+        "proxy": 48,
+        "return_pct": 6.659741,
+        "slip": 108.86442,
+        "switches": 0,
+        "trade_dd_pct": 0.729236,
+        "volume": 217728.83921,
+        "worst_day": -83.719734
+      },
+      "base": {
+        "basis": -12.06993,
+        "by_asset_excess": [
+          0.0,
+          0.0
+        ],
+        "by_year_excess": [
+          0.0,
+          0.0
+        ],
+        "capital": 100000.0,
+        "changes": 12,
+        "dated_pct": 0.0,
+        "dated_volume": 0.0,
+        "ex_top_month": 0.0,
+        "excess": 0.0,
+        "fees": 163.30216,
+        "funding": 6936.66558,
+        "mark_dd_pct": 0.737719,
+        "min_margin_ratio": 1.382222,
+        "missing": 0,
+        "net": 6717.744772,
+        "proxy": 48,
+        "return_pct": 6.717745,
+        "slip": 43.548718,
+        "switches": 0,
+        "trade_dd_pct": 0.729099,
+        "volume": 217743.58871,
+        "worst_day": -62.711644
+      }
+    },
+    "trailing28": {
+      "adverse": {
+        "basis": 1252.673,
+        "by_asset_excess": [
+          -1869.284788,
+          -1486.712264
+        ],
+        "by_year_excess": [
+          -617.811011,
+          -2738.186041
+        ],
+        "capital": 100000.0,
+        "changes": 37,
+        "dated_pct": 47.400821,
+        "dated_volume": 614610.93871,
+        "ex_top_month": -4149.839204,
+        "excess": -3355.997053,
+        "fees": 580.313587,
+        "funding": 3464.58111,
+        "mark_dd_pct": 1.531279,
+        "min_margin_ratio": 1.255237,
+        "missing": 0,
+        "net": 3303.744201,
+        "proxy": 48,
+        "return_pct": 3.303744,
+        "slip": 833.196322,
+        "switches": 25,
+        "trade_dd_pct": 1.524673,
+        "volume": 1051781.70606,
+        "worst_day": -392.34009
+      },
+      "base": {
+        "basis": 1266.05449,
+        "by_asset_excess": [
+          -1651.878935,
+          -1311.805109
+        ],
+        "by_year_excess": [
+          -524.873795,
+          -2438.810249
+        ],
+        "capital": 100000.0,
+        "changes": 37,
+        "dated_pct": 47.400821,
+        "dated_volume": 615544.86951,
+        "ex_top_month": -3757.526195,
+        "excess": -2963.684044,
+        "fees": 581.203325,
+        "funding": 3464.58111,
+        "mark_dd_pct": 1.43553,
+        "min_margin_ratio": 1.264293,
+        "missing": 0,
+        "net": 3754.060728,
+        "proxy": 48,
+        "return_pct": 3.754061,
+        "slip": 395.371548,
+        "switches": 25,
+        "trade_dd_pct": 1.428198,
+        "volume": 1053540.43491,
+        "worst_day": -392.34009
+      }
+    },
+    "trailing91": {
+      "adverse": {
+        "basis": 3398.92378,
+        "by_asset_excess": [
+          -1282.007937,
+          -654.778063
+        ],
+        "by_year_excess": [
+          -1832.330056,
+          -104.455944
+        ],
+        "capital": 100000.0,
+        "changes": 44,
+        "dated_pct": 47.597469,
+        "dated_volume": 666946.6851,
+        "ex_top_month": -3416.923416,
+        "excess": -1936.786,
+        "fees": 702.976876,
+        "funding": 3009.037679,
+        "mark_dd_pct": 1.588331,
+        "min_margin_ratio": 1.273975,
+        "missing": 0,
+        "net": 4722.955254,
+        "proxy": 48,
+        "return_pct": 4.722955,
+        "slip": 982.029329,
+        "switches": 32,
+        "trade_dd_pct": 1.582377,
+        "volume": 1297111.97302,
+        "worst_day": -685.14843
+      },
+      "base": {
+        "basis": 3429.71491,
+        "by_asset_excess": [
+          -1020.098727,
+          -422.581465
+        ],
+        "by_year_excess": [
+          -1698.947867,
+          256.267675
+        ],
+        "capital": 100000.0,
+        "changes": 44,
+        "dated_pct": 47.600319,
+        "dated_volume": 667552.82921,
+        "ex_top_month": -3038.225023,
+        "excess": -1442.680192,
+        "fees": 703.710695,
+        "funding": 3009.037679,
+        "mark_dd_pct": 1.573148,
+        "min_margin_ratio": 1.2857,
+        "missing": 0,
+        "net": 5275.06458,
+        "proxy": 48,
+        "return_pct": 5.275065,
+        "slip": 459.977315,
+        "switches": 32,
+        "trade_dd_pct": 1.567222,
+        "volume": 1298557.32945,
+        "worst_day": -685.14843
+      }
+    },
+    "trees": {
+      "adverse": {
+        "basis": 5196.86434,
+        "by_asset_excess": [
+          -306.433044,
+          462.432673
+        ],
+        "by_year_excess": [
+          -590.063543,
+          746.063172
+        ],
+        "capital": 100000.0,
+        "changes": 51,
+        "dated_pct": 36.918605,
+        "dated_volume": 891291.06762,
+        "ex_top_month": -3017.977388,
+        "excess": 155.999629,
+        "fees": 830.333686,
+        "funding": 3670.773465,
+        "mark_dd_pct": 2.128962,
+        "min_margin_ratio": 1.370372,
+        "missing": 0,
+        "net": 6815.740882,
+        "proxy": 48,
+        "return_pct": 6.815741,
+        "slip": 1221.563237,
+        "switches": 39,
+        "trade_dd_pct": 2.126391,
+        "volume": 1551835.40624,
+        "worst_day": -976.479224
+      },
+      "base": {
+        "basis": 5216.38097,
+        "by_asset_excess": [
+          76.576928,
+          683.076216
+        ],
+        "by_year_excess": [
+          -517.978021,
+          1277.631165
+        ],
+        "capital": 100000.0,
+        "changes": 51,
+        "dated_pct": 36.924305,
+        "dated_volume": 892515.86875,
+        "ex_top_month": -2456.882899,
+        "excess": 759.653144,
+        "fees": 831.266776,
+        "funding": 3670.773465,
+        "mark_dd_pct": 2.023497,
+        "min_margin_ratio": 1.381041,
+        "missing": 0,
+        "net": 7477.397916,
+        "proxy": 48,
+        "return_pct": 7.477398,
+        "slip": 578.489743,
+        "switches": 39,
+        "trade_dd_pct": 2.02093,
+        "volume": 1553674.91273,
+        "worst_day": -937.005369
+      }
+    },
+    "weekly_blend": {
+      "adverse": {
+        "basis": 3981.83663,
+        "by_asset_excess": [
+          -1089.203694,
+          282.300785
+        ],
+        "by_year_excess": [
+          -507.958939,
+          -298.943969
+        ],
+        "capital": 100000.0,
+        "changes": 34,
+        "dated_pct": 40.885773,
+        "dated_volume": 596444.48919,
+        "ex_top_month": -3551.69624,
+        "excess": -806.902908,
+        "fees": 543.886192,
+        "funding": 3202.575678,
+        "mark_dd_pct": 2.588106,
+        "min_margin_ratio": 1.313011,
+        "missing": 0,
+        "net": 5852.838345,
+        "proxy": 48,
+        "return_pct": 5.852838,
+        "slip": 787.68777,
+        "switches": 22,
+        "trade_dd_pct": 2.590693,
+        "volume": 978931.05175,
+        "worst_day": -685.14843
+      },
+      "base": {
+        "basis": 4003.24033,
+        "by_asset_excess": [
+          -912.530601,
+          481.816416
+        ],
+        "by_year_excess": [
+          -521.141836,
+          90.427651
+        ],
+        "capital": 100000.0,
+        "changes": 34,
+        "dated_pct": 40.891473,
+        "dated_volume": 596676.36327,
+        "ex_top_month": -3361.378323,
+        "excess": -430.714185,
+        "fees": 543.968075,
+        "funding": 3202.575678,
+        "mark_dd_pct": 2.579691,
+        "min_margin_ratio": 1.319681,
+        "missing": 0,
+        "net": 6287.030587,
+        "proxy": 48,
+        "return_pct": 6.287031,
+        "slip": 374.817346,
+        "switches": 22,
+        "trade_dd_pct": 2.582276,
+        "volume": 979072.18669,
+        "worst_day": -685.14843
+      }
+    },
+    "weekly_ridge": {
+      "adverse": {
+        "basis": 3956.54285,
+        "by_asset_excess": [
+          -1449.310344,
+          250.246815
+        ],
+        "by_year_excess": [
+          -576.651338,
+          -622.41219
+        ],
+        "capital": 100000.0,
+        "changes": 37,
+        "dated_pct": 40.475376,
+        "dated_volume": 746409.07593,
+        "ex_top_month": -4289.337106,
+        "excess": -1199.063529,
+        "fees": 610.728557,
+        "funding": 3044.375076,
+        "mark_dd_pct": 2.237264,
+        "min_margin_ratio": 1.268339,
+        "missing": 0,
+        "net": 5460.677725,
+        "proxy": 48,
+        "return_pct": 5.460678,
+        "slip": 929.511645,
+        "switches": 25,
+        "trade_dd_pct": 2.23519,
+        "volume": 1112614.21331,
+        "worst_day": -685.14843
+      },
+      "base": {
+        "basis": 4000.56382,
+        "by_asset_excess": [
+          -1228.899699,
+          499.129968
+        ],
+        "by_year_excess": [
+          -595.965655,
+          -133.804077
+        ],
+        "capital": 100000.0,
+        "changes": 37,
+        "dated_pct": 40.481076,
+        "dated_volume": 746601.94184,
+        "ex_top_month": -3958.072653,
+        "excess": -729.769731,
+        "fees": 610.54018,
+        "funding": 3044.375076,
+        "mark_dd_pct": 2.176755,
+        "min_margin_ratio": 1.277759,
+        "missing": 0,
+        "net": 5987.97504,
+        "proxy": 48,
+        "return_pct": 5.987975,
+        "slip": 446.423676,
+        "switches": 25,
+        "trade_dd_pct": 2.174683,
+        "volume": 1112215.4691,
+        "worst_day": -685.14843
+      }
+    },
+    "weekly_trailing28": {
+      "adverse": {
+        "basis": 1241.9396,
+        "by_asset_excess": [
+          -1934.829969,
+          -1351.890598
+        ],
+        "by_year_excess": [
+          -579.245149,
+          -2707.475418
+        ],
+        "capital": 100000.0,
+        "changes": 35,
+        "dated_pct": 47.195622,
+        "dated_volume": 591517.41806,
+        "ex_top_month": -4080.562718,
+        "excess": -3286.720567,
+        "fees": 553.554178,
+        "funding": 3479.525304,
+        "mark_dd_pct": 1.454696,
+        "min_margin_ratio": 1.254956,
+        "missing": 0,
+        "net": 3373.020687,
+        "proxy": 48,
+        "return_pct": 3.373021,
+        "slip": 794.89004,
+        "switches": 23,
+        "trade_dd_pct": 1.449005,
+        "volume": 998262.66154,
+        "worst_day": -392.34009
+      },
+      "base": {
+        "basis": 1193.16386,
+        "by_asset_excess": [
+          -1777.781771,
+          -1198.692973
+        ],
+        "by_year_excess": [
+          -483.1107,
+          -2493.364044
+        ],
+        "capital": 100000.0,
+        "changes": 35,
+        "dated_pct": 47.195622,
+        "dated_volume": 592243.65899,
+        "ex_top_month": -3770.316895,
+        "excess": -2976.474744,
+        "fees": 553.942355,
+        "funding": 3479.525304,
+        "mark_dd_pct": 1.419005,
+        "min_margin_ratio": 1.26084,
+        "missing": 0,
+        "net": 3741.270028,
+        "proxy": 48,
+        "return_pct": 3.74127,
+        "slip": 377.476781,
+        "switches": 23,
+        "trade_dd_pct": 1.413329,
+        "volume": 999018.41786,
+        "worst_day": -392.34009
+      }
+    },
+    "weekly_trailing91": {
+      "adverse": {
+        "basis": 3098.27614,
+        "by_asset_excess": [
+          -831.079328,
+          -801.954121
+        ],
+        "by_year_excess": [
+          -2154.753938,
+          521.720489
+        ],
+        "capital": 100000.0,
+        "changes": 33,
+        "dated_pct": 46.973324,
+        "dated_volume": 455569.20765,
+        "ex_top_month": -2797.275394,
+        "excess": -1633.033448,
+        "fees": 510.942919,
+        "funding": 3123.680536,
+        "mark_dd_pct": 1.583811,
+        "min_margin_ratio": 1.293346,
+        "missing": 0,
+        "net": 5026.707805,
+        "proxy": 48,
+        "return_pct": 5.026708,
+        "slip": 684.305952,
+        "switches": 21,
+        "trade_dd_pct": 1.577874,
+        "volume": 913042.69732,
+        "worst_day": -308.192313
+      },
+      "base": {
+        "basis": 3053.33605,
+        "by_asset_excess": [
+          -685.136441,
+          -685.461404
+        ],
+        "by_year_excess": [
+          -2065.303909,
+          694.706064
+        ],
+        "capital": 100000.0,
+        "changes": 33,
+        "dated_pct": 46.979024,
+        "dated_volume": 455579.97645,
+        "ex_top_month": -2613.300104,
+        "excess": -1370.597845,
+        "fees": 510.691912,
+        "funding": 3123.680536,
+        "mark_dd_pct": 1.571975,
+        "min_margin_ratio": 1.300089,
+        "missing": 0,
+        "net": 5347.146927,
+        "proxy": 48,
+        "return_pct": 5.347147,
+        "slip": 319.177748,
+        "switches": 21,
+        "trade_dd_pct": 1.566054,
+        "volume": 912518.77441,
+        "worst_day": -308.192313
+      }
+    },
+    "weekly_trees": {
+      "adverse": {
+        "basis": 4020.27604,
+        "by_asset_excess": [
+          -1417.955081,
+          421.476582
+        ],
+        "by_year_excess": [
+          -605.721726,
+          -390.756773
+        ],
+        "capital": 100000.0,
+        "changes": 40,
+        "dated_pct": 38.970588,
+        "dated_volume": 729110.30995,
+        "ex_top_month": -3741.27183,
+        "excess": -996.478498,
+        "fees": 638.825834,
+        "funding": 3230.774175,
+        "mark_dd_pct": 2.590562,
+        "min_margin_ratio": 1.267855,
+        "missing": 0,
+        "net": 5663.262755,
+        "proxy": 48,
+        "return_pct": 5.663263,
+        "slip": 948.961626,
+        "switches": 28,
+        "trade_dd_pct": 2.59315,
+        "volume": 1168812.94266,
+        "worst_day": -685.14843
+      },
+      "base": {
+        "basis": 4014.39797,
+        "by_asset_excess": [
+          -1112.854739,
+          545.924322
+        ],
+        "by_year_excess": [
+          -563.461398,
+          -3.469019
+        ],
+        "capital": 100000.0,
+        "changes": 40,
+        "dated_pct": 38.976288,
+        "dated_volume": 731075.29088,
+        "ex_top_month": -3497.594555,
+        "excess": -566.930417,
+        "fees": 640.576983,
+        "funding": 3230.774175,
+        "mark_dd_pct": 2.580749,
+        "min_margin_ratio": 1.278113,
+        "missing": 0,
+        "net": 6150.814355,
+        "proxy": 48,
+        "return_pct": 6.150814,
+        "slip": 453.780808,
+        "switches": 28,
+        "trade_dd_pct": 2.583335,
+        "volume": 1172291.10411,
+        "worst_day": -685.14843
+      }
+    }
+  },
+  "days": 731,
+  "first": "2023-01-01",
+  "funding_bp_day": {
+    "blend": {
+      "correlation": 0.2561,
+      "mae_bp": 1.6486,
+      "mean_forecast_bp": 2.48,
+      "mean_gross_bp": 3.1723,
+      "n": 1350
+    },
+    "ridge": {
+      "correlation": 0.28125,
+      "mae_bp": 1.6305,
+      "mean_forecast_bp": 2.4717,
+      "mean_gross_bp": 3.1723,
+      "n": 1350
+    },
+    "trailing28": {
+      "correlation": 0.26429,
+      "mae_bp": 1.9813,
+      "mean_forecast_bp": 2.6522,
+      "mean_gross_bp": 3.1723,
+      "n": 1350
+    },
+    "trailing91": {
+      "correlation": 0.23545,
+      "mae_bp": 2.0508,
+      "mean_forecast_bp": 2.598,
+      "mean_gross_bp": 3.1723,
+      "n": 1350
+    },
+    "trees": {
+      "correlation": 0.22333,
+      "mae_bp": 1.6835,
+      "mean_forecast_bp": 2.4882,
+      "mean_gross_bp": 3.1723,
+      "n": 1350
+    }
+  },
+  "screens": {
+    "average_blend": 107.849496,
+    "average_ridge": 631.016138,
+    "cap_ridge": 148.492785,
+    "trees": -486.889371
+  },
+  "selected": "average_ridge",
+  "through": "2024-12-31",
+  "vintages": [
+    {
+      "first": "2023-01-01",
+      "last": "2023-01-31",
+      "last_label_end": "2022-12-30",
+      "scored_n": 62,
+      "spread_min_gap": 7,
+      "spread_scored_n": 62,
+      "spread_train_n": 1250,
+      "train_n": 1160
+    },
+    {
+      "first": "2023-02-01",
+      "last": "2023-02-28",
+      "last_label_end": "2023-01-30",
+      "scored_n": 56,
+      "spread_min_gap": 38,
+      "spread_scored_n": 56,
+      "spread_train_n": 1250,
+      "train_n": 1222
+    },
+    {
+      "first": "2023-03-01",
+      "last": "2023-03-31",
+      "last_label_end": "2023-02-27",
+      "scored_n": 62,
+      "spread_min_gap": 2,
+      "spread_scored_n": 58,
+      "spread_train_n": 1270,
+      "train_n": 1278
+    },
+    {
+      "first": "2023-04-01",
+      "last": "2023-04-30",
+      "last_label_end": "2023-03-30",
+      "scored_n": 60,
+      "spread_min_gap": 6,
+      "spread_scored_n": 60,
+      "spread_train_n": 1434,
+      "train_n": 1340
+    },
+    {
+      "first": "2023-05-01",
+      "last": "2023-05-31",
+      "last_label_end": "2023-04-29",
+      "scored_n": 62,
+      "spread_min_gap": 36,
+      "spread_scored_n": 62,
+      "spread_train_n": 1434,
+      "train_n": 1400
+    },
+    {
+      "first": "2023-06-01",
+      "last": "2023-06-30",
+      "last_label_end": "2023-05-30",
+      "scored_n": 60,
+      "spread_min_gap": 2,
+      "spread_scored_n": 58,
+      "spread_train_n": 1450,
+      "train_n": 1462
+    },
+    {
+      "first": "2023-07-01",
+      "last": "2023-07-31",
+      "last_label_end": "2023-06-29",
+      "scored_n": 62,
+      "spread_min_gap": 6,
+      "spread_scored_n": 62,
+      "spread_train_n": 1612,
+      "train_n": 1522
+    },
+    {
+      "first": "2023-08-01",
+      "last": "2023-08-31",
+      "last_label_end": "2023-07-30",
+      "scored_n": 62,
+      "spread_min_gap": 37,
+      "spread_scored_n": 86,
+      "spread_train_n": 1612,
+      "train_n": 1584
+    },
+    {
+      "first": "2023-09-01",
+      "last": "2023-09-30",
+      "last_label_end": "2023-08-30",
+      "scored_n": 60,
+      "spread_min_gap": 2,
+      "spread_scored_n": 105,
+      "spread_train_n": 1632,
+      "train_n": 1646
+    },
+    {
+      "first": "2023-10-01",
+      "last": "2023-10-31",
+      "last_label_end": "2023-09-29",
+      "scored_n": 62,
+      "spread_min_gap": 7,
+      "spread_scored_n": 124,
+      "spread_train_n": 1792,
+      "train_n": 1706
+    },
+    {
+      "first": "2023-11-01",
+      "last": "2023-11-30",
+      "last_label_end": "2023-10-30",
+      "scored_n": 60,
+      "spread_min_gap": 2,
+      "spread_scored_n": 120,
+      "spread_train_n": 1824,
+      "train_n": 1768
+    },
+    {
+      "first": "2023-12-01",
+      "last": "2023-12-31",
+      "last_label_end": "2023-11-29",
+      "scored_n": 62,
+      "spread_min_gap": 2,
+      "spread_scored_n": 110,
+      "spread_train_n": 1891,
+      "train_n": 1828
+    },
+    {
+      "first": "2024-01-01",
+      "last": "2024-01-31",
+      "last_label_end": "2023-12-30",
+      "scored_n": 62,
+      "spread_min_gap": 2,
+      "spread_scored_n": 124,
+      "spread_train_n": 2113,
+      "train_n": 1890
+    },
+    {
+      "first": "2024-02-01",
+      "last": "2024-02-29",
+      "last_label_end": "2024-01-30",
+      "scored_n": 58,
+      "spread_min_gap": 2,
+      "spread_scored_n": 116,
+      "spread_train_n": 2175,
+      "train_n": 1952
+    },
+    {
+      "first": "2024-03-01",
+      "last": "2024-03-31",
+      "last_label_end": "2024-02-28",
+      "scored_n": 62,
+      "spread_min_gap": 2,
+      "spread_scored_n": 110,
+      "spread_train_n": 2241,
+      "train_n": 2010
+    },
+    {
+      "first": "2024-04-01",
+      "last": "2024-04-30",
+      "last_label_end": "2024-03-30",
+      "scored_n": 60,
+      "spread_min_gap": 2,
+      "spread_scored_n": 120,
+      "spread_train_n": 2463,
+      "train_n": 2072
+    },
+    {
+      "first": "2024-05-01",
+      "last": "2024-05-31",
+      "last_label_end": "2024-04-29",
+      "scored_n": 62,
+      "spread_min_gap": 2,
+      "spread_scored_n": 124,
+      "spread_train_n": 2523,
+      "train_n": 2132
+    },
+    {
+      "first": "2024-06-01",
+      "last": "2024-06-30",
+      "last_label_end": "2024-05-30",
+      "scored_n": 60,
+      "spread_min_gap": 2,
+      "spread_scored_n": 106,
+      "spread_train_n": 2595,
+      "train_n": 2194
+    },
+    {
+      "first": "2024-07-01",
+      "last": "2024-07-31",
+      "last_label_end": "2024-06-29",
+      "scored_n": 62,
+      "spread_min_gap": 2,
+      "spread_scored_n": 124,
+      "spread_train_n": 2813,
+      "train_n": 2254
+    },
+    {
+      "first": "2024-08-01",
+      "last": "2024-08-31",
+      "last_label_end": "2024-07-30",
+      "scored_n": 62,
+      "spread_min_gap": 2,
+      "spread_scored_n": 124,
+      "spread_train_n": 2875,
+      "train_n": 2316
+    },
+    {
+      "first": "2024-09-01",
+      "last": "2024-09-30",
+      "last_label_end": "2024-08-30",
+      "scored_n": 60,
+      "spread_min_gap": 2,
+      "spread_scored_n": 106,
+      "spread_train_n": 2949,
+      "train_n": 2378
+    },
+    {
+      "first": "2024-10-01",
+      "last": "2024-10-31",
+      "last_label_end": "2024-09-29",
+      "scored_n": 62,
+      "spread_min_gap": 2,
+      "spread_scored_n": 124,
+      "spread_train_n": 3165,
+      "train_n": 2438
+    },
+    {
+      "first": "2024-11-01",
+      "last": "2024-11-30",
+      "last_label_end": "2024-10-30",
+      "scored_n": 60,
+      "spread_min_gap": 2,
+      "spread_scored_n": 120,
+      "spread_train_n": 3227,
+      "train_n": 2500
+    },
+    {
+      "first": "2024-12-01",
+      "last": "2024-12-31",
+      "last_label_end": "2024-11-29",
+      "scored_n": 62,
+      "spread_min_gap": 2,
+      "spread_scored_n": 110,
+      "spread_train_n": 3299,
+      "train_n": 2560
+    }
+  ]
+}
