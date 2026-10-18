@@ -1,0 +1,10 @@
+{
+  "BTCUSDT": {
+    "settlements": 60,
+    "sha256": "845a2b66a648ad83365f6104bd4655367f39cf36241d7bb495d4f42cc17610df"
+  },
+  "ETHUSDT": {
+    "settlements": 60,
+    "sha256": "9bba0b991a830a6383dc0db7faf2167907dfa6440d2f1ad87f6ae4f6010e0519"
+  }
+}

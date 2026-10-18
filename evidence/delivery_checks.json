@@ -1,0 +1,310 @@
+{
+  "append": {
+    "contract_scores": 2652,
+    "preclose_hours_per_sleeve": 16775,
+    "score_tolerance_bp": 1e-07
+  },
+  "audit": {
+    "absolute_tolerance_usdt": 1e-06,
+    "hourly_pairs": 1207872,
+    "paths": 72
+  },
+  "first_contract_then_perp": {
+    "basis": 1979.6627,
+    "capital": 100000.0,
+    "changes": 16,
+    "dated_pct": 24.606581,
+    "dated_volume": 81985.5736,
+    "fees": 195.931783,
+    "funding": 1749.879142,
+    "mark_dd_pct": 0.45585,
+    "min_margin_ratio": 1.215844,
+    "missing": 0,
+    "net": 3452.348136,
+    "proxy": 48,
+    "return_pct": 3.452348,
+    "slip": 81.261923,
+    "switches": 2,
+    "trade_dd_pct": 0.45112,
+    "volume": 283331.25598,
+    "worst_day": -149.5983
+  },
+  "origins": [
+    {
+      "days": 699,
+      "excess_pp": 1.124292,
+      "first": "2025-01-01",
+      "returns_pct": {
+        "average_ridge": 3.343294,
+        "average_trailing28": 3.645229,
+        "longest": 3.599477,
+        "perpetual": 2.219002
+      },
+      "switches": 2
+    },
+    {
+      "days": 668,
+      "excess_pp": 0.852332,
+      "first": "2025-02-01",
+      "returns_pct": {
+        "average_ridge": 2.768439,
+        "average_trailing28": 2.978218,
+        "longest": 3.042168,
+        "perpetual": 1.916106
+      },
+      "switches": 2
+    },
+    {
+      "days": 640,
+      "excess_pp": 0.222557,
+      "first": "2025-03-01",
+      "returns_pct": {
+        "average_ridge": 1.994939,
+        "average_trailing28": 2.0303,
+        "longest": 2.160212,
+        "perpetual": 1.772382
+      },
+      "switches": 2
+    },
+    {
+      "days": 609,
+      "excess_pp": 0.0,
+      "first": "2025-04-01",
+      "returns_pct": {
+        "average_ridge": 1.670458,
+        "average_trailing28": 1.588909,
+        "longest": 1.647742,
+        "perpetual": 1.670458
+      },
+      "switches": 0
+    },
+    {
+      "days": 579,
+      "excess_pp": 0.0,
+      "first": "2025-05-01",
+      "returns_pct": {
+        "average_ridge": 1.727875,
+        "average_trailing28": 1.816926,
+        "longest": 1.823527,
+        "perpetual": 1.727875
+      },
+      "switches": 0
+    },
+    {
+      "days": 548,
+      "excess_pp": 0.0,
+      "first": "2025-06-01",
+      "returns_pct": {
+        "average_ridge": 1.523261,
+        "average_trailing28": 1.886331,
+        "longest": 1.874128,
+        "perpetual": 1.523261
+      },
+      "switches": 0
+    },
+    {
+      "days": 518,
+      "excess_pp": 0.0,
+      "first": "2025-07-01",
+      "returns_pct": {
+        "average_ridge": 1.410816,
+        "average_trailing28": 1.32644,
+        "longest": 1.525505,
+        "perpetual": 1.410816
+      },
+      "switches": 0
+    },
+    {
+      "days": 487,
+      "excess_pp": 0.0,
+      "first": "2025-08-01",
+      "returns_pct": {
+        "average_ridge": 1.198865,
+        "average_trailing28": 1.628042,
+        "longest": 1.942339,
+        "perpetual": 1.198865
+      },
+      "switches": 0
+    },
+    {
+      "days": 456,
+      "excess_pp": 0.0,
+      "first": "2025-09-01",
+      "returns_pct": {
+        "average_ridge": 1.018633,
+        "average_trailing28": 1.516358,
+        "longest": 1.776172,
+        "perpetual": 1.018633
+      },
+      "switches": 0
+    },
+    {
+      "days": 426,
+      "excess_pp": 0.0,
+      "first": "2025-10-01",
+      "returns_pct": {
+        "average_ridge": 0.887611,
+        "average_trailing28": 1.508262,
+        "longest": 1.741796,
+        "perpetual": 0.887611
+      },
+      "switches": 0
+    },
+    {
+      "days": 395,
+      "excess_pp": 0.0,
+      "first": "2025-11-01",
+      "returns_pct": {
+        "average_ridge": 0.820947,
+        "average_trailing28": 1.058043,
+        "longest": 1.305938,
+        "perpetual": 0.820947
+      },
+      "switches": 0
+    },
+    {
+      "days": 365,
+      "excess_pp": 0.0,
+      "first": "2025-12-01",
+      "returns_pct": {
+        "average_ridge": 0.736423,
+        "average_trailing28": 0.819639,
+        "longest": 0.943649,
+        "perpetual": 0.736423
+      },
+      "switches": 0
+    },
+    {
+      "days": 334,
+      "excess_pp": 0.0,
+      "first": "2026-01-01",
+      "returns_pct": {
+        "average_ridge": 0.558975,
+        "average_trailing28": 0.686435,
+        "longest": 0.838004,
+        "perpetual": 0.558975
+      },
+      "switches": 0
+    },
+    {
+      "days": 303,
+      "excess_pp": 0.0,
+      "first": "2026-02-01",
+      "returns_pct": {
+        "average_ridge": 0.505429,
+        "average_trailing28": 0.572759,
+        "longest": 0.724811,
+        "perpetual": 0.505429
+      },
+      "switches": 0
+    },
+    {
+      "days": 275,
+      "excess_pp": 0.0,
+      "first": "2026-03-01",
+      "returns_pct": {
+        "average_ridge": 0.594601,
+        "average_trailing28": 0.568443,
+        "longest": 0.538229,
+        "perpetual": 0.594601
+      },
+      "switches": 0
+    },
+    {
+      "days": 244,
+      "excess_pp": 0.0,
+      "first": "2026-04-01",
+      "returns_pct": {
+        "average_ridge": 0.643733,
+        "average_trailing28": 0.537778,
+        "longest": 0.521541,
+        "perpetual": 0.643733
+      },
+      "switches": 0
+    },
+    {
+      "days": 214,
+      "excess_pp": 0.0,
+      "first": "2026-05-01",
+      "returns_pct": {
+        "average_ridge": 0.626736,
+        "average_trailing28": 0.340387,
+        "longest": 0.32563,
+        "perpetual": 0.626736
+      },
+      "switches": 0
+    },
+    {
+      "days": 183,
+      "excess_pp": 0.0,
+      "first": "2026-06-01",
+      "returns_pct": {
+        "average_ridge": 0.546584,
+        "average_trailing28": 0.365855,
+        "longest": 0.280966,
+        "perpetual": 0.546584
+      },
+      "switches": 0
+    },
+    {
+      "days": 153,
+      "excess_pp": -0.075631,
+      "first": "2026-07-01",
+      "returns_pct": {
+        "average_ridge": 0.489649,
+        "average_trailing28": 0.368438,
+        "longest": 0.200104,
+        "perpetual": 0.56528
+      },
+      "switches": 1
+    },
+    {
+      "days": 122,
+      "excess_pp": 0.0,
+      "first": "2026-08-01",
+      "returns_pct": {
+        "average_ridge": 0.379967,
+        "average_trailing28": 0.389019,
+        "longest": 0.183257,
+        "perpetual": 0.379967
+      },
+      "switches": 0
+    },
+    {
+      "days": 91,
+      "excess_pp": 0.0,
+      "first": "2026-09-01",
+      "returns_pct": {
+        "average_ridge": 0.217779,
+        "average_trailing28": 0.222805,
+        "longest": 0.312005,
+        "perpetual": 0.217779
+      },
+      "switches": 0
+    },
+    {
+      "days": 61,
+      "excess_pp": 0.0,
+      "first": "2026-10-01",
+      "returns_pct": {
+        "average_ridge": 0.071344,
+        "average_trailing28": 0.089952,
+        "longest": 0.321758,
+        "perpetual": 0.071344
+      },
+      "switches": 0
+    },
+    {
+      "days": 30,
+      "excess_pp": 0.0,
+      "first": "2026-11-01",
+      "returns_pct": {
+        "average_ridge": -0.006623,
+        "average_trailing28": 0.006364,
+        "longest": 0.131721,
+        "perpetual": -0.006623
+      },
+      "switches": 0
+    }
+  ]
+}

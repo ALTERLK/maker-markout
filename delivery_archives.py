@@ -15,7 +15,7 @@ from urllib.request import Request, urlopen
 from zipfile import ZipFile
 
 from acquire import ROOT
-from archives import DEV, SUBSETS, SYMBOLS, TEST, URL, input_path
+from archives import DEV, MINUTE, SUBSETS, SYMBOLS, TEST, URL, input_path
 
 BARS = ("klines", "markPriceKlines")
 
@@ -43,6 +43,12 @@ def key(sym, expiry, kind, month, bar="1h"):
 
 
 def universe(subset):
+    if subset == MINUTE:
+        return [
+            x.replace("/1h/", "/1m/").replace("-1h-", "-1m-")
+            for x in sorted(pins(TEST))
+            if "/klines/" in x
+        ]
     start, end = SUBSETS[subset]
     return [
         key(sym, exp, k, f"{i // 12}-{i % 12 + 1:02d}")
@@ -145,10 +151,10 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--cache", type=Path, default=ROOT / "local")
     ap.add_argument("--jobs", type=int, default=4, choices=range(1, 7))
-    ap.add_argument("--subset", choices=(DEV, TEST), default=DEV)
+    ap.add_argument("--subset", choices=(DEV, TEST, MINUTE), default=DEV)
     ap.add_argument("--initial", action="store_true")
     o = ap.parse_args()
-    collect(o.cache, universe(o.subset), registry(o.subset), o.jobs, o.initial, True)
+    collect(o.cache, universe(o.subset), registry(o.subset), o.jobs, o.initial, o.subset != MINUTE)
 
 
 if __name__ == "__main__":

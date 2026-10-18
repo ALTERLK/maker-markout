@@ -1,0 +1,850 @@
+{
+  "futures/um/monthly/klines/BTCUSDT_250328/1h/BTCUSDT_250328-1h-2025-01.zip": {
+    "bytes": 33495,
+    "sha256": "954a2260a18ade46f778ffaef967fae93e7856dec0310b40bcc60630f82ce8e4"
+  },
+  "futures/um/monthly/klines/BTCUSDT_250328/1h/BTCUSDT_250328-1h-2025-02.zip": {
+    "bytes": 29846,
+    "sha256": "6916327a59ac8c8b1e5e9c1ad608967acead21139d60e23a903563d7d1a9bdb6"
+  },
+  "futures/um/monthly/klines/BTCUSDT_250328/1h/BTCUSDT_250328-1h-2025-03.zip": {
+    "bytes": 29444,
+    "sha256": "07a1fd0664471f886256833339d245bf27b9ee58136bf64897095bafb6b46de4"
+  },
+  "futures/um/monthly/klines/BTCUSDT_250627/1h/BTCUSDT_250627-1h-2025-01.zip": {
+    "bytes": 33152,
+    "sha256": "d110c46fa42c9f4701f1376c4b9ff668eff06828e3f32e10746e7219d44fa632"
+  },
+  "futures/um/monthly/klines/BTCUSDT_250627/1h/BTCUSDT_250627-1h-2025-02.zip": {
+    "bytes": 29790,
+    "sha256": "c4ec0fc875ca7711b64c5c5b893560483211d8f0d5040a94599615fb5c566971"
+  },
+  "futures/um/monthly/klines/BTCUSDT_250627/1h/BTCUSDT_250627-1h-2025-03.zip": {
+    "bytes": 33013,
+    "sha256": "80d5cffcead769242f48b45a75fa083f05012ed02bfe2a55edd4cca8a38ac625"
+  },
+  "futures/um/monthly/klines/BTCUSDT_250627/1h/BTCUSDT_250627-1h-2025-04.zip": {
+    "bytes": 32011,
+    "sha256": "19559afcc81a88cf4ba32fc868ec246654d3f2460205d9b6e9e73e66d2431d00"
+  },
+  "futures/um/monthly/klines/BTCUSDT_250627/1h/BTCUSDT_250627-1h-2025-05.zip": {
+    "bytes": 33322,
+    "sha256": "6946e55312a6b2d16d7a8c19e12f0f71649405b712a49005ca2140f5fde1e2b9"
+  },
+  "futures/um/monthly/klines/BTCUSDT_250627/1h/BTCUSDT_250627-1h-2025-06.zip": {
+    "bytes": 28143,
+    "sha256": "e951bc471626de32220ef623768de8ccd1fecd24f7ba8187123a06a32c54027d"
+  },
+  "futures/um/monthly/klines/BTCUSDT_250926/1h/BTCUSDT_250926-1h-2025-03.zip": {
+    "bytes": 4184,
+    "sha256": "d8f96a531e7d94a3020cd2e38e43317b7c9a24d274fedf933f80415344e99d8a"
+  },
+  "futures/um/monthly/klines/BTCUSDT_250926/1h/BTCUSDT_250926-1h-2025-04.zip": {
+    "bytes": 31298,
+    "sha256": "66e7fd133353e9748f5a0562465562d7e1d01b2b07040c7488fb0d816b903c2c"
+  },
+  "futures/um/monthly/klines/BTCUSDT_250926/1h/BTCUSDT_250926-1h-2025-05.zip": {
+    "bytes": 32775,
+    "sha256": "a19e0809efa97e986227cb30a8571ae596f4d3433d744f0ad1f3c3e0ac878250"
+  },
+  "futures/um/monthly/klines/BTCUSDT_250926/1h/BTCUSDT_250926-1h-2025-06.zip": {
+    "bytes": 31438,
+    "sha256": "a025f984269d48bc6b6920386c9a559c615cf81dc3e059d76c91d9addb134cec"
+  },
+  "futures/um/monthly/klines/BTCUSDT_250926/1h/BTCUSDT_250926-1h-2025-07.zip": {
+    "bytes": 32513,
+    "sha256": "b102571ccc47f8506c8552c8148f03d8d44d552af8ceddbc3bb1de9e5e442853"
+  },
+  "futures/um/monthly/klines/BTCUSDT_250926/1h/BTCUSDT_250926-1h-2025-08.zip": {
+    "bytes": 32675,
+    "sha256": "8a6e9598b6a4ea18dc033877eb0f12842bc2ea9cc2dd9aec6b1010ca3403b9d7"
+  },
+  "futures/um/monthly/klines/BTCUSDT_250926/1h/BTCUSDT_250926-1h-2025-09.zip": {
+    "bytes": 26481,
+    "sha256": "3af9eb74226f4f43b55e0f09ad5fefbe2270b861a306258cbc78f3afd7e8425f"
+  },
+  "futures/um/monthly/klines/BTCUSDT_251226/1h/BTCUSDT_251226-1h-2025-06.zip": {
+    "bytes": 4100,
+    "sha256": "8598a655e76536dce7b710f8aa291a7b486f267b3554d02ab1fb2efe0c704a88"
+  },
+  "futures/um/monthly/klines/BTCUSDT_251226/1h/BTCUSDT_251226-1h-2025-07.zip": {
+    "bytes": 32184,
+    "sha256": "6dfc79935a44fdd92fa5221f55fc762ac8fc2e85821b4fe332bc115d8172e43b"
+  },
+  "futures/um/monthly/klines/BTCUSDT_251226/1h/BTCUSDT_251226-1h-2025-08.zip": {
+    "bytes": 32358,
+    "sha256": "03a9b29335bdf75d422c1502db3ecfc1f31c7a4739deebdbfaa982bdc4446f3d"
+  },
+  "futures/um/monthly/klines/BTCUSDT_251226/1h/BTCUSDT_251226-1h-2025-09.zip": {
+    "bytes": 31036,
+    "sha256": "e6ae1f3bf7546c884ce6df9ed1928ed99d87e4ffa6588738c0f0e53252625db9"
+  },
+  "futures/um/monthly/klines/BTCUSDT_251226/1h/BTCUSDT_251226-1h-2025-10.zip": {
+    "bytes": 32988,
+    "sha256": "55bf4ac0a7908623c2eb15d560c8692339530406e5acdbacc9d09f775193fafa"
+  },
+  "futures/um/monthly/klines/BTCUSDT_251226/1h/BTCUSDT_251226-1h-2025-11.zip": {
+    "bytes": 31801,
+    "sha256": "27921645df37aef13b0fe5b68657b54f0414dbe8e59d16808922af82fe6ab571"
+  },
+  "futures/um/monthly/klines/BTCUSDT_251226/1h/BTCUSDT_251226-1h-2025-12.zip": {
+    "bytes": 27675,
+    "sha256": "9db27eae42d90185349fd3e9ae2d2fb582e0250dbfebb138004ba03e8b191e70"
+  },
+  "futures/um/monthly/klines/BTCUSDT_260327/1h/BTCUSDT_260327-1h-2025-09.zip": {
+    "bytes": 5094,
+    "sha256": "13a868bcd02dcd48de28e364217588ba1f42d9efdd9c53823233b866aa9e43fd"
+  },
+  "futures/um/monthly/klines/BTCUSDT_260327/1h/BTCUSDT_260327-1h-2025-10.zip": {
+    "bytes": 32574,
+    "sha256": "74f45e8c8a6901d0c57fc2b5a78afcc0dcd93ee78795ebf056ba182d2fe8559f"
+  },
+  "futures/um/monthly/klines/BTCUSDT_260327/1h/BTCUSDT_260327-1h-2025-11.zip": {
+    "bytes": 31457,
+    "sha256": "7e692d34ddd1cf9b40123fe71add61ef1ea6300157ca2d1248387ad2c7f7f9d0"
+  },
+  "futures/um/monthly/klines/BTCUSDT_260327/1h/BTCUSDT_260327-1h-2025-12.zip": {
+    "bytes": 31856,
+    "sha256": "eb65cbac14282a116edc728a05d5b3e65439307ca3bf90cc76749a386b66c96d"
+  },
+  "futures/um/monthly/klines/BTCUSDT_260327/1h/BTCUSDT_260327-1h-2026-01.zip": {
+    "bytes": 31694,
+    "sha256": "f5ccd2e9f22afb8f42ef28d9ee00cafdef6a0d5f18b9ca3deae917ce94181464"
+  },
+  "futures/um/monthly/klines/BTCUSDT_260327/1h/BTCUSDT_260327-1h-2026-02.zip": {
+    "bytes": 29649,
+    "sha256": "badebe13a56383c4783281efac9aebec8a069645863857a8b81ac650bf9a7aeb"
+  },
+  "futures/um/monthly/klines/BTCUSDT_260327/1h/BTCUSDT_260327-1h-2026-03.zip": {
+    "bytes": 28772,
+    "sha256": "038f8e0c67decff706a29ed97dc8539cea3a33258543e4d73abc89628a015cad"
+  },
+  "futures/um/monthly/klines/BTCUSDT_260626/1h/BTCUSDT_260626-1h-2025-12.zip": {
+    "bytes": 6098,
+    "sha256": "a9608c459781a8d5fbecdcdb6e3c3e46c5f38077015a57b93b5adc404c92ea78"
+  },
+  "futures/um/monthly/klines/BTCUSDT_260626/1h/BTCUSDT_260626-1h-2026-01.zip": {
+    "bytes": 31690,
+    "sha256": "ed76b8f648d6c63f131a7d225e4cb7d0698c4b2dbe34bf944d9911defc92d82b"
+  },
+  "futures/um/monthly/klines/BTCUSDT_260626/1h/BTCUSDT_260626-1h-2026-02.zip": {
+    "bytes": 29349,
+    "sha256": "2e6f77b64e7a97e8d06367c735c92d7912567556a5d61f32689cd906f1d7efd4"
+  },
+  "futures/um/monthly/klines/BTCUSDT_260626/1h/BTCUSDT_260626-1h-2026-03.zip": {
+    "bytes": 32304,
+    "sha256": "ad5a88945bb14359a942c1acd9ee914b7136dcf9df0f99b0ff4d6db069f28b8a"
+  },
+  "futures/um/monthly/klines/BTCUSDT_260626/1h/BTCUSDT_260626-1h-2026-04.zip": {
+    "bytes": 31039,
+    "sha256": "9826a82a0618257cd4ea8b455c292a96efb9e61d0f5bf1e6264a638f6f0e2cbd"
+  },
+  "futures/um/monthly/klines/BTCUSDT_260626/1h/BTCUSDT_260626-1h-2026-05.zip": {
+    "bytes": 31906,
+    "sha256": "60f31622e21044807e181d5748069f14492c83fb9cfa1337bbaa90f035eade50"
+  },
+  "futures/um/monthly/klines/BTCUSDT_260626/1h/BTCUSDT_260626-1h-2026-06.zip": {
+    "bytes": 26843,
+    "sha256": "feebf183ba473d8bed90f3477a61c2f6f88b50a5c7de36df7a35d8e5933502c7"
+  },
+  "futures/um/monthly/klines/BTCUSDT_260925/1h/BTCUSDT_260925-1h-2026-03.zip": {
+    "bytes": 5151,
+    "sha256": "8cca18fd824260f63fb575ccdab9e17613bb4eacfcbbf5ed9c35340b8ef0735b"
+  },
+  "futures/um/monthly/klines/BTCUSDT_260925/1h/BTCUSDT_260925-1h-2026-04.zip": {
+    "bytes": 30774,
+    "sha256": "d13acd844934911b5acb7a7b541d85cb4c7ed43a3438268a989544528df43ec3"
+  },
+  "futures/um/monthly/klines/BTCUSDT_260925/1h/BTCUSDT_260925-1h-2026-05.zip": {
+    "bytes": 31480,
+    "sha256": "9f549ebec18563807b8414b70292a35fe0d5d9aa17c175655ba311333930612f"
+  },
+  "futures/um/monthly/klines/BTCUSDT_260925/1h/BTCUSDT_260925-1h-2026-06.zip": {
+    "bytes": 31196,
+    "sha256": "360fbffd2287f8609d1cbe662a934601ca17473f11157bb9d26b211257960e7f"
+  },
+  "futures/um/monthly/klines/BTCUSDT_260925/1h/BTCUSDT_260925-1h-2026-07.zip": {
+    "bytes": 31402,
+    "sha256": "7acdec89d5338d624b1e840ca4da83aaf58e4da495aa449316d74681d28c9e74"
+  },
+  "futures/um/monthly/klines/BTCUSDT_260925/1h/BTCUSDT_260925-1h-2026-08.zip": {
+    "bytes": 31579,
+    "sha256": "920a7c4799f4b18770b6008a1bbb565e040bc13de415ab84df32bcd751ed13a3"
+  },
+  "futures/um/monthly/klines/BTCUSDT_260925/1h/BTCUSDT_260925-1h-2026-09.zip": {
+    "bytes": 25650,
+    "sha256": "ea0392e936e8028d1bfde996123850474d22508b2690584b9e77de6c884fee14"
+  },
+  "futures/um/monthly/klines/BTCUSDT_261225/1h/BTCUSDT_261225-1h-2026-06.zip": {
+    "bytes": 5094,
+    "sha256": "974501774514365ce6c0ab60b371e41a1fcef453a542e0ba9a65732705fe15bd"
+  },
+  "futures/um/monthly/klines/BTCUSDT_261225/1h/BTCUSDT_261225-1h-2026-07.zip": {
+    "bytes": 30952,
+    "sha256": "1ed87036ea23f263891b8c1d570c726dfd8791a5fb0ca23cc6b3b8d5e8b86008"
+  },
+  "futures/um/monthly/klines/BTCUSDT_261225/1h/BTCUSDT_261225-1h-2026-08.zip": {
+    "bytes": 30944,
+    "sha256": "3f89f8b51fdedf7dac379551e253bc7af735abcbce1cc8acc0e9c1ae235dbd52"
+  },
+  "futures/um/monthly/klines/BTCUSDT_261225/1h/BTCUSDT_261225-1h-2026-09.zip": {
+    "bytes": 30549,
+    "sha256": "203a3dd4c847cf82be1fb5769b6fea2f6369cac5215920c9203e12894ea6a2f0"
+  },
+  "futures/um/monthly/klines/BTCUSDT_261225/1h/BTCUSDT_261225-1h-2026-10.zip": {
+    "bytes": 31947,
+    "sha256": "d3490468ef72c7b44b9c434674fe83dec4080b6ba8b636f63cb883f2ed7b0214"
+  },
+  "futures/um/monthly/klines/BTCUSDT_261225/1h/BTCUSDT_261225-1h-2026-11.zip": {
+    "bytes": 31040,
+    "sha256": "63cfe3e0574024df40f23ac66d4cb0feab5c7969f3aa756ff50e1eff547f5f69"
+  },
+  "futures/um/monthly/klines/BTCUSDT_270326/1h/BTCUSDT_270326-1h-2026-09.zip": {
+    "bytes": 5915,
+    "sha256": "86ff6de6008bd734a273453156988cb0b886609b44167ac9b2b0511a9319ee02"
+  },
+  "futures/um/monthly/klines/BTCUSDT_270326/1h/BTCUSDT_270326-1h-2026-10.zip": {
+    "bytes": 30529,
+    "sha256": "9fa7ec5e4f2cf9fa61fb0e24aa2f056d325e015ea9d1df8259bf700e57998faa"
+  },
+  "futures/um/monthly/klines/BTCUSDT_270326/1h/BTCUSDT_270326-1h-2026-11.zip": {
+    "bytes": 30425,
+    "sha256": "1c81e299b6e6e39de33004719bf7df807cedbbf4b57389d3ca4a43284e31f264"
+  },
+  "futures/um/monthly/klines/ETHUSDT_250328/1h/ETHUSDT_250328-1h-2025-01.zip": {
+    "bytes": 34117,
+    "sha256": "f4f75023e53a8b180af78de6c189c0a15af5b584187303702518e6caa92e2928"
+  },
+  "futures/um/monthly/klines/ETHUSDT_250328/1h/ETHUSDT_250328-1h-2025-02.zip": {
+    "bytes": 31179,
+    "sha256": "58e797e986adcdb0f146a2cf58b033e093c770fb79c050d1f9e45830a6899665"
+  },
+  "futures/um/monthly/klines/ETHUSDT_250328/1h/ETHUSDT_250328-1h-2025-03.zip": {
+    "bytes": 30405,
+    "sha256": "946ed46fb6cd625577000eeb9299f6ad162ac3bbf0b90903075c97b9bfa3f296"
+  },
+  "futures/um/monthly/klines/ETHUSDT_250627/1h/ETHUSDT_250627-1h-2025-01.zip": {
+    "bytes": 33715,
+    "sha256": "d095288ddef6fe7b9b5a741df673a17c2d0e6b8bf3b4a0d792ca6563442ebb9c"
+  },
+  "futures/um/monthly/klines/ETHUSDT_250627/1h/ETHUSDT_250627-1h-2025-02.zip": {
+    "bytes": 30561,
+    "sha256": "ce306644a0cafa679571ef8377caf71b3f4962c71f4ba062865a9c6a35e033f9"
+  },
+  "futures/um/monthly/klines/ETHUSDT_250627/1h/ETHUSDT_250627-1h-2025-03.zip": {
+    "bytes": 33630,
+    "sha256": "d6bb8b62b995f6ad294612fbc241b58ae6fb0178f8d42f37c383ea87c1347dc6"
+  },
+  "futures/um/monthly/klines/ETHUSDT_250627/1h/ETHUSDT_250627-1h-2025-04.zip": {
+    "bytes": 32956,
+    "sha256": "75f67b8bb6f29dd39ca0e2b7a9abc5c10b555cb3c29b4b5618aa76ea41e83e9e"
+  },
+  "futures/um/monthly/klines/ETHUSDT_250627/1h/ETHUSDT_250627-1h-2025-05.zip": {
+    "bytes": 34476,
+    "sha256": "e127e7b886ad911c6f8dd5a75e93b67da3d3a3269740a60f095bea8ce67ea83a"
+  },
+  "futures/um/monthly/klines/ETHUSDT_250627/1h/ETHUSDT_250627-1h-2025-06.zip": {
+    "bytes": 29339,
+    "sha256": "435f6370bd89b770f734bc0c0e42ece56c318046df0330dbbdcbf271897f28e5"
+  },
+  "futures/um/monthly/klines/ETHUSDT_250926/1h/ETHUSDT_250926-1h-2025-03.zip": {
+    "bytes": 4321,
+    "sha256": "18eaa480b3e949ad5311300b820434514ce30a82612192e0f78bc16a6b5903c9"
+  },
+  "futures/um/monthly/klines/ETHUSDT_250926/1h/ETHUSDT_250926-1h-2025-04.zip": {
+    "bytes": 32269,
+    "sha256": "e5e0c2b95975b0cb3ae51b280da4cd6ea0156cfc887d659d83db66ef13c73a80"
+  },
+  "futures/um/monthly/klines/ETHUSDT_250926/1h/ETHUSDT_250926-1h-2025-05.zip": {
+    "bytes": 33758,
+    "sha256": "ee520e1f36292a2a1a80c8ca728a91fc543e5447f79e08a2b653b72e7946d276"
+  },
+  "futures/um/monthly/klines/ETHUSDT_250926/1h/ETHUSDT_250926-1h-2025-06.zip": {
+    "bytes": 32569,
+    "sha256": "b8acb6b94850b155fcba9c9dab0c6f33a3d49ad3d6ef0f6b7eeb3cd61920a433"
+  },
+  "futures/um/monthly/klines/ETHUSDT_250926/1h/ETHUSDT_250926-1h-2025-07.zip": {
+    "bytes": 34289,
+    "sha256": "e2d6eac44dcd1e2fac8c9b4e6fbf4647d45bce50fa7e49890a82aed4d2e5a9ef"
+  },
+  "futures/um/monthly/klines/ETHUSDT_250926/1h/ETHUSDT_250926-1h-2025-08.zip": {
+    "bytes": 34813,
+    "sha256": "963b4ccbef9ebb9b91c3949eb626f08161b5694fac87dcab3852a8256da5a590"
+  },
+  "futures/um/monthly/klines/ETHUSDT_250926/1h/ETHUSDT_250926-1h-2025-09.zip": {
+    "bytes": 28034,
+    "sha256": "c688989fac3b3fd25710e791544f63c43e4ee94c0232d370f5a8c30f3439e84f"
+  },
+  "futures/um/monthly/klines/ETHUSDT_251226/1h/ETHUSDT_251226-1h-2025-06.zip": {
+    "bytes": 4247,
+    "sha256": "381935c68ab9315c5dad490af9862031d0c1536e04b24542a512754136dcd7a2"
+  },
+  "futures/um/monthly/klines/ETHUSDT_251226/1h/ETHUSDT_251226-1h-2025-07.zip": {
+    "bytes": 34020,
+    "sha256": "723a958930d7cbadd042a666ea86ab0b170836a977b4bd945616da085868cfe5"
+  },
+  "futures/um/monthly/klines/ETHUSDT_251226/1h/ETHUSDT_251226-1h-2025-08.zip": {
+    "bytes": 34407,
+    "sha256": "a593080c293c3040546ba3faae0a280291025437bff1b888385d026a27e42332"
+  },
+  "futures/um/monthly/klines/ETHUSDT_251226/1h/ETHUSDT_251226-1h-2025-09.zip": {
+    "bytes": 32546,
+    "sha256": "6c8ae3ba745b044fef8399df0b683da01c49e18d8e80d3d4f93f7e5ef9099a70"
+  },
+  "futures/um/monthly/klines/ETHUSDT_251226/1h/ETHUSDT_251226-1h-2025-10.zip": {
+    "bytes": 34230,
+    "sha256": "8bc5d280575776ea9d31f4c0026910e074cada1a2dca9d1efc6a9d20ecf83ce8"
+  },
+  "futures/um/monthly/klines/ETHUSDT_251226/1h/ETHUSDT_251226-1h-2025-11.zip": {
+    "bytes": 33218,
+    "sha256": "fd4e0a14287942d5d9d60d97182000eaa7a1252bdf5cba2e54b0697f44488c9f"
+  },
+  "futures/um/monthly/klines/ETHUSDT_251226/1h/ETHUSDT_251226-1h-2025-12.zip": {
+    "bytes": 28886,
+    "sha256": "145f7f1c2c8b04a4c15561bb0cbf0bad511705dcdf6d8857138ebdfd1e72c9af"
+  },
+  "futures/um/monthly/klines/ETHUSDT_260327/1h/ETHUSDT_260327-1h-2025-09.zip": {
+    "bytes": 5365,
+    "sha256": "bfd867e3be7b2cdac1516166aa91d05ca903ed652da44cc099c7d381f5821ea7"
+  },
+  "futures/um/monthly/klines/ETHUSDT_260327/1h/ETHUSDT_260327-1h-2025-10.zip": {
+    "bytes": 33606,
+    "sha256": "47ef3fd9c113a1a1c25371d6c0f35c77645531e0ffa8f85b49c81511af7a805c"
+  },
+  "futures/um/monthly/klines/ETHUSDT_260327/1h/ETHUSDT_260327-1h-2025-11.zip": {
+    "bytes": 32532,
+    "sha256": "34f82ed70fc00ed6fcbe3d1b6ddfe4d536a4f9c808fda251e35d336193fb8096"
+  },
+  "futures/um/monthly/klines/ETHUSDT_260327/1h/ETHUSDT_260327-1h-2025-12.zip": {
+    "bytes": 32786,
+    "sha256": "12f31ad4d15ab6f1e517d7ddcf164a885f51f7a784d6b1d1dae1cf05d288eff0"
+  },
+  "futures/um/monthly/klines/ETHUSDT_260327/1h/ETHUSDT_260327-1h-2026-01.zip": {
+    "bytes": 33026,
+    "sha256": "ae11f3961eb85f34fc10dd409c5d81c40ab6f65bd48cbf06e6a1929bdaf2f791"
+  },
+  "futures/um/monthly/klines/ETHUSDT_260327/1h/ETHUSDT_260327-1h-2026-02.zip": {
+    "bytes": 30530,
+    "sha256": "03d2661832f32bad4d701f463bf6c32314df7afb7bc3404fab30254c82d05a9c"
+  },
+  "futures/um/monthly/klines/ETHUSDT_260327/1h/ETHUSDT_260327-1h-2026-03.zip": {
+    "bytes": 29630,
+    "sha256": "cf56ebcdcd1483996d36d62da0319b2c75b9d393023768c10691c9aaaa578bfc"
+  },
+  "futures/um/monthly/klines/ETHUSDT_260626/1h/ETHUSDT_260626-1h-2025-12.zip": {
+    "bytes": 6290,
+    "sha256": "ce2634c24b955d5552f6055b57d50210436f4ae49e927d378f65e38b50037016"
+  },
+  "futures/um/monthly/klines/ETHUSDT_260626/1h/ETHUSDT_260626-1h-2026-01.zip": {
+    "bytes": 32676,
+    "sha256": "1c08a92e0f466901129839d7f38984b76fcecc45736bb44e1f5b8050a98676e7"
+  },
+  "futures/um/monthly/klines/ETHUSDT_260626/1h/ETHUSDT_260626-1h-2026-02.zip": {
+    "bytes": 30183,
+    "sha256": "23341d5b3d99e8ae32c61ce705ea523edeb5332c454d5ccd7c04a0d464146171"
+  },
+  "futures/um/monthly/klines/ETHUSDT_260626/1h/ETHUSDT_260626-1h-2026-03.zip": {
+    "bytes": 33077,
+    "sha256": "45e2f38126fa351cdec47b36fa42d7eafd0f6cb2ce213383f9067de05d21e61f"
+  },
+  "futures/um/monthly/klines/ETHUSDT_260626/1h/ETHUSDT_260626-1h-2026-04.zip": {
+    "bytes": 31953,
+    "sha256": "cb1a67d092acd8a563ae68fb0d19b1e57e7b75324b92950a0c9aa1a1c0c55959"
+  },
+  "futures/um/monthly/klines/ETHUSDT_260626/1h/ETHUSDT_260626-1h-2026-05.zip": {
+    "bytes": 32688,
+    "sha256": "e7ad59a776b9a7ef8fc30461fb5a160bfdd132ed8164ed5f27e1b85732c3f05a"
+  },
+  "futures/um/monthly/klines/ETHUSDT_260626/1h/ETHUSDT_260626-1h-2026-06.zip": {
+    "bytes": 27378,
+    "sha256": "ec032989476d88c6a9d5a10573a58813623d164bed32e38ee5f5ad5397b908c1"
+  },
+  "futures/um/monthly/klines/ETHUSDT_260925/1h/ETHUSDT_260925-1h-2026-03.zip": {
+    "bytes": 5200,
+    "sha256": "634f9c7c30a926ef8a2332222f0d5b445900f387d50ea30cedb9fa1e39f3321d"
+  },
+  "futures/um/monthly/klines/ETHUSDT_260925/1h/ETHUSDT_260925-1h-2026-04.zip": {
+    "bytes": 31335,
+    "sha256": "4dac3d30167f4fe1ee1db28009a7b19c3bd817862d2bd2ff9cacbf7a5b4a6821"
+  },
+  "futures/um/monthly/klines/ETHUSDT_260925/1h/ETHUSDT_260925-1h-2026-05.zip": {
+    "bytes": 31893,
+    "sha256": "34d4f0befc37bcc6952f3bca75b1a28417d26d9e6f135e1827cd2dea1d844949"
+  },
+  "futures/um/monthly/klines/ETHUSDT_260925/1h/ETHUSDT_260925-1h-2026-06.zip": {
+    "bytes": 31701,
+    "sha256": "ada197cbc325df10f8a6d96a2f7598ba51cb1782d4b836d80b009eb095c1c7de"
+  },
+  "futures/um/monthly/klines/ETHUSDT_260925/1h/ETHUSDT_260925-1h-2026-07.zip": {
+    "bytes": 32477,
+    "sha256": "af542a755287e958ab456b116d520a67c0564816583a8ba767412c567ea13a7e"
+  },
+  "futures/um/monthly/klines/ETHUSDT_260925/1h/ETHUSDT_260925-1h-2026-08.zip": {
+    "bytes": 32322,
+    "sha256": "cd2a0d0f77fc3f03a72975ef5349f991e431dc56c936c62e238bc6193dd84141"
+  },
+  "futures/um/monthly/klines/ETHUSDT_260925/1h/ETHUSDT_260925-1h-2026-09.zip": {
+    "bytes": 26578,
+    "sha256": "9bcab9cddc4f249ce80a063c2c26abbca4c8b43dd03bceb3874af566ed85a608"
+  },
+  "futures/um/monthly/klines/ETHUSDT_261225/1h/ETHUSDT_261225-1h-2026-06.zip": {
+    "bytes": 5099,
+    "sha256": "ff5d1d4974bc99d01a962f3c61dd01056afa2e2f83004c9bc291cc4c087e686e"
+  },
+  "futures/um/monthly/klines/ETHUSDT_261225/1h/ETHUSDT_261225-1h-2026-07.zip": {
+    "bytes": 31155,
+    "sha256": "4ef0b71cb54a12f3fae3a6080162d798e756bafb3de8a2a970700925a8adcc2d"
+  },
+  "futures/um/monthly/klines/ETHUSDT_261225/1h/ETHUSDT_261225-1h-2026-08.zip": {
+    "bytes": 31030,
+    "sha256": "cb90c43445b0f89ad45e004d7fdb98f2753166d518e5dc155cd8848adc97c983"
+  },
+  "futures/um/monthly/klines/ETHUSDT_261225/1h/ETHUSDT_261225-1h-2026-09.zip": {
+    "bytes": 31202,
+    "sha256": "c32babc1ccc27efd7686df9aa7d431e1523ed6d005890afcbc770cccf180cdc4"
+  },
+  "futures/um/monthly/klines/ETHUSDT_261225/1h/ETHUSDT_261225-1h-2026-10.zip": {
+    "bytes": 32905,
+    "sha256": "3e22f483ece19a7b29e1f9841e6d778e2172b1e160b31961a2abfa776877fc14"
+  },
+  "futures/um/monthly/klines/ETHUSDT_261225/1h/ETHUSDT_261225-1h-2026-11.zip": {
+    "bytes": 31431,
+    "sha256": "717a685dbf38702148799c1fd320a7062f8debd99eed1a858e63d9166bc3b994"
+  },
+  "futures/um/monthly/klines/ETHUSDT_270326/1h/ETHUSDT_270326-1h-2026-09.zip": {
+    "bytes": 5956,
+    "sha256": "cd61223bede940803daab2df4d2fd6e4427be6cc92f6a6ca87da2a23182e7905"
+  },
+  "futures/um/monthly/klines/ETHUSDT_270326/1h/ETHUSDT_270326-1h-2026-10.zip": {
+    "bytes": 30666,
+    "sha256": "2a1f08edc0db44344675c1922bb714241658f583a0202980a413b1e1d3309dd8"
+  },
+  "futures/um/monthly/klines/ETHUSDT_270326/1h/ETHUSDT_270326-1h-2026-11.zip": {
+    "bytes": 30605,
+    "sha256": "0caad9006237614626791bae2f836666521c850889839ff2c38aad449cd0f6fd"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_250328/1h/BTCUSDT_250328-1h-2025-01.zip": {
+    "bytes": 25821,
+    "sha256": "34218d38f6ad9e1631ddfd46e01388de5e936553342ed58264bca02dfc57e3bf"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_250328/1h/BTCUSDT_250328-1h-2025-02.zip": {
+    "bytes": 22826,
+    "sha256": "df90c338c0043567c25e832397c2c6d0c76fe91f4438f3218aab154abad7d72e"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_250328/1h/BTCUSDT_250328-1h-2025-03.zip": {
+    "bytes": 23187,
+    "sha256": "c629c80c1ec878134dbee954681096ac2c5641a000a18f42e011ec8e9575c18a"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_250627/1h/BTCUSDT_250627-1h-2025-01.zip": {
+    "bytes": 25859,
+    "sha256": "95537904de2c2cf05859e783597b166b17b8a479bd101d95804ffd598b846ca8"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_250627/1h/BTCUSDT_250627-1h-2025-02.zip": {
+    "bytes": 22908,
+    "sha256": "cd16bf2842c7e90c48cc0b68d627b496595b15b22c23117fded7acdf0aa0d64d"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_250627/1h/BTCUSDT_250627-1h-2025-03.zip": {
+    "bytes": 25251,
+    "sha256": "0f98a34cad332549225e66d2575f0a489ad7ba44f20bb3ba2317380bd76f1b48"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_250627/1h/BTCUSDT_250627-1h-2025-04.zip": {
+    "bytes": 24765,
+    "sha256": "88dfad86faf3722fe7418b72073c7136274935cbe3691cf2295d62417684b312"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_250627/1h/BTCUSDT_250627-1h-2025-05.zip": {
+    "bytes": 26011,
+    "sha256": "961e4653a46bc89f2a1eccac31fc8f0df0f476d74c835bd81905c0dba063ed10"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_250627/1h/BTCUSDT_250627-1h-2025-06.zip": {
+    "bytes": 22968,
+    "sha256": "1c36326420b33608260a9f59bac721904b0bdf7c008293498a49c47f187460ec"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_250926/1h/BTCUSDT_250926-1h-2025-03.zip": {
+    "bytes": 3401,
+    "sha256": "308448eaea7cce9b754011af6ccc598abb2fc7ed3ee4f541032c8c495f705218"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_250926/1h/BTCUSDT_250926-1h-2025-04.zip": {
+    "bytes": 24689,
+    "sha256": "11a5c8f42a65ce28111a0a25d71363fae0b03879e40690de58bd40c1489a2aa1"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_250926/1h/BTCUSDT_250926-1h-2025-05.zip": {
+    "bytes": 26233,
+    "sha256": "f4dc7d73242a347c9dee3dd371f6f0e798f5f2112e3b79fd67a1363e901643c9"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_250926/1h/BTCUSDT_250926-1h-2025-06.zip": {
+    "bytes": 25161,
+    "sha256": "8570a06c468c999e83d98070f5d2cf0555f44a67e2787517780a2d053550eb09"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_250926/1h/BTCUSDT_250926-1h-2025-07.zip": {
+    "bytes": 26065,
+    "sha256": "c605a854da901949716af6981a039948b34fde149185937934e2cd3e6ef94e99"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_250926/1h/BTCUSDT_250926-1h-2025-08.zip": {
+    "bytes": 26160,
+    "sha256": "ee8c0b87c04b3095507cfdf5fe76067ceba514044e56da935e6482862952fd98"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_250926/1h/BTCUSDT_250926-1h-2025-09.zip": {
+    "bytes": 22152,
+    "sha256": "9adb9c6649c40ce9938b593f1743fdbce3c029a0f5d97283a2baddd9a29e1bfb"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_251226/1h/BTCUSDT_251226-1h-2025-06.zip": {
+    "bytes": 3431,
+    "sha256": "5cff25d7a731e87f36d1db1cdd39c74a8f6701d4037dddf8f33e530afd45716f"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_251226/1h/BTCUSDT_251226-1h-2025-07.zip": {
+    "bytes": 25914,
+    "sha256": "23825c74b47fb7d97dd39e06d559c7b5af885f5fe4f802049ecc59da557cb512"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_251226/1h/BTCUSDT_251226-1h-2025-08.zip": {
+    "bytes": 26263,
+    "sha256": "08f82f96beb7c8ee142fc85e15498201a37a734c7adb30d56676ba68294508cf"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_251226/1h/BTCUSDT_251226-1h-2025-09.zip": {
+    "bytes": 24862,
+    "sha256": "329a8ab4ad4a2b53ea492a3586ab0b3d1f539e05c9e7b0ed97ae801a309633e5"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_251226/1h/BTCUSDT_251226-1h-2025-10.zip": {
+    "bytes": 25779,
+    "sha256": "06c8ef711b905ef6e55dd4f5df89778b5432fbc91bb9122349142e1f68f5bdff"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_251226/1h/BTCUSDT_251226-1h-2025-11.zip": {
+    "bytes": 24958,
+    "sha256": "c400172727d7c9d9f17fb14d6cee27bd4d3349e52890379d9aa7357617ebf7db"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_251226/1h/BTCUSDT_251226-1h-2025-12.zip": {
+    "bytes": 25135,
+    "sha256": "6fdfa3640e32a533aa67a224080ac80c50689ab6f779bdeba05a2184095c057d"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_260327/1h/BTCUSDT_260327-1h-2025-09.zip": {
+    "bytes": 4206,
+    "sha256": "647fa05b7619946f1984381e02ad99101064adbc81857c078c29f88d1979f6df"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_260327/1h/BTCUSDT_260327-1h-2025-10.zip": {
+    "bytes": 25706,
+    "sha256": "aa47c2eb10e0c37e6b737f36b0dbffa3e774d84d4ba9b98949438eb0caa2bcb0"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_260327/1h/BTCUSDT_260327-1h-2025-11.zip": {
+    "bytes": 25149,
+    "sha256": "2025d07f4f6aef5837dad353025219cb803f84f0da0ae4473c73000bf785dbe9"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_260327/1h/BTCUSDT_260327-1h-2025-12.zip": {
+    "bytes": 25397,
+    "sha256": "61c41a3a929b1c64a9efb59ae8cccb10e6cbd87c39b8f2359aba820b04eb06fa"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_260327/1h/BTCUSDT_260327-1h-2026-01.zip": {
+    "bytes": 25430,
+    "sha256": "450e80996122d0cd39c0abad3db8b2d96db140fe36ed5b03aab9f2b51f8f4ce2"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_260327/1h/BTCUSDT_260327-1h-2026-02.zip": {
+    "bytes": 23286,
+    "sha256": "7aaa038a00f3df5d16d43e3472459fcd07d1f6248a07c0c7357ea8602d304443"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_260327/1h/BTCUSDT_260327-1h-2026-03.zip": {
+    "bytes": 25827,
+    "sha256": "197f2d4f54942b5de54e90435ae95bef396a6ae93abd3bfb7880c5cb67290b61"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_260626/1h/BTCUSDT_260626-1h-2025-12.zip": {
+    "bytes": 5026,
+    "sha256": "e4269699c9d06a5c579c1c2e046f357582bf5442876baea77fb52bcd5028e7ac"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_260626/1h/BTCUSDT_260626-1h-2026-01.zip": {
+    "bytes": 25440,
+    "sha256": "1bc5ac24eb2a30d10f76a95894daecc2036f7146baeaef8e6e80b8eeec1c1c1c"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_260626/1h/BTCUSDT_260626-1h-2026-02.zip": {
+    "bytes": 23252,
+    "sha256": "3aebce131b9610e7a834f1c224d3bfef501c9cb33e2e8470766a73391a213c30"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_260626/1h/BTCUSDT_260626-1h-2026-03.zip": {
+    "bytes": 25979,
+    "sha256": "bfde10aa8c4f1b31b90603df7911c981d981948470008b663a0a1dfb49a84c85"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_260626/1h/BTCUSDT_260626-1h-2026-04.zip": {
+    "bytes": 24575,
+    "sha256": "3b61301cda6e8eab5c050258deae6f37edfbff52356362e19430be6b33332e74"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_260626/1h/BTCUSDT_260626-1h-2026-05.zip": {
+    "bytes": 25492,
+    "sha256": "034c39595d6a7795edcb02c17d6549da44a213420a32342df6d5c7d48054638a"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_260626/1h/BTCUSDT_260626-1h-2026-06.zip": {
+    "bytes": 21759,
+    "sha256": "47e90498f1478b60ad14b23116b72e95eed9449b3b0422603deee06bbd080208"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_260925/1h/BTCUSDT_260925-1h-2026-03.zip": {
+    "bytes": 4272,
+    "sha256": "e4337f5229ed89bb60be53d2d95dc449b76f5e1b8ebfaa3c438dea4384f8c5e0"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_260925/1h/BTCUSDT_260925-1h-2026-04.zip": {
+    "bytes": 24977,
+    "sha256": "6a4f15346e87317f9a2761eae65841f84dbf51684b70d681f09614fa4d9796e1"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_260925/1h/BTCUSDT_260925-1h-2026-05.zip": {
+    "bytes": 25770,
+    "sha256": "72c7cc5e794c80cbb61e8234e0af27f15f065bca65fe50ae360848d98bc96e7e"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_260925/1h/BTCUSDT_260925-1h-2026-06.zip": {
+    "bytes": 24367,
+    "sha256": "261ba53d72ca56af7e37c78faf6f11bb75d4729f746f968786b1b12faa0e7db6"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_260925/1h/BTCUSDT_260925-1h-2026-07.zip": {
+    "bytes": 24986,
+    "sha256": "3c296daa35cf046e335ebccc3744008719a842692a765968262047e827daa81a"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_260925/1h/BTCUSDT_260925-1h-2026-08.zip": {
+    "bytes": 25022,
+    "sha256": "3f007a414449a8b87009ead8c59ecefe0bfaa6482f8dcc7a70bdff4d9a7ede3e"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_260925/1h/BTCUSDT_260925-1h-2026-09.zip": {
+    "bytes": 21311,
+    "sha256": "e24341b08b3181bcddf4f3d9915f21a4c52d4719f18cb67eaf12f3eb68d2c589"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_261225/1h/BTCUSDT_261225-1h-2026-06.zip": {
+    "bytes": 3576,
+    "sha256": "c81093b716a8044b30988f9493b5a477561b4ce6d332319da7570b30b2357139"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_261225/1h/BTCUSDT_261225-1h-2026-07.zip": {
+    "bytes": 24910,
+    "sha256": "bc20e311cdbbd3ca8df1bd642c3512dd6da777d9672fcd74b08943e92efa2679"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_261225/1h/BTCUSDT_261225-1h-2026-08.zip": {
+    "bytes": 24843,
+    "sha256": "a84652c545b10a05a1b00889c051cb76219a19708b1f14e6ce7d8f9319134c8c"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_261225/1h/BTCUSDT_261225-1h-2026-09.zip": {
+    "bytes": 24451,
+    "sha256": "01fe08030e3d2d8cfb8eab7d07f79971b92edc4bfc7f8c2a9ee4d32c15dfcdc7"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_261225/1h/BTCUSDT_261225-1h-2026-10.zip": {
+    "bytes": 24805,
+    "sha256": "f89d54453e0aa90f6f0a2aaaa2778a1d3c78df1f0d7c32d1483d90d18f2a1245"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_261225/1h/BTCUSDT_261225-1h-2026-11.zip": {
+    "bytes": 24776,
+    "sha256": "fd652f41c06e688c7673698c7138f2f8ac83369579803f034027d12ebf7b0752"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_270326/1h/BTCUSDT_270326-1h-2026-09.zip": {
+    "bytes": 5111,
+    "sha256": "8d737df9dfb46f2fcc24734cdee470103d83298a49a35ba8e8b89dffb777290f"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_270326/1h/BTCUSDT_270326-1h-2026-10.zip": {
+    "bytes": 25232,
+    "sha256": "d9f04fdf48e51d66dfdf12413dc5bfb9b08933be78c4b58d3e9014858237f476"
+  },
+  "futures/um/monthly/markPriceKlines/BTCUSDT_270326/1h/BTCUSDT_270326-1h-2026-11.zip": {
+    "bytes": 25057,
+    "sha256": "7aec4c822f9267146d3af9cf5b520f9ae788d83dacb0b6c171ab3f3949ac54ab"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_250328/1h/ETHUSDT_250328-1h-2025-01.zip": {
+    "bytes": 23686,
+    "sha256": "9e36fa30c554418af93ad178849906719e94194c5b8c55da8b2b5dd50b195ddb"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_250328/1h/ETHUSDT_250328-1h-2025-02.zip": {
+    "bytes": 20903,
+    "sha256": "eea5cef75f5b969b43dea7d63a3e45916d1ab3bfb0a80fd2270846d0c39dd75a"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_250328/1h/ETHUSDT_250328-1h-2025-03.zip": {
+    "bytes": 21255,
+    "sha256": "337d2fb382f2d46b893bcdb83d94aa019ca5a9e26a7b6b0c75b4f685bd7066cf"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_250627/1h/ETHUSDT_250627-1h-2025-01.zip": {
+    "bytes": 23623,
+    "sha256": "eb163036da687809911fb7901a73d302950f35361beb4014e119e1b745de1fc5"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_250627/1h/ETHUSDT_250627-1h-2025-02.zip": {
+    "bytes": 20958,
+    "sha256": "57ac73ed920715583c910bc3cc0854cad336b4ff71ef5e9c359db5bfc3c4408f"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_250627/1h/ETHUSDT_250627-1h-2025-03.zip": {
+    "bytes": 23038,
+    "sha256": "68d7497567c877175b896651d97da77965047577047a40147738bd8c57f19860"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_250627/1h/ETHUSDT_250627-1h-2025-04.zip": {
+    "bytes": 22739,
+    "sha256": "4a5ce541268edcb920967fa12ae718eaaadf7ede91f734162032121d33493912"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_250627/1h/ETHUSDT_250627-1h-2025-05.zip": {
+    "bytes": 24182,
+    "sha256": "2f15ad8ad5963edc2dd34af9d49c8c6b60ad14695d8a68984de07b6b74317659"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_250627/1h/ETHUSDT_250627-1h-2025-06.zip": {
+    "bytes": 21222,
+    "sha256": "a44db1253748a88df4617b88e6e5f38224169c5614a24fea9e4de86b72b3559e"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_250926/1h/ETHUSDT_250926-1h-2025-03.zip": {
+    "bytes": 3138,
+    "sha256": "a95aa57105be57ab4d2926401abd5a0d5bce9c98b501993006e7688e902941fa"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_250926/1h/ETHUSDT_250926-1h-2025-04.zip": {
+    "bytes": 22611,
+    "sha256": "e35b9b7b07f3aa9522e41ca9fac8d8d7efd1ff60e1fe733dc0739e797c8973a0"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_250926/1h/ETHUSDT_250926-1h-2025-05.zip": {
+    "bytes": 24341,
+    "sha256": "5d2fbdae0acc671b2ea140dd21db5e873df8b82fb24d9a898c72e84a4e7f8711"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_250926/1h/ETHUSDT_250926-1h-2025-06.zip": {
+    "bytes": 23166,
+    "sha256": "9a26beeeafe8d5abd1b115d6dcecf6706b37caef86ca2556c413d7765b7f2102"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_250926/1h/ETHUSDT_250926-1h-2025-07.zip": {
+    "bytes": 24452,
+    "sha256": "eecf7368ac08c9b7084369fcf578bdb30fd3e079c85f938b71d53ce0f48246d0"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_250926/1h/ETHUSDT_250926-1h-2025-08.zip": {
+    "bytes": 24906,
+    "sha256": "673d372748f9d9b3e1cfeb0d1cc11491c5e8b44612b40bafdb22ad14ac17f1cc"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_250926/1h/ETHUSDT_250926-1h-2025-09.zip": {
+    "bytes": 20811,
+    "sha256": "aa4b1ef1e82607f048957963ca4b7b44b2d200bb544450893cb71ac24f1ca51b"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_251226/1h/ETHUSDT_251226-1h-2025-06.zip": {
+    "bytes": 3160,
+    "sha256": "7f0ea16fb0c126fbb5ca94511f71a69291cf2c83f4cf889348b8d00a032b8f56"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_251226/1h/ETHUSDT_251226-1h-2025-07.zip": {
+    "bytes": 24363,
+    "sha256": "1e7177cc4bd52a80c51dd93b8bf7be350c680b6f3668f35502a70142a60bcb8f"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_251226/1h/ETHUSDT_251226-1h-2025-08.zip": {
+    "bytes": 24905,
+    "sha256": "32ae19ef56e1e371c7f1f67b2098b91891cfb50fdff79b5573775a525ed6336a"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_251226/1h/ETHUSDT_251226-1h-2025-09.zip": {
+    "bytes": 23409,
+    "sha256": "7039433281dad42d97d1a1be4f5f2238609d65164460f452280b230f30725d01"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_251226/1h/ETHUSDT_251226-1h-2025-10.zip": {
+    "bytes": 24182,
+    "sha256": "2bd97ffabaf180c3aa914ecd85137f2f2f8dab129767302d5b2f638fd48803a2"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_251226/1h/ETHUSDT_251226-1h-2025-11.zip": {
+    "bytes": 23270,
+    "sha256": "e513cbeb7abea104daa93de7fd6c07c45b2c01617abdb61bc579e157b4f07b40"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_251226/1h/ETHUSDT_251226-1h-2025-12.zip": {
+    "bytes": 23537,
+    "sha256": "9ff0dadfcd53b31886e47111090bbfdd998eae22f62ec7916331909c247f449b"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_260327/1h/ETHUSDT_260327-1h-2025-09.zip": {
+    "bytes": 4030,
+    "sha256": "66cacbe7425595a32ded203caaf8371e3765c2bb184e8cff0ddcb353ca7caaa0"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_260327/1h/ETHUSDT_260327-1h-2025-10.zip": {
+    "bytes": 24095,
+    "sha256": "77576bcc712f1903700a646ea8c1e31e01074651497324db54b4dd3249f2a389"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_260327/1h/ETHUSDT_260327-1h-2025-11.zip": {
+    "bytes": 23427,
+    "sha256": "a28acc39dc5b54d0b3b7b37a159e2094fa2f90b40a94aecdccad64fc0a62aeb0"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_260327/1h/ETHUSDT_260327-1h-2025-12.zip": {
+    "bytes": 23690,
+    "sha256": "0936fcce7390f143d9e0ce8e353dd7bfdd8bef65cc7822de1de76e3340eb62f4"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_260327/1h/ETHUSDT_260327-1h-2026-01.zip": {
+    "bytes": 23631,
+    "sha256": "7d30bc4612b8335423af81117a27c1dff604e908cd8209862ee92186b418198f"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_260327/1h/ETHUSDT_260327-1h-2026-02.zip": {
+    "bytes": 21590,
+    "sha256": "4f8edf0d5c6ce1569997b771a064e3527f31c76b48ed2454e67a40b9d7e27607"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_260327/1h/ETHUSDT_260327-1h-2026-03.zip": {
+    "bytes": 23945,
+    "sha256": "8fe6a851b964fcbcbcc4e993fbecb01023210658a5f97de73b7cdcd6fec8dc0f"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_260626/1h/ETHUSDT_260626-1h-2025-12.zip": {
+    "bytes": 4647,
+    "sha256": "eb5d80a5f1ed362bb2bec65bf6f0a4ba3b5a476494ab1483ba7f54ce69a4db87"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_260626/1h/ETHUSDT_260626-1h-2026-01.zip": {
+    "bytes": 23641,
+    "sha256": "10ff93d1e58a94824e89736526ca15ddd4adb5e468172c34c12b8335a638540f"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_260626/1h/ETHUSDT_260626-1h-2026-02.zip": {
+    "bytes": 21404,
+    "sha256": "934c517c7459aca24ef3597a0ef43190bc744bc7e93ce52173906dfca743ed0e"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_260626/1h/ETHUSDT_260626-1h-2026-03.zip": {
+    "bytes": 24074,
+    "sha256": "01d4e662c18e9cb89ce9f9a7f07f3155bc752227f64821ab40d8504f17a6d580"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_260626/1h/ETHUSDT_260626-1h-2026-04.zip": {
+    "bytes": 22759,
+    "sha256": "419b00d0a366a41bc700845806101955155801e93bddcc4ecbe0a08f500c17b3"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_260626/1h/ETHUSDT_260626-1h-2026-05.zip": {
+    "bytes": 23548,
+    "sha256": "bc597ef0239df08fb1b5eeb14d3501739651732b778cf45cfe8e2dacafb4c6f6"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_260626/1h/ETHUSDT_260626-1h-2026-06.zip": {
+    "bytes": 20117,
+    "sha256": "fb8609dd14b06570b27fac384fda18bf757f41ad6a373b00a7413198bf6f4ae1"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_260925/1h/ETHUSDT_260925-1h-2026-03.zip": {
+    "bytes": 3996,
+    "sha256": "c25067401418f7ec6fab33f8ddba7cd24f1c4054d78faae2703dd05229b5edae"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_260925/1h/ETHUSDT_260925-1h-2026-04.zip": {
+    "bytes": 23205,
+    "sha256": "18e24c6555e783507ddad5e8397e2f1f740d0edf8a130a48a9e4981c57ef6744"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_260925/1h/ETHUSDT_260925-1h-2026-05.zip": {
+    "bytes": 23982,
+    "sha256": "360bdbb9ec70b9fcfa115035bcbc75a1268f49bdc3afaa7806d0a04430e69e5b"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_260925/1h/ETHUSDT_260925-1h-2026-06.zip": {
+    "bytes": 22525,
+    "sha256": "cc1e0cb3d3545ab2adb959153e124bf043dc5d020d179177f6390567d486e579"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_260925/1h/ETHUSDT_260925-1h-2026-07.zip": {
+    "bytes": 23193,
+    "sha256": "0fc6323d122f0e65bf30929072a92f78cdbb55100058125164f54948aeddba4b"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_260925/1h/ETHUSDT_260925-1h-2026-08.zip": {
+    "bytes": 22945,
+    "sha256": "201719bc1bfedf160733059f56ec88e4d98287889be1304212f060249e29973c"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_260925/1h/ETHUSDT_260925-1h-2026-09.zip": {
+    "bytes": 19816,
+    "sha256": "f8c82da2852d01ca72c841c8c44d8e8c6aa099e3547463a35e701740e4c55dbb"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_261225/1h/ETHUSDT_261225-1h-2026-06.zip": {
+    "bytes": 3270,
+    "sha256": "370ad26b5dfbb7d1c920acc593e8d7171e0ad7529a65a737fe03b99fd3ed2afb"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_261225/1h/ETHUSDT_261225-1h-2026-07.zip": {
+    "bytes": 23014,
+    "sha256": "5aec3c71a5e89f81197f89e6bf1049e1f2e823ca37e794870beb974850515877"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_261225/1h/ETHUSDT_261225-1h-2026-08.zip": {
+    "bytes": 22863,
+    "sha256": "80e5661e87486df32e72d95d42c9feb17e269c10a157a74918c3de16408be018"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_261225/1h/ETHUSDT_261225-1h-2026-09.zip": {
+    "bytes": 22627,
+    "sha256": "e49fbd3823fb6ea06d7e42b5db22239b27ac1c998a436eff33771adf6d092e33"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_261225/1h/ETHUSDT_261225-1h-2026-10.zip": {
+    "bytes": 22998,
+    "sha256": "acde2c86709242e2604da48306f11cd46837dd4138d18ca26e2f79ffab4e702b"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_261225/1h/ETHUSDT_261225-1h-2026-11.zip": {
+    "bytes": 22897,
+    "sha256": "83313b0674efd5c39a1447f43b7c803c784a472e48fe93c91509b01e374904ca"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_270326/1h/ETHUSDT_270326-1h-2026-09.zip": {
+    "bytes": 4703,
+    "sha256": "69f10439ba603f11d8905ceeec220e30b59b8194ee865371738052175758921c"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_270326/1h/ETHUSDT_270326-1h-2026-10.zip": {
+    "bytes": 23362,
+    "sha256": "bb4ac9917b1728bdab877c9a86fba9038d67038ac005428e19b6e789b1ee3822"
+  },
+  "futures/um/monthly/markPriceKlines/ETHUSDT_270326/1h/ETHUSDT_270326-1h-2026-11.zip": {
+    "bytes": 23221,
+    "sha256": "3c65604d4f8e3018d45aa4639a6c8432013cd96b11cd0b2f2d64b58b8c076296"
+  }
+}
