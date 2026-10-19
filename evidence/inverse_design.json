@@ -1,0 +1,2280 @@
+{
+  "comparison": {
+    "anchored": {
+      "base": {
+        "basis_and_fx": 2357.419736,
+        "by_asset_excess": {
+          "ADA": -85.3008,
+          "BCH": 396.602906,
+          "BNB": -95.552974,
+          "DOT": 5.597421,
+          "LINK": -276.098423,
+          "LTC": -287.700186,
+          "SOL": -24.337677,
+          "XRP": -168.335786
+        },
+        "by_year_pp": {
+          "2023": -0.387408,
+          "2024": -0.147718
+        },
+        "capital": 100000.0,
+        "changes": 92,
+        "clips": 827,
+        "dated_pct": 48.119693,
+        "deployed_pct": 99.315833,
+        "ex_best_asset_pp": -0.931728,
+        "excess_pp": -0.535126,
+        "fees": 441.792479,
+        "mark_dd_pct": 0.459685,
+        "min_cover": 0.994402,
+        "net": 4240.700579,
+        "net_coin": 20.895517,
+        "partial_hours": 355,
+        "payments": 2722.525805,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.946838,
+        "return_pct": 4.240701,
+        "slippage": 397.452483,
+        "spot_trades": 291,
+        "volume": 819232.59952
+      },
+      "joint": {
+        "basis_and_fx": 2405.372969,
+        "by_asset_excess": {
+          "ADA": -157.989025,
+          "BCH": 416.123371,
+          "BNB": -221.099963,
+          "DOT": -129.707836,
+          "LINK": -388.304265,
+          "LTC": -375.706826,
+          "SOL": -39.703972,
+          "XRP": -311.65329
+        },
+        "by_year_pp": {
+          "2023": -0.62319,
+          "2024": -0.584852
+        },
+        "capital": 100000.0,
+        "changes": 92,
+        "clips": 889,
+        "dated_pct": 48.115302,
+        "deployed_pct": 99.314713,
+        "ex_best_asset_pp": -1.624165,
+        "excess_pp": -1.208042,
+        "fees": 883.591787,
+        "mark_dd_pct": 0.476987,
+        "min_cover": 0.994552,
+        "net": 3449.376772,
+        "net_coin": 22.583066,
+        "partial_hours": 386,
+        "payments": 2722.308315,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.950795,
+        "return_pct": 3.449377,
+        "slippage": 794.712724,
+        "spot_trades": 307,
+        "volume": 819312.739745
+      }
+    },
+    "discount/anchored": {
+      "base": {
+        "basis_and_fx": 1586.837068,
+        "by_asset_excess": {
+          "ADA": 89.525158,
+          "BCH": 283.010693,
+          "BNB": -185.598116,
+          "DOT": -14.852862,
+          "LINK": -300.670818,
+          "LTC": -217.009769,
+          "SOL": 0.0,
+          "XRP": -161.00165
+        },
+        "by_year_pp": {
+          "2023": -0.760931,
+          "2024": 0.254333
+        },
+        "capital": 100000.0,
+        "changes": 56,
+        "clips": 573,
+        "dated_pct": 42.806874,
+        "deployed_pct": 99.315833,
+        "ex_best_asset_pp": -0.789608,
+        "excess_pp": -0.506597,
+        "fees": 306.590464,
+        "mark_dd_pct": 0.898494,
+        "min_cover": 0.994552,
+        "net": 4269.228734,
+        "net_coin": 20.798727,
+        "partial_hours": 264,
+        "payments": 3238.01759,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.946838,
+        "return_pct": 4.269229,
+        "slippage": 249.035461,
+        "spot_trades": 279,
+        "volume": 547640.104553
+      },
+      "joint": {
+        "basis_and_fx": 1799.000911,
+        "by_asset_excess": {
+          "ADA": 80.647015,
+          "BCH": 314.394195,
+          "BNB": -269.906861,
+          "DOT": -43.39854,
+          "LINK": -353.388106,
+          "LTC": -285.903462,
+          "SOL": 0.0,
+          "XRP": -174.204613
+        },
+        "by_year_pp": {
+          "2023": -0.88135,
+          "2024": 0.14959
+        },
+        "capital": 100000.0,
+        "changes": 56,
+        "clips": 601,
+        "dated_pct": 42.803087,
+        "deployed_pct": 99.314713,
+        "ex_best_asset_pp": -1.046155,
+        "excess_pp": -0.73176,
+        "fees": 613.496616,
+        "mark_dd_pct": 0.913242,
+        "min_cover": 0.994323,
+        "net": 3925.658206,
+        "net_coin": 21.38565,
+        "partial_hours": 278,
+        "payments": 3238.12957,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.950795,
+        "return_pct": 3.925658,
+        "slippage": 497.975658,
+        "spot_trades": 291,
+        "volume": 547864.071659
+      }
+    },
+    "discount/trailing28": {
+      "base": {
+        "basis_and_fx": 375.624364,
+        "by_asset_excess": {
+          "ADA": 0.0,
+          "BCH": 304.206426,
+          "BNB": -135.089092,
+          "DOT": 0.0,
+          "LINK": -60.036025,
+          "LTC": -46.958776,
+          "SOL": 0.0,
+          "XRP": -72.940716
+        },
+        "by_year_pp": {
+          "2023": 0.014075,
+          "2024": -0.024893
+        },
+        "capital": 100000.0,
+        "changes": 29,
+        "clips": 325,
+        "dated_pct": 21.003139,
+        "deployed_pct": 99.315348,
+        "ex_best_asset_pp": -0.315025,
+        "excess_pp": -0.010818,
+        "fees": 206.199696,
+        "mark_dd_pct": 0.413196,
+        "min_cover": 0.994552,
+        "net": 4765.007915,
+        "net_coin": 20.62654,
+        "partial_hours": 152,
+        "payments": 4740.572852,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.946838,
+        "return_pct": 4.765008,
+        "slippage": 144.989605,
+        "spot_trades": 323,
+        "volume": 344708.769266
+      },
+      "joint": {
+        "basis_and_fx": 490.505356,
+        "by_asset_excess": {
+          "ADA": 0.0,
+          "BCH": 259.018778,
+          "BNB": -184.613697,
+          "DOT": 0.0,
+          "LINK": -78.786209,
+          "LTC": -50.694289,
+          "SOL": 0.0,
+          "XRP": -73.874305
+        },
+        "by_year_pp": {
+          "2023": -0.047146,
+          "2024": -0.081803
+        },
+        "capital": 100000.0,
+        "changes": 29,
+        "clips": 330,
+        "dated_pct": 20.999856,
+        "deployed_pct": 99.315137,
+        "ex_best_asset_pp": -0.387969,
+        "excess_pp": -0.12895,
+        "fees": 412.697755,
+        "mark_dd_pct": 0.412594,
+        "min_cover": 0.994323,
+        "net": 4528.468856,
+        "net_coin": 21.38565,
+        "partial_hours": 155,
+        "payments": 4740.674654,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.950795,
+        "return_pct": 4.528469,
+        "slippage": 290.013398,
+        "spot_trades": 330,
+        "volume": 344867.53609
+      }
+    },
+    "discount/trailing91": {
+      "base": {
+        "basis_and_fx": 753.174733,
+        "by_asset_excess": {
+          "ADA": -108.365069,
+          "BCH": 279.08744,
+          "BNB": -142.953841,
+          "DOT": -60.107894,
+          "LINK": -17.746775,
+          "LTC": -50.56214,
+          "SOL": 24.792441,
+          "XRP": -137.936353
+        },
+        "by_year_pp": {
+          "2023": -0.126188,
+          "2024": -0.087604
+        },
+        "capital": 100000.0,
+        "changes": 35,
+        "clips": 305,
+        "dated_pct": 20.523579,
+        "deployed_pct": 99.31657,
+        "ex_best_asset_pp": -0.49288,
+        "excess_pp": -0.213792,
+        "fees": 227.801665,
+        "mark_dd_pct": 0.40481,
+        "min_cover": 0.994272,
+        "net": 4562.033908,
+        "net_coin": 21.091167,
+        "partial_hours": 134,
+        "payments": 4214.540643,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.946838,
+        "return_pct": 4.562034,
+        "slippage": 177.879804,
+        "spot_trades": 320,
+        "volume": 390053.23953
+      },
+      "joint": {
+        "basis_and_fx": 868.329961,
+        "by_asset_excess": {
+          "ADA": -125.017713,
+          "BCH": 221.104836,
+          "BNB": -208.445279,
+          "DOT": -83.513149,
+          "LINK": -35.056256,
+          "LTC": -110.136791,
+          "SOL": 59.683761,
+          "XRP": -104.337475
+        },
+        "by_year_pp": {
+          "2023": -0.260065,
+          "2024": -0.125653
+        },
+        "capital": 100000.0,
+        "changes": 35,
+        "clips": 301,
+        "dated_pct": 20.5196,
+        "deployed_pct": 99.315508,
+        "ex_best_asset_pp": -0.606823,
+        "excess_pp": -0.385718,
+        "fees": 455.762945,
+        "mark_dd_pct": 0.405239,
+        "min_cover": 0.994552,
+        "net": 4271.700513,
+        "net_coin": 20.691592,
+        "partial_hours": 133,
+        "payments": 4214.956251,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.950795,
+        "return_pct": 4.271701,
+        "slippage": 355.822754,
+        "spot_trades": 327,
+        "volume": 390120.515627
+      }
+    },
+    "discount/unanchored": {
+      "base": {
+        "basis_and_fx": 2885.925089,
+        "by_asset_excess": {
+          "ADA": 10.894368,
+          "BCH": 374.545315,
+          "BNB": 539.509765,
+          "DOT": -136.824223,
+          "LINK": -155.694612,
+          "LTC": -200.005174,
+          "SOL": 0.0,
+          "XRP": -253.230682
+        },
+        "by_year_pp": {
+          "2023": -0.510353,
+          "2024": 0.689548
+        },
+        "capital": 100000.0,
+        "changes": 52,
+        "clips": 557,
+        "dated_pct": 48.390595,
+        "deployed_pct": 99.317556,
+        "ex_best_asset_pp": -0.360315,
+        "excess_pp": 0.179195,
+        "fees": 289.485577,
+        "mark_dd_pct": 0.887055,
+        "min_cover": 0.994552,
+        "net": 4955.020856,
+        "net_coin": 21.284383,
+        "partial_hours": 245,
+        "payments": 2609.316761,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.946838,
+        "return_pct": 4.955021,
+        "slippage": 250.735417,
+        "spot_trades": 233,
+        "volume": 516283.01544
+      },
+      "joint": {
+        "basis_and_fx": 2987.72363,
+        "by_asset_excess": {
+          "ADA": -18.881642,
+          "BCH": 324.069189,
+          "BNB": 440.408973,
+          "DOT": -174.629457,
+          "LINK": -178.968771,
+          "LTC": -246.646236,
+          "SOL": 0.0,
+          "XRP": -286.010266
+        },
+        "by_year_pp": {
+          "2023": -0.703752,
+          "2024": 0.563094
+        },
+        "capital": 100000.0,
+        "changes": 52,
+        "clips": 590,
+        "dated_pct": 48.391015,
+        "deployed_pct": 99.315956,
+        "ex_best_asset_pp": -0.581067,
+        "excess_pp": -0.140658,
+        "fees": 578.792685,
+        "mark_dd_pct": 0.888678,
+        "min_cover": 0.994552,
+        "net": 4516.760368,
+        "net_coin": 20.887359,
+        "partial_hours": 263,
+        "payments": 2609.21692,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.950795,
+        "return_pct": 4.51676,
+        "slippage": 501.387496,
+        "spot_trades": 235,
+        "volume": 516213.240091
+      }
+    },
+    "far": {
+      "base": {
+        "basis_and_fx": 2748.283057,
+        "by_asset_excess": {
+          "ADA": -451.669995,
+          "BCH": 289.344358,
+          "BNB": -119.21332,
+          "DOT": -366.663303,
+          "LINK": -261.040562,
+          "LTC": -211.148249,
+          "SOL": -187.709238,
+          "XRP": -393.441724
+        },
+        "by_year_pp": {
+          "2023": -1.486893,
+          "2024": -0.214649
+        },
+        "capital": 100000.0,
+        "changes": 99,
+        "clips": 1249,
+        "dated_pct": 76.928143,
+        "deployed_pct": 99.318502,
+        "ex_best_asset_pp": -1.990886,
+        "excess_pp": -1.701542,
+        "fees": 463.64802,
+        "mark_dd_pct": 0.955223,
+        "min_cover": 0.994465,
+        "net": 3074.284065,
+        "net_coin": 20.538227,
+        "partial_hours": 599,
+        "payments": 1217.171971,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.946838,
+        "return_pct": 3.074284,
+        "slippage": 427.522944,
+        "spot_trades": 183,
+        "volume": 867170.770551
+      },
+      "joint": {
+        "basis_and_fx": 2875.980813,
+        "by_asset_excess": {
+          "ADA": -535.307888,
+          "BCH": 298.353437,
+          "BNB": -255.559206,
+          "DOT": -448.727793,
+          "LINK": -376.380434,
+          "LTC": -342.283458,
+          "SOL": -221.985921,
+          "XRP": -464.917074
+        },
+        "by_year_pp": {
+          "2023": -1.766644,
+          "2024": -0.580165
+        },
+        "capital": 100000.0,
+        "changes": 99,
+        "clips": 1261,
+        "dated_pct": 76.920786,
+        "deployed_pct": 99.317322,
+        "ex_best_asset_pp": -2.645162,
+        "excess_pp": -2.346808,
+        "fees": 927.899934,
+        "mark_dd_pct": 0.961198,
+        "min_cover": 0.994383,
+        "net": 2310.610244,
+        "net_coin": 21.047628,
+        "partial_hours": 604,
+        "payments": 1217.610555,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.950795,
+        "return_pct": 2.31061,
+        "slippage": 855.08119,
+        "spot_trades": 196,
+        "volume": 867495.589635
+      }
+    },
+    "longest": {
+      "base": {
+        "basis_and_fx": 2093.189504,
+        "by_asset_excess": {
+          "ADA": -599.904501,
+          "BCH": 186.112522,
+          "BNB": -46.381119,
+          "DOT": -463.513659,
+          "LINK": -299.94526,
+          "LTC": -445.081332,
+          "SOL": -163.670648,
+          "XRP": -696.764125
+        },
+        "by_year_pp": {
+          "2023": -2.021801,
+          "2024": -0.507347
+        },
+        "capital": 100000.0,
+        "changes": 66,
+        "clips": 833,
+        "dated_pct": 84.512717,
+        "deployed_pct": 99.318502,
+        "ex_best_asset_pp": -2.715261,
+        "excess_pp": -2.529148,
+        "fees": 336.855952,
+        "mark_dd_pct": 1.382493,
+        "min_cover": 0.994388,
+        "net": 2246.677976,
+        "net_coin": 20.904104,
+        "partial_hours": 434,
+        "payments": 852.647276,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.946838,
+        "return_pct": 2.246678,
+        "slippage": 362.302852,
+        "spot_trades": 171,
+        "volume": 618576.220392
+      },
+      "joint": {
+        "basis_and_fx": 2242.539201,
+        "by_asset_excess": {
+          "ADA": -665.369341,
+          "BCH": 153.002565,
+          "BNB": -114.102286,
+          "DOT": -532.610527,
+          "LINK": -382.764722,
+          "LTC": -500.149079,
+          "SOL": -184.837461,
+          "XRP": -733.455934
+        },
+        "by_year_pp": {
+          "2023": -2.251789,
+          "2024": -0.708498
+        },
+        "capital": 100000.0,
+        "changes": 66,
+        "clips": 902,
+        "dated_pct": 84.507334,
+        "deployed_pct": 99.317525,
+        "ex_best_asset_pp": -3.113289,
+        "excess_pp": -2.960287,
+        "fees": 673.623416,
+        "mark_dd_pct": 1.551319,
+        "min_cover": 0.994552,
+        "net": 1697.131794,
+        "net_coin": 20.779961,
+        "partial_hours": 469,
+        "payments": 852.819054,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.950795,
+        "return_pct": 1.697132,
+        "slippage": 724.603046,
+        "spot_trades": 169,
+        "volume": 618524.834656
+      }
+    },
+    "near": {
+      "base": {
+        "basis_and_fx": 2774.800188,
+        "by_asset_excess": {
+          "ADA": -451.669995,
+          "BCH": 277.201132,
+          "BNB": -143.526001,
+          "DOT": -408.823442,
+          "LINK": -261.040562,
+          "LTC": -211.148249,
+          "SOL": -187.709238,
+          "XRP": -340.26104
+        },
+        "by_year_pp": {
+          "2023": -1.553732,
+          "2024": -0.173245
+        },
+        "capital": 100000.0,
+        "changes": 106,
+        "clips": 1369,
+        "dated_pct": 75.629294,
+        "deployed_pct": 99.317649,
+        "ex_best_asset_pp": -2.004179,
+        "excess_pp": -1.726977,
+        "fees": 490.112231,
+        "mark_dd_pct": 0.955853,
+        "min_cover": 0.994465,
+        "net": 3048.848703,
+        "net_coin": 20.538227,
+        "partial_hours": 652,
+        "payments": 1216.570522,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.946838,
+        "return_pct": 3.048849,
+        "slippage": 452.409776,
+        "spot_trades": 181,
+        "volume": 919802.322986
+      },
+      "joint": {
+        "basis_and_fx": 2906.210962,
+        "by_asset_excess": {
+          "ADA": -535.307888,
+          "BCH": 300.662744,
+          "BNB": -298.063757,
+          "DOT": -505.744128,
+          "LINK": -376.380434,
+          "LTC": -342.283458,
+          "SOL": -221.985921,
+          "XRP": -440.524127
+        },
+        "by_year_pp": {
+          "2023": -1.846202,
+          "2024": -0.573424
+        },
+        "capital": 100000.0,
+        "changes": 106,
+        "clips": 1399,
+        "dated_pct": 75.614862,
+        "deployed_pct": 99.316606,
+        "ex_best_asset_pp": -2.72029,
+        "excess_pp": -2.419627,
+        "fees": 980.840438,
+        "mark_dd_pct": 0.961916,
+        "min_cover": 0.994488,
+        "net": 2237.791612,
+        "net_coin": 20.601447,
+        "partial_hours": 666,
+        "payments": 1217.327583,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.950795,
+        "return_pct": 2.237792,
+        "slippage": 904.906496,
+        "spot_trades": 197,
+        "volume": 920114.623165
+      }
+    },
+    "perpetual": {
+      "base": {
+        "basis_and_fx": 47.491745,
+        "by_asset_excess": {
+          "ADA": 0.0,
+          "BCH": 0.0,
+          "BNB": 0.0,
+          "DOT": 0.0,
+          "LINK": 0.0,
+          "LTC": 0.0,
+          "SOL": 0.0,
+          "XRP": 0.0
+        },
+        "by_year_pp": {
+          "2023": 0.0,
+          "2024": 0.0
+        },
+        "capital": 100000.0,
+        "changes": 0,
+        "clips": 19,
+        "dated_pct": 0.0,
+        "deployed_pct": 99.315348,
+        "ex_best_asset_pp": 0.0,
+        "excess_pp": 0.0,
+        "fees": 97.185737,
+        "mark_dd_pct": 0.423946,
+        "min_cover": 0.994552,
+        "net": 4775.826099,
+        "net_coin": 21.168466,
+        "partial_hours": 3,
+        "payments": 4856.967994,
+        "peak_futures_pct": 4.985192,
+        "peak_spot_pct": 4.946838,
+        "return_pct": 4.775826,
+        "slippage": 31.447903,
+        "spot_trades": 359,
+        "volume": 127160.304951
+      },
+      "joint": {
+        "basis_and_fx": 57.731735,
+        "by_asset_excess": {
+          "ADA": 0.0,
+          "BCH": 0.0,
+          "BNB": 0.0,
+          "DOT": 0.0,
+          "LINK": 0.0,
+          "LTC": 0.0,
+          "SOL": 0.0,
+          "XRP": 0.0
+        },
+        "by_year_pp": {
+          "2023": 0.0,
+          "2024": 0.0
+        },
+        "capital": 100000.0,
+        "changes": 0,
+        "clips": 18,
+        "dated_pct": 0.0,
+        "deployed_pct": 99.315137,
+        "ex_best_asset_pp": 0.0,
+        "excess_pp": 0.0,
+        "fees": 194.381487,
+        "mark_dd_pct": 0.424216,
+        "min_cover": 0.994552,
+        "net": 4657.418579,
+        "net_coin": 21.168466,
+        "partial_hours": 2,
+        "payments": 4856.967994,
+        "peak_futures_pct": 4.985192,
+        "peak_spot_pct": 4.950795,
+        "return_pct": 4.657419,
+        "slippage": 62.899663,
+        "spot_trades": 358,
+        "volume": 127164.428059
+      }
+    },
+    "protect/anchored": {
+      "base": {
+        "basis_and_fx": 275.248985,
+        "by_asset_excess": {
+          "ADA": -47.860593,
+          "BCH": 286.705484,
+          "BNB": -59.83641,
+          "DOT": -46.149279,
+          "LINK": 0.0,
+          "LTC": -33.760128,
+          "SOL": 0.0,
+          "XRP": -58.556622
+        },
+        "by_year_pp": {
+          "2023": 0.096878,
+          "2024": -0.056335
+        },
+        "capital": 100000.0,
+        "changes": 36,
+        "clips": 378,
+        "dated_pct": 20.786837,
+        "deployed_pct": 99.315297,
+        "ex_best_asset_pp": -0.246163,
+        "excess_pp": 0.040542,
+        "fees": 232.596594,
+        "mark_dd_pct": 0.404488,
+        "min_cover": 0.994402,
+        "net": 4816.368551,
+        "net_coin": 20.895517,
+        "partial_hours": 172,
+        "payments": 4949.738964,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.946838,
+        "return_pct": 4.816369,
+        "slippage": 176.022803,
+        "spot_trades": 330,
+        "volume": 397164.70988
+      },
+      "joint": {
+        "basis_and_fx": 344.332482,
+        "by_asset_excess": {
+          "ADA": -62.18596,
+          "BCH": 240.444882,
+          "BNB": -181.167189,
+          "DOT": -77.863867,
+          "LINK": 0.0,
+          "LTC": -28.638856,
+          "SOL": 0.0,
+          "XRP": -71.381657
+        },
+        "by_year_pp": {
+          "2023": -0.064263,
+          "2024": -0.11653
+        },
+        "capital": 100000.0,
+        "changes": 36,
+        "clips": 416,
+        "dated_pct": 20.785209,
+        "deployed_pct": 99.314561,
+        "ex_best_asset_pp": -0.421238,
+        "excess_pp": -0.180793,
+        "fees": 465.379246,
+        "mark_dd_pct": 0.412211,
+        "min_cover": 0.994552,
+        "net": 4476.625933,
+        "net_coin": 22.583066,
+        "partial_hours": 191,
+        "payments": 4949.663374,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.950795,
+        "return_pct": 4.476626,
+        "slippage": 351.990677,
+        "spot_trades": 337,
+        "volume": 397295.17696
+      }
+    },
+    "protect/trailing28": {
+      "base": {
+        "basis_and_fx": -55.740794,
+        "by_asset_excess": {
+          "ADA": -39.748216,
+          "BCH": 327.277616,
+          "BNB": -203.473441,
+          "DOT": -44.12507,
+          "LINK": 0.0,
+          "LTC": -16.973939,
+          "SOL": 0.0,
+          "XRP": 0.0
+        },
+        "by_year_pp": {
+          "2023": 0.035755,
+          "2024": -0.012798
+        },
+        "capital": 100000.0,
+        "changes": 29,
+        "clips": 303,
+        "dated_pct": 14.794653,
+        "deployed_pct": 99.315348,
+        "ex_best_asset_pp": -0.304321,
+        "excess_pp": 0.022957,
+        "fees": 206.620568,
+        "mark_dd_pct": 0.404719,
+        "min_cover": 0.994552,
+        "net": 4798.78305,
+        "net_coin": 20.708989,
+        "partial_hours": 127,
+        "payments": 5209.621937,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.946838,
+        "return_pct": 4.798783,
+        "slippage": 148.477526,
+        "spot_trades": 338,
+        "volume": 344800.35879
+      },
+      "joint": {
+        "basis_and_fx": -2.510895,
+        "by_asset_excess": {
+          "ADA": -53.99028,
+          "BCH": 272.292475,
+          "BNB": -285.476426,
+          "DOT": -66.417194,
+          "LINK": 0.0,
+          "LTC": -27.107316,
+          "SOL": 0.0,
+          "XRP": 0.0
+        },
+        "by_year_pp": {
+          "2023": -0.062833,
+          "2024": -0.097866
+        },
+        "capital": 100000.0,
+        "changes": 29,
+        "clips": 318,
+        "dated_pct": 14.79129,
+        "deployed_pct": 99.315137,
+        "ex_best_asset_pp": -0.432991,
+        "excess_pp": -0.160699,
+        "fees": 413.515103,
+        "mark_dd_pct": 0.404827,
+        "min_cover": 0.994383,
+        "net": 4496.719838,
+        "net_coin": 21.047628,
+        "partial_hours": 135,
+        "payments": 5209.700047,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.950795,
+        "return_pct": 4.49672,
+        "slippage": 296.954211,
+        "spot_trades": 345,
+        "volume": 344960.299599
+      }
+    },
+    "protect/trailing91": {
+      "base": {
+        "basis_and_fx": 171.080382,
+        "by_asset_excess": {
+          "ADA": 0.0,
+          "BCH": 115.473283,
+          "BNB": -126.892223,
+          "DOT": -80.756559,
+          "LINK": 0.0,
+          "LTC": 0.0,
+          "SOL": 0.0,
+          "XRP": 0.0
+        },
+        "by_year_pp": {
+          "2023": -0.134584,
+          "2024": 0.042408
+        },
+        "capital": 100000.0,
+        "changes": 20,
+        "clips": 203,
+        "dated_pct": 15.561172,
+        "deployed_pct": 99.315348,
+        "ex_best_asset_pp": -0.207649,
+        "excess_pp": -0.092175,
+        "fees": 172.264736,
+        "mark_dd_pct": 0.404974,
+        "min_cover": 0.994272,
+        "net": 4683.650599,
+        "net_coin": 21.168466,
+        "partial_hours": 85,
+        "payments": 4800.356233,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.946838,
+        "return_pct": 4.683651,
+        "slippage": 115.521279,
+        "spot_trades": 324,
+        "volume": 277193.828967
+      },
+      "joint": {
+        "basis_and_fx": 204.542182,
+        "by_asset_excess": {
+          "ADA": 0.0,
+          "BCH": 68.129175,
+          "BNB": -193.205512,
+          "DOT": -102.984924,
+          "LINK": 0.0,
+          "LTC": 0.0,
+          "SOL": 0.0,
+          "XRP": 0.0
+        },
+        "by_year_pp": {
+          "2023": -0.243571,
+          "2024": 0.01551
+        },
+        "capital": 100000.0,
+        "changes": 20,
+        "clips": 202,
+        "dated_pct": 15.562073,
+        "deployed_pct": 99.315137,
+        "ex_best_asset_pp": -0.29619,
+        "excess_pp": -0.228061,
+        "fees": 344.672942,
+        "mark_dd_pct": 0.40539,
+        "min_cover": 0.994552,
+        "net": 4429.357319,
+        "net_coin": 21.168466,
+        "partial_hours": 85,
+        "payments": 4800.529278,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.950795,
+        "return_pct": 4.429357,
+        "slippage": 231.041199,
+        "spot_trades": 326,
+        "volume": 277277.882446
+      }
+    },
+    "protect/unanchored": {
+      "base": {
+        "basis_and_fx": 961.849286,
+        "by_asset_excess": {
+          "ADA": 0.0,
+          "BCH": 283.628571,
+          "BNB": 586.433534,
+          "DOT": -214.346347,
+          "LINK": -69.198233,
+          "LTC": -180.708887,
+          "SOL": 0.0,
+          "XRP": -101.858334
+        },
+        "by_year_pp": {
+          "2023": -0.349125,
+          "2024": 0.653075
+        },
+        "capital": 100000.0,
+        "changes": 40,
+        "clips": 398,
+        "dated_pct": 33.530025,
+        "deployed_pct": 99.315297,
+        "ex_best_asset_pp": -0.282483,
+        "excess_pp": 0.30395,
+        "fees": 246.439638,
+        "mark_dd_pct": 0.508762,
+        "min_cover": 0.994552,
+        "net": 5079.776404,
+        "net_coin": 21.11871,
+        "partial_hours": 165,
+        "payments": 4569.449583,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.946838,
+        "return_pct": 5.079776,
+        "slippage": 205.082828,
+        "spot_trades": 297,
+        "volume": 426610.247815
+      },
+      "joint": {
+        "basis_and_fx": 985.867066,
+        "by_asset_excess": {
+          "ADA": 0.0,
+          "BCH": 243.649028,
+          "BNB": 444.826445,
+          "DOT": -246.598412,
+          "LINK": -100.903562,
+          "LTC": -209.045346,
+          "SOL": 0.0,
+          "XRP": -136.954484
+        },
+        "by_year_pp": {
+          "2023": -0.556754,
+          "2024": 0.551728
+        },
+        "capital": 100000.0,
+        "changes": 40,
+        "clips": 428,
+        "dated_pct": 33.532051,
+        "deployed_pct": 99.314561,
+        "ex_best_asset_pp": -0.449853,
+        "excess_pp": -0.005026,
+        "fees": 492.88977,
+        "mark_dd_pct": 0.631382,
+        "min_cover": 0.994552,
+        "net": 4652.392248,
+        "net_coin": 21.227524,
+        "partial_hours": 181,
+        "payments": 4569.553641,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.950795,
+        "return_pct": 4.652392,
+        "slippage": 410.138689,
+        "spot_trades": 301,
+        "volume": 426627.315697
+      }
+    },
+    "protection_only/anchored": {
+      "base": {
+        "basis_and_fx": -35.68044,
+        "by_asset_excess": {
+          "ADA": -47.860593,
+          "BCH": 173.113271,
+          "BNB": -45.36889,
+          "DOT": -182.24983,
+          "LINK": 0.0,
+          "LTC": -47.532572,
+          "SOL": 0.0,
+          "XRP": -78.296274
+        },
+        "by_year_pp": {
+          "2023": -0.357752,
+          "2024": 0.129557
+        },
+        "capital": 100000.0,
+        "changes": 23,
+        "clips": 326,
+        "dated_pct": 26.860923,
+        "deployed_pct": 99.315297,
+        "ex_best_asset_pp": -0.401308,
+        "excess_pp": -0.228195,
+        "fees": 182.288676,
+        "mark_dd_pct": 0.420165,
+        "min_cover": 0.994552,
+        "net": 4547.631211,
+        "net_coin": 20.772606,
+        "partial_hours": 161,
+        "payments": 4884.628852,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.946838,
+        "return_pct": 4.547631,
+        "slippage": 119.028524,
+        "spot_trades": 297,
+        "volume": 298467.819243
+      },
+      "joint": {
+        "basis_and_fx": -16.907794,
+        "by_asset_excess": {
+          "ADA": -62.18596,
+          "BCH": 138.715706,
+          "BNB": -117.766589,
+          "DOT": -207.38251,
+          "LINK": 0.0,
+          "LTC": -49.060455,
+          "SOL": 0.0,
+          "XRP": -95.183993
+        },
+        "by_year_pp": {
+          "2023": -0.461987,
+          "2024": 0.069123
+        },
+        "capital": 100000.0,
+        "changes": 23,
+        "clips": 320,
+        "dated_pct": 26.856849,
+        "deployed_pct": 99.314561,
+        "ex_best_asset_pp": -0.53158,
+        "excess_pp": -0.392864,
+        "fees": 365.110405,
+        "mark_dd_pct": 0.431766,
+        "min_cover": 0.994323,
+        "net": 4264.554778,
+        "net_coin": 22.711362,
+        "partial_hours": 158,
+        "payments": 4884.722463,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.950795,
+        "return_pct": 4.264555,
+        "slippage": 238.149485,
+        "spot_trades": 306,
+        "volume": 298731.613283
+      }
+    },
+    "protection_only/trailing28": {
+      "base": {
+        "basis_and_fx": -226.084872,
+        "by_asset_excess": {
+          "ADA": -47.860593,
+          "BCH": 151.407472,
+          "BNB": -257.759493,
+          "DOT": -61.319382,
+          "LINK": 0.0,
+          "LTC": -16.973939,
+          "SOL": 0.0,
+          "XRP": 0.0
+        },
+        "by_year_pp": {
+          "2023": -0.211225,
+          "2024": -0.021281
+        },
+        "capital": 100000.0,
+        "changes": 24,
+        "clips": 281,
+        "dated_pct": 21.150555,
+        "deployed_pct": 99.315348,
+        "ex_best_asset_pp": -0.383913,
+        "excess_pp": -0.232506,
+        "fees": 186.748663,
+        "mark_dd_pct": 0.446441,
+        "min_cover": 0.994552,
+        "net": 4543.320164,
+        "net_coin": 20.62654,
+        "partial_hours": 136,
+        "payments": 5077.706128,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.946838,
+        "return_pct": 4.54332,
+        "slippage": 121.552428,
+        "spot_trades": 313,
+        "volume": 306552.371664
+      },
+      "joint": {
+        "basis_and_fx": -147.933788,
+        "by_asset_excess": {
+          "ADA": -62.18596,
+          "BCH": 91.087776,
+          "BNB": -280.170532,
+          "DOT": -66.071406,
+          "LINK": 0.0,
+          "LTC": -27.107316,
+          "SOL": 0.0,
+          "XRP": 0.0
+        },
+        "by_year_pp": {
+          "2023": -0.296477,
+          "2024": -0.047971
+        },
+        "capital": 100000.0,
+        "changes": 24,
+        "clips": 278,
+        "dated_pct": 21.146569,
+        "deployed_pct": 99.315137,
+        "ex_best_asset_pp": -0.435535,
+        "excess_pp": -0.344447,
+        "fees": 373.860133,
+        "mark_dd_pct": 0.487397,
+        "min_cover": 0.994383,
+        "net": 4312.971141,
+        "net_coin": 21.047628,
+        "partial_hours": 134,
+        "payments": 5077.89171,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.950795,
+        "return_pct": 4.312971,
+        "slippage": 243.126649,
+        "spot_trades": 321,
+        "volume": 306753.916053
+      }
+    },
+    "protection_only/trailing91": {
+      "base": {
+        "basis_and_fx": -151.82699,
+        "by_asset_excess": {
+          "ADA": 0.0,
+          "BCH": 140.857321,
+          "BNB": -135.594564,
+          "DOT": -80.756559,
+          "LINK": 0.0,
+          "LTC": 0.0,
+          "SOL": 0.0,
+          "XRP": 0.0
+        },
+        "by_year_pp": {
+          "2023": -0.006577,
+          "2024": -0.068917
+        },
+        "capital": 100000.0,
+        "changes": 13,
+        "clips": 137,
+        "dated_pct": 15.47402,
+        "deployed_pct": 99.315348,
+        "ex_best_asset_pp": -0.216351,
+        "excess_pp": -0.075494,
+        "fees": 145.463552,
+        "mark_dd_pct": 0.404462,
+        "min_cover": 0.994552,
+        "net": 4700.332296,
+        "net_coin": 21.168466,
+        "partial_hours": 60,
+        "payments": 5079.345114,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.946838,
+        "return_pct": 4.700332,
+        "slippage": 81.722276,
+        "spot_trades": 319,
+        "volume": 224097.329785
+      },
+      "joint": {
+        "basis_and_fx": -144.983033,
+        "by_asset_excess": {
+          "ADA": 0.0,
+          "BCH": 117.770976,
+          "BNB": -192.20397,
+          "DOT": -102.984924,
+          "LINK": 0.0,
+          "LTC": 0.0,
+          "SOL": 0.0,
+          "XRP": 0.0
+        },
+        "by_year_pp": {
+          "2023": -0.081224,
+          "2024": -0.096194
+        },
+        "capital": 100000.0,
+        "changes": 13,
+        "clips": 158,
+        "dated_pct": 15.47469,
+        "deployed_pct": 99.315137,
+        "ex_best_asset_pp": -0.295189,
+        "excess_pp": -0.177418,
+        "fees": 291.055915,
+        "mark_dd_pct": 0.404645,
+        "min_cover": 0.994323,
+        "net": 4480.000662,
+        "net_coin": 21.38565,
+        "partial_hours": 71,
+        "payments": 5079.482264,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.950795,
+        "return_pct": 4.480001,
+        "slippage": 163.442654,
+        "spot_trades": 323,
+        "volume": 224166.847884
+      }
+    },
+    "protection_only/unanchored": {
+      "base": {
+        "basis_and_fx": -20.494205,
+        "by_asset_excess": {
+          "ADA": 0.0,
+          "BCH": 118.246849,
+          "BNB": 132.996997,
+          "DOT": -173.096371,
+          "LINK": -39.529209,
+          "LTC": -33.030786,
+          "SOL": 0.0,
+          "XRP": -78.296274
+        },
+        "by_year_pp": {
+          "2023": -0.27104,
+          "2024": 0.198331
+        },
+        "capital": 100000.0,
+        "changes": 27,
+        "clips": 246,
+        "dated_pct": 26.407501,
+        "deployed_pct": 99.315297,
+        "ex_best_asset_pp": -0.205706,
+        "excess_pp": -0.072709,
+        "fees": 197.150928,
+        "mark_dd_pct": 0.447694,
+        "min_cover": 0.994465,
+        "net": 4703.117304,
+        "net_coin": 20.772606,
+        "partial_hours": 113,
+        "payments": 5057.712836,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.946838,
+        "return_pct": 4.703117,
+        "slippage": 136.950399,
+        "spot_trades": 289,
+        "volume": 328379.964163
+      },
+      "joint": {
+        "basis_and_fx": 120.096964,
+        "by_asset_excess": {
+          "ADA": 0.0,
+          "BCH": 143.48105,
+          "BNB": 90.282271,
+          "DOT": -187.449759,
+          "LINK": -50.505018,
+          "LTC": -48.942102,
+          "SOL": 0.0,
+          "XRP": -95.183993
+        },
+        "by_year_pp": {
+          "2023": -0.311908,
+          "2024": 0.16359
+        },
+        "capital": 100000.0,
+        "changes": 27,
+        "clips": 272,
+        "dated_pct": 26.4062,
+        "deployed_pct": 99.314561,
+        "ex_best_asset_pp": -0.291799,
+        "excess_pp": -0.148318,
+        "fees": 394.89615,
+        "mark_dd_pct": 0.473072,
+        "min_cover": 0.994383,
+        "net": 4509.101029,
+        "net_coin": 22.711362,
+        "partial_hours": 127,
+        "payments": 5057.832666,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.950795,
+        "return_pct": 4.509101,
+        "slippage": 273.932451,
+        "spot_trades": 302,
+        "volume": 328702.407329
+      }
+    },
+    "reserve/anchored": {
+      "base": {
+        "basis_and_fx": 733.213623,
+        "by_asset_excess": {
+          "ADA": -61.355635,
+          "BCH": 84.303943,
+          "BNB": 417.983221,
+          "DOT": -21.720652,
+          "LINK": -23.071513,
+          "LTC": -48.619543,
+          "SOL": 22.052933,
+          "XRP": -105.636756
+        },
+        "by_year_pp": {
+          "2023": -0.070188,
+          "2024": 0.334124
+        },
+        "capital": 100000.0,
+        "changes": 12,
+        "clips": 439,
+        "dated_pct": 10.027312,
+        "deployed_pct": 79.709661,
+        "ex_best_asset_pp": -0.154047,
+        "excess_pp": 0.263936,
+        "fees": 480.691914,
+        "mark_dd_pct": 0.298879,
+        "min_cover": 0.972929,
+        "net": 5039.762097,
+        "net_coin": 20.895517,
+        "partial_hours": 307,
+        "payments": 5055.316724,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 2.550489,
+        "return_pct": 5.039762,
+        "slippage": 268.076336,
+        "spot_trades": 547,
+        "volume": 667406.170901
+      },
+      "joint": {
+        "basis_and_fx": 939.359815,
+        "by_asset_excess": {
+          "ADA": -60.842809,
+          "BCH": -58.488705,
+          "BNB": 215.433642,
+          "DOT": -61.053802,
+          "LINK": -21.895155,
+          "LTC": -65.507857,
+          "SOL": -11.355331,
+          "XRP": -95.7482
+        },
+        "by_year_pp": {
+          "2023": -0.464112,
+          "2024": 0.304654
+        },
+        "capital": 100000.0,
+        "changes": 12,
+        "clips": 503,
+        "dated_pct": 10.029991,
+        "deployed_pct": 79.712793,
+        "ex_best_asset_pp": -0.374892,
+        "excess_pp": -0.159458,
+        "fees": 960.882952,
+        "mark_dd_pct": 0.381904,
+        "min_cover": 0.987317,
+        "net": 4497.960362,
+        "net_coin": 22.583066,
+        "partial_hours": 369,
+        "payments": 5055.351559,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 2.553552,
+        "return_pct": 4.49796,
+        "slippage": 535.86806,
+        "spot_trades": 595,
+        "volume": 667239.092331
+      }
+    },
+    "reserve/trailing28": {
+      "base": {
+        "basis_and_fx": 132.209081,
+        "by_asset_excess": {
+          "ADA": -39.748216,
+          "BCH": 92.556401,
+          "BNB": -161.331027,
+          "DOT": 3.438506,
+          "LINK": 0.0,
+          "LTC": -11.790028,
+          "SOL": 110.314526,
+          "XRP": 0.0
+        },
+        "by_year_pp": {
+          "2023": -0.018275,
+          "2024": 0.011715
+        },
+        "capital": 100000.0,
+        "changes": 10,
+        "clips": 405,
+        "dated_pct": 3.355073,
+        "deployed_pct": 85.56984,
+        "ex_best_asset_pp": -0.116874,
+        "excess_pp": -0.00656,
+        "fees": 576.443214,
+        "mark_dd_pct": 0.457356,
+        "min_cover": 0.972929,
+        "net": 4769.266261,
+        "net_coin": 21.481592,
+        "partial_hours": 259,
+        "payments": 5517.936727,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 2.088583,
+        "return_pct": 4.769266,
+        "slippage": 304.436333,
+        "spot_trades": 569,
+        "volume": 788791.13458
+      },
+      "joint": {
+        "basis_and_fx": 340.266432,
+        "by_asset_excess": {
+          "ADA": -53.99028,
+          "BCH": -64.37092,
+          "BNB": -500.713245,
+          "DOT": -18.203668,
+          "LINK": 0.0,
+          "LTC": -25.288332,
+          "SOL": 102.282216,
+          "XRP": 0.0
+        },
+        "by_year_pp": {
+          "2023": -0.476571,
+          "2024": -0.083713
+        },
+        "capital": 100000.0,
+        "changes": 10,
+        "clips": 447,
+        "dated_pct": 3.358696,
+        "deployed_pct": 85.574871,
+        "ex_best_asset_pp": -0.662566,
+        "excess_pp": -0.560284,
+        "fees": 1152.526455,
+        "mark_dd_pct": 0.627548,
+        "min_cover": 0.987317,
+        "net": 4097.134351,
+        "net_coin": 21.481592,
+        "partial_hours": 309,
+        "payments": 5518.025586,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 2.697007,
+        "return_pct": 4.097134,
+        "slippage": 608.631212,
+        "spot_trades": 616,
+        "volume": 788691.414982
+      }
+    },
+    "reserve/trailing91": {
+      "base": {
+        "basis_and_fx": 326.928272,
+        "by_asset_excess": {
+          "ADA": 0.0,
+          "BCH": 42.247061,
+          "BNB": 249.123386,
+          "DOT": -63.526684,
+          "LINK": 0.0,
+          "LTC": 0.0,
+          "SOL": -12.49441,
+          "XRP": 0.0
+        },
+        "by_year_pp": {
+          "2023": 0.147261,
+          "2024": 0.068089
+        },
+        "capital": 100000.0,
+        "changes": 3,
+        "clips": 230,
+        "dated_pct": 1.395296,
+        "deployed_pct": 81.633628,
+        "ex_best_asset_pp": -0.033774,
+        "excess_pp": 0.215349,
+        "fees": 356.660814,
+        "mark_dd_pct": 0.311017,
+        "min_cover": 0.994647,
+        "net": 4991.175452,
+        "net_coin": 21.168466,
+        "partial_hours": 160,
+        "payments": 5199.271963,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 2.088583,
+        "return_pct": 4.991175,
+        "slippage": 178.36397,
+        "spot_trades": 474,
+        "volume": 479950.640339
+      },
+      "joint": {
+        "basis_and_fx": 500.464689,
+        "by_asset_excess": {
+          "ADA": 0.0,
+          "BCH": -11.295895,
+          "BNB": 75.567329,
+          "DOT": -66.08836,
+          "LINK": 0.0,
+          "LTC": 0.0,
+          "SOL": -25.234382,
+          "XRP": 0.0
+        },
+        "by_year_pp": {
+          "2023": -0.110959,
+          "2024": 0.083907
+        },
+        "capital": 100000.0,
+        "changes": 3,
+        "clips": 246,
+        "dated_pct": 1.395125,
+        "deployed_pct": 81.633713,
+        "ex_best_asset_pp": -0.102619,
+        "excess_pp": -0.027051,
+        "fees": 712.894295,
+        "mark_dd_pct": 0.31696,
+        "min_cover": 0.987317,
+        "net": 4630.36727,
+        "net_coin": 21.168466,
+        "partial_hours": 183,
+        "payments": 5199.29154,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 1.170855,
+        "return_pct": 4.630367,
+        "slippage": 356.494665,
+        "spot_trades": 495,
+        "volume": 479801.912518
+      }
+    },
+    "reserve/unanchored": {
+      "base": {
+        "basis_and_fx": 991.82117,
+        "by_asset_excess": {
+          "ADA": -0.286952,
+          "BCH": 172.414948,
+          "BNB": 509.8677,
+          "DOT": -171.603793,
+          "LINK": -76.465294,
+          "LTC": -180.708887,
+          "SOL": -1.794939,
+          "XRP": -84.366911
+        },
+        "by_year_pp": {
+          "2023": -0.258621,
+          "2024": 0.425677
+        },
+        "capital": 100000.0,
+        "changes": 17,
+        "clips": 452,
+        "dated_pct": 20.933271,
+        "deployed_pct": 77.935385,
+        "ex_best_asset_pp": -0.342812,
+        "excess_pp": 0.167056,
+        "fees": 394.388477,
+        "mark_dd_pct": 0.363183,
+        "min_cover": 0.972929,
+        "net": 4942.88197,
+        "net_coin": 21.11871,
+        "partial_hours": 316,
+        "payments": 4597.443865,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 2.550489,
+        "return_pct": 4.942882,
+        "slippage": 251.994588,
+        "spot_trades": 485,
+        "volume": 567626.265873
+      },
+      "joint": {
+        "basis_and_fx": 1165.971593,
+        "by_asset_excess": {
+          "ADA": -0.118995,
+          "BCH": 64.896141,
+          "BNB": 347.679787,
+          "DOT": -196.983766,
+          "LINK": -97.532118,
+          "LTC": -209.045346,
+          "SOL": -3.397318,
+          "XRP": -92.009727
+        },
+        "by_year_pp": {
+          "2023": -0.544043,
+          "2024": 0.357531
+        },
+        "capital": 100000.0,
+        "changes": 17,
+        "clips": 486,
+        "dated_pct": 20.933719,
+        "deployed_pct": 77.933438,
+        "ex_best_asset_pp": -0.534191,
+        "excess_pp": -0.186511,
+        "fees": 788.597338,
+        "mark_dd_pct": 0.370611,
+        "min_cover": 0.987317,
+        "net": 4470.907237,
+        "net_coin": 20.811401,
+        "partial_hours": 346,
+        "payments": 4597.398064,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 2.553552,
+        "return_pct": 4.470907,
+        "slippage": 503.865081,
+        "spot_trades": 511,
+        "volume": 567575.710124
+      }
+    },
+    "trailing28": {
+      "base": {
+        "basis_and_fx": 560.295217,
+        "by_asset_excess": {
+          "ADA": -45.437493,
+          "BCH": 368.68881,
+          "BNB": -203.473441,
+          "DOT": -44.12507,
+          "LINK": -153.784785,
+          "LTC": -172.219524,
+          "SOL": 0.0,
+          "XRP": -69.956999
+        },
+        "by_year_pp": {
+          "2023": -0.212759,
+          "2024": -0.107549
+        },
+        "capital": 100000.0,
+        "changes": 54,
+        "clips": 625,
+        "dated_pct": 24.632815,
+        "deployed_pct": 99.315348,
+        "ex_best_asset_pp": -0.688997,
+        "excess_pp": -0.320309,
+        "fees": 300.129155,
+        "mark_dd_pct": 0.41021,
+        "min_cover": 0.994552,
+        "net": 4455.517596,
+        "net_coin": 21.040304,
+        "partial_hours": 280,
+        "payments": 4438.000395,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.946838,
+        "return_pct": 4.455518,
+        "slippage": 242.648861,
+        "spot_trades": 327,
+        "volume": 532915.5164
+      },
+      "joint": {
+        "basis_and_fx": 631.531443,
+        "by_asset_excess": {
+          "ADA": -76.595135,
+          "BCH": 298.430777,
+          "BNB": -285.476426,
+          "DOT": -66.417194,
+          "LINK": -194.432208,
+          "LTC": -261.232571,
+          "SOL": 0.0,
+          "XRP": -88.355491
+        },
+        "by_year_pp": {
+          "2023": -0.395393,
+          "2024": -0.278685
+        },
+        "capital": 100000.0,
+        "changes": 54,
+        "clips": 640,
+        "dated_pct": 24.631756,
+        "deployed_pct": 99.315137,
+        "ex_best_asset_pp": -0.972509,
+        "excess_pp": -0.674078,
+        "fees": 600.610712,
+        "mark_dd_pct": 0.443016,
+        "min_cover": 0.994383,
+        "net": 3983.340331,
+        "net_coin": 21.06219,
+        "partial_hours": 288,
+        "payments": 4437.702458,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.950795,
+        "return_pct": 3.98334,
+        "slippage": 485.282856,
+        "spot_trades": 338,
+        "volume": 533133.061687
+      }
+    },
+    "trailing91": {
+      "base": {
+        "basis_and_fx": 1009.597032,
+        "by_asset_excess": {
+          "ADA": -122.772624,
+          "BCH": 249.146796,
+          "BNB": -232.151187,
+          "DOT": -32.832588,
+          "LINK": -41.724283,
+          "LTC": -249.002331,
+          "SOL": -114.463897,
+          "XRP": -143.111075
+        },
+        "by_year_pp": {
+          "2023": -0.379486,
+          "2024": -0.307425
+        },
+        "capital": 100000.0,
+        "changes": 53,
+        "clips": 459,
+        "dated_pct": 23.956994,
+        "deployed_pct": 99.31657,
+        "ex_best_asset_pp": -0.936058,
+        "excess_pp": -0.686911,
+        "fees": 295.132431,
+        "mark_dd_pct": 0.404974,
+        "min_cover": 0.994272,
+        "net": 4088.914908,
+        "net_coin": 21.091167,
+        "partial_hours": 195,
+        "payments": 3627.851767,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.946838,
+        "return_pct": 4.088915,
+        "slippage": 253.40146,
+        "spot_trades": 311,
+        "volume": 525674.176972
+      },
+      "joint": {
+        "basis_and_fx": 1001.996462,
+        "by_asset_excess": {
+          "ADA": -148.676317,
+          "BCH": 192.97151,
+          "BNB": -328.772518,
+          "DOT": -117.904656,
+          "LINK": -84.279493,
+          "LTC": -312.260127,
+          "SOL": -155.943747,
+          "XRP": -169.228142
+        },
+        "by_year_pp": {
+          "2023": -0.524082,
+          "2024": -0.600011
+        },
+        "capital": 100000.0,
+        "changes": 53,
+        "clips": 447,
+        "dated_pct": 23.95274,
+        "deployed_pct": 99.315508,
+        "ex_best_asset_pp": -1.317065,
+        "excess_pp": -1.124093,
+        "fees": 590.409049,
+        "mark_dd_pct": 0.40539,
+        "min_cover": 0.994552,
+        "net": 3533.325089,
+        "net_coin": 20.465254,
+        "partial_hours": 190,
+        "payments": 3628.543314,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.950795,
+        "return_pct": 3.533325,
+        "slippage": 506.805638,
+        "spot_trades": 319,
+        "volume": 525758.292865
+      }
+    },
+    "unanchored": {
+      "base": {
+        "basis_and_fx": 3113.239528,
+        "by_asset_excess": {
+          "ADA": 43.387154,
+          "BCH": 316.592875,
+          "BNB": 533.315775,
+          "DOT": -339.010981,
+          "LINK": -332.983416,
+          "LTC": -226.668679,
+          "SOL": 38.024033,
+          "XRP": -253.704176
+        },
+        "by_year_pp": {
+          "2023": -0.753195,
+          "2024": 0.532148
+        },
+        "capital": 100000.0,
+        "changes": 72,
+        "clips": 697,
+        "dated_pct": 58.440394,
+        "deployed_pct": 99.317649,
+        "ex_best_asset_pp": -0.754363,
+        "excess_pp": -0.221047,
+        "fees": 363.858537,
+        "mark_dd_pct": 0.904104,
+        "min_cover": 0.994552,
+        "net": 4554.778682,
+        "net_coin": 20.887359,
+        "partial_hours": 307,
+        "payments": 2147.919537,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.946838,
+        "return_pct": 4.554779,
+        "slippage": 342.521845,
+        "spot_trades": 230,
+        "volume": 666572.180636
+      },
+      "joint": {
+        "basis_and_fx": 3254.307052,
+        "by_asset_excess": {
+          "ADA": -3.328467,
+          "BCH": 276.045077,
+          "BNB": 393.948375,
+          "DOT": -380.290153,
+          "LINK": -383.502617,
+          "LTC": -301.394412,
+          "SOL": 34.806753,
+          "XRP": -304.045848
+        },
+        "by_year_pp": {
+          "2023": -1.028692,
+          "2024": 0.36093
+        },
+        "capital": 100000.0,
+        "changes": 72,
+        "clips": 742,
+        "dated_pct": 58.440245,
+        "deployed_pct": 99.316809,
+        "ex_best_asset_pp": -1.06171,
+        "excess_pp": -0.667761,
+        "fees": 727.726866,
+        "mark_dd_pct": 0.932382,
+        "min_cover": 0.994552,
+        "net": 3989.657288,
+        "net_coin": 23.015854,
+        "partial_hours": 330,
+        "payments": 2148.158275,
+        "peak_futures_pct": 5.0,
+        "peak_spot_pct": 4.950795,
+        "return_pct": 3.989657,
+        "slippage": 685.081174,
+        "spot_trades": 244,
+        "volume": 666554.145468
+      }
+    }
+  },
+  "coverage": {
+    "ADA": {
+      "events": 3288,
+      "expiries": 14,
+      "funding_proxies": 0,
+      "menu_days": 437,
+      "off_cycle": 0,
+      "perp_empty": 0,
+      "proxy_hours": 0,
+      "spot_empty": 2
+    },
+    "BCH": {
+      "events": 3288,
+      "expiries": 14,
+      "funding_proxies": 0,
+      "menu_days": 429,
+      "off_cycle": 0,
+      "perp_empty": 0,
+      "proxy_hours": 0,
+      "spot_empty": 2
+    },
+    "BNB": {
+      "events": 3288,
+      "expiries": 14,
+      "funding_proxies": 0,
+      "menu_days": 750,
+      "off_cycle": 0,
+      "perp_empty": 0,
+      "proxy_hours": 0,
+      "spot_empty": 2
+    },
+    "DOT": {
+      "events": 3288,
+      "expiries": 14,
+      "funding_proxies": 0,
+      "menu_days": 353,
+      "off_cycle": 0,
+      "perp_empty": 0,
+      "proxy_hours": 0,
+      "spot_empty": 2
+    },
+    "LINK": {
+      "events": 3288,
+      "expiries": 14,
+      "funding_proxies": 0,
+      "menu_days": 377,
+      "off_cycle": 0,
+      "perp_empty": 0,
+      "proxy_hours": 0,
+      "spot_empty": 2
+    },
+    "LTC": {
+      "events": 3288,
+      "expiries": 14,
+      "funding_proxies": 0,
+      "menu_days": 683,
+      "off_cycle": 0,
+      "perp_empty": 1,
+      "proxy_hours": 0,
+      "spot_empty": 2
+    },
+    "SOL": {
+      "events": 3363,
+      "expiries": 4,
+      "funding_proxies": 0,
+      "menu_days": 59,
+      "off_cycle": 75,
+      "perp_empty": 0,
+      "proxy_hours": 0,
+      "spot_empty": 2
+    },
+    "XRP": {
+      "events": 3288,
+      "expiries": 14,
+      "funding_proxies": 0,
+      "menu_days": 613,
+      "off_cycle": 0,
+      "perp_empty": 0,
+      "proxy_hours": 0,
+      "spot_empty": 2
+    }
+  },
+  "days": 731,
+  "errors": {
+    "funding": {
+      "anchored": {
+        "bias": -0.846092,
+        "mae": 2.168876
+      },
+      "matured": 5400,
+      "trailing28": {
+        "bias": -0.345036,
+        "mae": 2.357409
+      },
+      "trailing91": {
+        "bias": -0.379572,
+        "mae": 2.444215
+      },
+      "unanchored": {
+        "bias": -1.129881,
+        "mae": 2.219573
+      }
+    },
+    "relative": {
+      "anchored": {
+        "bias": 0.761043,
+        "mae": 3.680917
+      },
+      "matured": 2327,
+      "trailing28": {
+        "bias": -0.682728,
+        "mae": 3.851302
+      },
+      "trailing91": {
+        "bias": 0.032053,
+        "mae": 3.602302
+      },
+      "unanchored": {
+        "bias": 0.620824,
+        "mae": 3.627085
+      }
+    }
+  },
+  "first": "2023-01-01",
+  "last": "2024-12-31",
+  "rank": {
+    "anchored": 3187.052222,
+    "discount/anchored": 3057.444123,
+    "discount/unanchored": 3579.080729,
+    "protect/anchored": 4098.6565,
+    "protect/unanchored": 4064.105559,
+    "protection_only/anchored": 3899.371359,
+    "protection_only/unanchored": 4091.916668,
+    "reserve/anchored": 4260.990619,
+    "reserve/unanchored": 4088.777754,
+    "unanchored": 3101.456097
+  },
+  "selected": "reserve/anchored",
+  "windows": [
+    {
+      "asof": "2023-01-01",
+      "fund": {
+        "latest_label": "2022-12-30",
+        "score_n": 248,
+        "train_n": 1736
+      },
+      "term": {
+        "latest_label": "2022-12-30",
+        "score_n": 152,
+        "train_n": 1801
+      }
+    },
+    {
+      "asof": "2023-02-01",
+      "fund": {
+        "latest_label": "2023-01-30",
+        "score_n": 224,
+        "train_n": 1984
+      },
+      "term": {
+        "latest_label": "2023-01-29",
+        "score_n": 178,
+        "train_n": 1877
+      }
+    },
+    {
+      "asof": "2023-03-01",
+      "fund": {
+        "latest_label": "2023-02-27",
+        "score_n": 248,
+        "train_n": 2208
+      },
+      "term": {
+        "latest_label": "2023-02-27",
+        "score_n": 212,
+        "train_n": 1932
+      }
+    },
+    {
+      "asof": "2023-04-01",
+      "fund": {
+        "latest_label": "2023-03-30",
+        "score_n": 240,
+        "train_n": 2456
+      },
+      "term": {
+        "latest_label": "2023-03-30",
+        "score_n": 130,
+        "train_n": 2337
+      }
+    },
+    {
+      "asof": "2023-05-01",
+      "fund": {
+        "latest_label": "2023-04-29",
+        "score_n": 248,
+        "train_n": 2696
+      },
+      "term": {
+        "latest_label": "2023-04-29",
+        "score_n": 73,
+        "train_n": 2403
+      }
+    },
+    {
+      "asof": "2023-06-01",
+      "fund": {
+        "latest_label": "2023-05-30",
+        "score_n": 240,
+        "train_n": 2944
+      },
+      "term": {
+        "latest_label": "2023-05-30",
+        "score_n": 131,
+        "train_n": 2488
+      }
+    },
+    {
+      "asof": "2023-07-01",
+      "fund": {
+        "latest_label": "2023-06-29",
+        "score_n": 248,
+        "train_n": 3184
+      },
+      "term": {
+        "latest_label": "2023-06-26",
+        "score_n": 140,
+        "train_n": 2707
+      }
+    },
+    {
+      "asof": "2023-08-01",
+      "fund": {
+        "latest_label": "2023-07-30",
+        "score_n": 248,
+        "train_n": 3432
+      },
+      "term": {
+        "latest_label": "2023-07-30",
+        "score_n": 90,
+        "train_n": 2734
+      }
+    },
+    {
+      "asof": "2023-09-01",
+      "fund": {
+        "latest_label": "2023-08-30",
+        "score_n": 240,
+        "train_n": 3680
+      },
+      "term": {
+        "latest_label": "2023-08-30",
+        "score_n": 59,
+        "train_n": 2836
+      }
+    },
+    {
+      "asof": "2023-10-01",
+      "fund": {
+        "latest_label": "2023-09-29",
+        "score_n": 248,
+        "train_n": 3920
+      },
+      "term": {
+        "latest_label": "2023-09-28",
+        "score_n": 77,
+        "train_n": 3036
+      }
+    },
+    {
+      "asof": "2023-11-01",
+      "fund": {
+        "latest_label": "2023-10-30",
+        "score_n": 240,
+        "train_n": 4168
+      },
+      "term": {
+        "latest_label": "2023-10-28",
+        "score_n": 126,
+        "train_n": 3071
+      }
+    },
+    {
+      "asof": "2023-12-01",
+      "fund": {
+        "latest_label": "2023-11-29",
+        "score_n": 248,
+        "train_n": 4408
+      },
+      "term": {
+        "latest_label": "2023-11-29",
+        "score_n": 100,
+        "train_n": 3099
+      }
+    },
+    {
+      "asof": "2024-01-01",
+      "fund": {
+        "latest_label": "2023-12-30",
+        "score_n": 248,
+        "train_n": 4656
+      },
+      "term": {
+        "latest_label": "2023-12-29",
+        "score_n": 77,
+        "train_n": 3293
+      }
+    },
+    {
+      "asof": "2024-02-01",
+      "fund": {
+        "latest_label": "2024-01-30",
+        "score_n": 232,
+        "train_n": 4904
+      },
+      "term": {
+        "latest_label": "2024-01-30",
+        "score_n": 56,
+        "train_n": 3347
+      }
+    },
+    {
+      "asof": "2024-03-01",
+      "fund": {
+        "latest_label": "2024-02-28",
+        "score_n": 248,
+        "train_n": 5136
+      },
+      "term": {
+        "latest_label": "2024-02-28",
+        "score_n": 249,
+        "train_n": 3404
+      }
+    },
+    {
+      "asof": "2024-04-01",
+      "fund": {
+        "latest_label": "2024-03-30",
+        "score_n": 240,
+        "train_n": 5384
+      },
+      "term": {
+        "latest_label": "2024-03-30",
+        "score_n": 151,
+        "train_n": 3619
+      }
+    },
+    {
+      "asof": "2024-05-01",
+      "fund": {
+        "latest_label": "2024-04-29",
+        "score_n": 248,
+        "train_n": 5624
+      },
+      "term": {
+        "latest_label": "2024-04-29",
+        "score_n": 36,
+        "train_n": 3658
+      }
+    },
+    {
+      "asof": "2024-06-01",
+      "fund": {
+        "latest_label": "2024-05-30",
+        "score_n": 240,
+        "train_n": 5872
+      },
+      "term": {
+        "latest_label": "2024-05-30",
+        "score_n": 50,
+        "train_n": 3806
+      }
+    },
+    {
+      "asof": "2024-07-01",
+      "fund": {
+        "latest_label": "2024-06-29",
+        "score_n": 248,
+        "train_n": 6112
+      },
+      "term": {
+        "latest_label": "2024-06-29",
+        "score_n": 20,
+        "train_n": 3970
+      }
+    },
+    {
+      "asof": "2024-08-01",
+      "fund": {
+        "latest_label": "2024-07-30",
+        "score_n": 248,
+        "train_n": 6360
+      },
+      "term": {
+        "latest_label": "2024-07-30",
+        "score_n": 20,
+        "train_n": 3979
+      }
+    },
+    {
+      "asof": "2024-09-01",
+      "fund": {
+        "latest_label": "2024-08-30",
+        "score_n": 240,
+        "train_n": 6608
+      },
+      "term": {
+        "latest_label": "2024-08-30",
+        "score_n": 10,
+        "train_n": 4019
+      }
+    },
+    {
+      "asof": "2024-10-01",
+      "fund": {
+        "latest_label": "2024-09-29",
+        "score_n": 248,
+        "train_n": 6848
+      },
+      "term": {
+        "latest_label": "2024-09-28",
+        "score_n": 10,
+        "train_n": 4051
+      }
+    },
+    {
+      "asof": "2024-11-01",
+      "fund": {
+        "latest_label": "2024-10-30",
+        "score_n": 240,
+        "train_n": 7096
+      },
+      "term": {
+        "latest_label": "2024-10-21",
+        "score_n": 160,
+        "train_n": 4059
+      }
+    },
+    {
+      "asof": "2024-12-01",
+      "fund": {
+        "latest_label": "2024-11-29",
+        "score_n": 248,
+        "train_n": 7336
+      },
+      "term": {
+        "latest_label": "2024-11-27",
+        "score_n": 234,
+        "train_n": 4068
+      }
+    }
+  ]
+}

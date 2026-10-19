@@ -1,0 +1,722 @@
+{
+  "futures/cm/daily/klines/ADAUSD_230929/1h/ADAUSD_230929-1h-2023-08-28.zip": {
+    "bytes": 1191,
+    "sha256": "3dc1fbef805392bfe1071f2d01f52add748c02257143edaa0b2a89010f9a05d2"
+  },
+  "futures/cm/daily/klines/ADAUSD_230929/1h/ADAUSD_230929-1h-2023-08-29.zip": {
+    "bytes": 1209,
+    "sha256": "5212b270d643d3db4d0e8ba5f3b63b1e49d7705779929b58ec196a0c9bd8a871"
+  },
+  "futures/cm/daily/klines/ADAUSD_230929/1h/ADAUSD_230929-1h-2023-08-30.zip": {
+    "bytes": 1177,
+    "sha256": "053a9e32f9a85085a0ffe9cb3a05033b4bd81fa7fbeb2e20c25060b9377a0137"
+  },
+  "futures/cm/daily/klines/ADAUSD_230929/1h/ADAUSD_230929-1h-2023-08-31.zip": {
+    "bytes": 1196,
+    "sha256": "f69a7aa6eb6d2e6cdb6ce05d6a3c17b7f474a83240373506433a90b448f0c0a0"
+  },
+  "futures/cm/daily/klines/ADAUSD_231229/1h/ADAUSD_231229-1h-2023-08-28.zip": {
+    "bytes": 1173,
+    "sha256": "aa61722b9c24ed0c83902545577792ccd03f10b29f6927c548f7d3c2b381ea55"
+  },
+  "futures/cm/daily/klines/ADAUSD_231229/1h/ADAUSD_231229-1h-2023-08-29.zip": {
+    "bytes": 1209,
+    "sha256": "24c4fbf6a9945606ec443dc86fb2a6f650b6a6a86b57944c11233b34f921d84b"
+  },
+  "futures/cm/daily/klines/ADAUSD_231229/1h/ADAUSD_231229-1h-2023-08-30.zip": {
+    "bytes": 1169,
+    "sha256": "e36630ae896fed2a45259ef23d5a092f6f4bfa0a88dea601d03ed082c40c6133"
+  },
+  "futures/cm/daily/klines/ADAUSD_231229/1h/ADAUSD_231229-1h-2023-08-31.zip": {
+    "bytes": 1150,
+    "sha256": "0c95756aeba1e55934ac8bcd3b2007b35133ad0da1bdf59ab83fda227a004459"
+  },
+  "futures/cm/daily/klines/ADAUSD_PERP/1h/ADAUSD_PERP-1h-2023-08-28.zip": {
+    "bytes": 1333,
+    "sha256": "82231fc63cd45ad5657f42fff62788d96390a76ce2f601a55eab200c0bda78fb"
+  },
+  "futures/cm/daily/klines/ADAUSD_PERP/1h/ADAUSD_PERP-1h-2023-08-29.zip": {
+    "bytes": 1371,
+    "sha256": "dd5a316eecd553204d4a32272313702ee2a00faaa5310deb21ac24172ee27ebc"
+  },
+  "futures/cm/daily/klines/ADAUSD_PERP/1h/ADAUSD_PERP-1h-2023-08-30.zip": {
+    "bytes": 1341,
+    "sha256": "59602f54609afcea3d6419123ae31f341ff9fe8689726f3578acecc79d065d1d"
+  },
+  "futures/cm/daily/klines/ADAUSD_PERP/1h/ADAUSD_PERP-1h-2023-08-31.zip": {
+    "bytes": 1344,
+    "sha256": "9094ff833df71a7fd99ca63ea2603cc68ab085726831e8aa58effcb56d4af3d2"
+  },
+  "futures/cm/daily/klines/BCHUSD_230929/1h/BCHUSD_230929-1h-2023-08-28.zip": {
+    "bytes": 1237,
+    "sha256": "4e02e2bc0efa99c37f2dde8f52a385ed6831d34d5df030d665b5e7f80645c431"
+  },
+  "futures/cm/daily/klines/BCHUSD_230929/1h/BCHUSD_230929-1h-2023-08-29.zip": {
+    "bytes": 1304,
+    "sha256": "59b69515c8095fb848438cdabd3e57ac16fe83ad8b80f68ce19b4224c73ede8c"
+  },
+  "futures/cm/daily/klines/BCHUSD_230929/1h/BCHUSD_230929-1h-2023-08-30.zip": {
+    "bytes": 1273,
+    "sha256": "22b272a9eda5655a2f3b6020c11aa33ed97f8101432842d9cebb70da1b1482c8"
+  },
+  "futures/cm/daily/klines/BCHUSD_230929/1h/BCHUSD_230929-1h-2023-08-31.zip": {
+    "bytes": 1298,
+    "sha256": "ad57622389b10024133e353867c778d0f2c0a5f730dcbbe00901407e7692c868"
+  },
+  "futures/cm/daily/klines/BCHUSD_231229/1h/BCHUSD_231229-1h-2023-08-28.zip": {
+    "bytes": 1248,
+    "sha256": "62eaf86a64d2a4c061db54409f089906d8f457afdb0f5bc2b6874583adbe8feb"
+  },
+  "futures/cm/daily/klines/BCHUSD_231229/1h/BCHUSD_231229-1h-2023-08-29.zip": {
+    "bytes": 1273,
+    "sha256": "06c616e96e667338713165da609adedbc8a3771bef12a2b3be9c1b649104ab60"
+  },
+  "futures/cm/daily/klines/BCHUSD_231229/1h/BCHUSD_231229-1h-2023-08-30.zip": {
+    "bytes": 1256,
+    "sha256": "c01b176b86709acf6a0d7456a718fdec857177a9870982cbc5cfd4929e4cbf44"
+  },
+  "futures/cm/daily/klines/BCHUSD_231229/1h/BCHUSD_231229-1h-2023-08-31.zip": {
+    "bytes": 1265,
+    "sha256": "52ca47bb90e8aecd6d1acf5ce6f7c2a00a72b8527c47903a31226541172ca129"
+  },
+  "futures/cm/daily/klines/BCHUSD_PERP/1h/BCHUSD_PERP-1h-2023-08-28.zip": {
+    "bytes": 1331,
+    "sha256": "ac5c0f1fb3b98b69c0c1e0051c9dcc2e614243d34e9deca109e534d24cb0b841"
+  },
+  "futures/cm/daily/klines/BCHUSD_PERP/1h/BCHUSD_PERP-1h-2023-08-29.zip": {
+    "bytes": 1359,
+    "sha256": "11a756265183b9ac6fd898b680ddba71bfc619bc86a217b58a4d1a9bb8bc8b3d"
+  },
+  "futures/cm/daily/klines/BCHUSD_PERP/1h/BCHUSD_PERP-1h-2023-08-30.zip": {
+    "bytes": 1343,
+    "sha256": "f05e104428f2289c38ae7a74e0a9edb6fee953fd44973882a87d68969afda77d"
+  },
+  "futures/cm/daily/klines/BCHUSD_PERP/1h/BCHUSD_PERP-1h-2023-08-31.zip": {
+    "bytes": 1361,
+    "sha256": "22e65811b796553fb030f2a5501eec0db4e812c70fe62c14d50065350901adbe"
+  },
+  "futures/cm/daily/klines/BNBUSD_230929/1h/BNBUSD_230929-1h-2023-08-28.zip": {
+    "bytes": 1228,
+    "sha256": "e5daa4b7ff951e86f7c84664317d6de29b5a504498d8dc1c38746bdcfbdccc34"
+  },
+  "futures/cm/daily/klines/BNBUSD_230929/1h/BNBUSD_230929-1h-2023-08-29.zip": {
+    "bytes": 1239,
+    "sha256": "38fc83b517ff69fa69190df178bb14abcff2564f4533a870ce349e1eb2016afc"
+  },
+  "futures/cm/daily/klines/BNBUSD_230929/1h/BNBUSD_230929-1h-2023-08-30.zip": {
+    "bytes": 1235,
+    "sha256": "abb36be87167a2196a055420d4ce0ec45fbcf63d75392dcb2e8497fe782d9ea3"
+  },
+  "futures/cm/daily/klines/BNBUSD_230929/1h/BNBUSD_230929-1h-2023-08-31.zip": {
+    "bytes": 1226,
+    "sha256": "8dec465024e3789c98bac995d4862c13742636ffb41f067551da79ec81394224"
+  },
+  "futures/cm/daily/klines/BNBUSD_231229/1h/BNBUSD_231229-1h-2023-08-28.zip": {
+    "bytes": 1214,
+    "sha256": "2428196392bfe6f7d5f15c73b8cef4c2b32b23ff3792d19356d52156d1f08f23"
+  },
+  "futures/cm/daily/klines/BNBUSD_231229/1h/BNBUSD_231229-1h-2023-08-29.zip": {
+    "bytes": 1221,
+    "sha256": "04137f352c91bfacf8d75fb8b071f676a8656f00b48b3d644c6eb4fa87dc6a67"
+  },
+  "futures/cm/daily/klines/BNBUSD_231229/1h/BNBUSD_231229-1h-2023-08-30.zip": {
+    "bytes": 1216,
+    "sha256": "e30eb2bbb231149859dfe32a11d875dcc99ccd401131f7762882d7e7389b1036"
+  },
+  "futures/cm/daily/klines/BNBUSD_231229/1h/BNBUSD_231229-1h-2023-08-31.zip": {
+    "bytes": 1212,
+    "sha256": "060fa98e2aeb1cd7b5603ce956c92030dd807a097e0e5cfe24f23350e589553a"
+  },
+  "futures/cm/daily/klines/BNBUSD_PERP/1h/BNBUSD_PERP-1h-2023-08-28.zip": {
+    "bytes": 1300,
+    "sha256": "ea15dc3a313cf87660c56d372670593d0562061c5ed54898d038343d890e156c"
+  },
+  "futures/cm/daily/klines/BNBUSD_PERP/1h/BNBUSD_PERP-1h-2023-08-29.zip": {
+    "bytes": 1342,
+    "sha256": "7d2097c57c1efb2578d0027901ea22af1887cbd2f8c603025667eefaebaa9594"
+  },
+  "futures/cm/daily/klines/BNBUSD_PERP/1h/BNBUSD_PERP-1h-2023-08-30.zip": {
+    "bytes": 1322,
+    "sha256": "fc38e6850d86fd0d39d3a8d5f2c956d190036867ad8ece18555d1eedcdd41b58"
+  },
+  "futures/cm/daily/klines/BNBUSD_PERP/1h/BNBUSD_PERP-1h-2023-08-31.zip": {
+    "bytes": 1330,
+    "sha256": "a3b42e94014034180a0a153ad513f7cb4703580eebf5cadd377e9fda40e3eb9c"
+  },
+  "futures/cm/daily/klines/DOTUSD_230929/1h/DOTUSD_230929-1h-2023-08-28.zip": {
+    "bytes": 981,
+    "sha256": "3603ad811459ecbad40889e2845176c681770d1705c38fe5b60bcdb441fad8eb"
+  },
+  "futures/cm/daily/klines/DOTUSD_230929/1h/DOTUSD_230929-1h-2023-08-29.zip": {
+    "bytes": 1095,
+    "sha256": "f7f293a94801facf9c97b61374cc2a7fe5dc943bcaca1b965541662de6ad0df9"
+  },
+  "futures/cm/daily/klines/DOTUSD_230929/1h/DOTUSD_230929-1h-2023-08-30.zip": {
+    "bytes": 983,
+    "sha256": "b484bbf7da297e7b2dd95b8708b4df327aaf367ca0d82667ce329099276efcaa"
+  },
+  "futures/cm/daily/klines/DOTUSD_230929/1h/DOTUSD_230929-1h-2023-08-31.zip": {
+    "bytes": 1055,
+    "sha256": "69f112b777fb190e32f298015cb1363ccd04014980f54e31a2b5e0f4c334bdde"
+  },
+  "futures/cm/daily/klines/DOTUSD_231229/1h/DOTUSD_231229-1h-2023-08-28.zip": {
+    "bytes": 1099,
+    "sha256": "2cf5728bcf5f52544bf80b515862ad408b603cab51ce6fb972240d307fd351ff"
+  },
+  "futures/cm/daily/klines/DOTUSD_231229/1h/DOTUSD_231229-1h-2023-08-29.zip": {
+    "bytes": 1155,
+    "sha256": "ea0598a51230be1a26099a8ccb0e505562ed9c97f27e9962c8a950e72568dd53"
+  },
+  "futures/cm/daily/klines/DOTUSD_231229/1h/DOTUSD_231229-1h-2023-08-30.zip": {
+    "bytes": 1116,
+    "sha256": "1dcb6b87ba3db46d1c050d4730a592763ee0f262f882210e6fe0e4a74c821d61"
+  },
+  "futures/cm/daily/klines/DOTUSD_231229/1h/DOTUSD_231229-1h-2023-08-31.zip": {
+    "bytes": 1168,
+    "sha256": "85f46befa1e258402ffc0cb9daf84f3c8a4d81f34964bbd2fe4302b3fba771fc"
+  },
+  "futures/cm/daily/klines/DOTUSD_PERP/1h/DOTUSD_PERP-1h-2023-08-28.zip": {
+    "bytes": 1301,
+    "sha256": "6be218f04aace74f09329a200d78b212b0bd6f8861eccb9987b502025c87f433"
+  },
+  "futures/cm/daily/klines/DOTUSD_PERP/1h/DOTUSD_PERP-1h-2023-08-29.zip": {
+    "bytes": 1318,
+    "sha256": "e83f0117f20fb1085a05bf535d6c0e6e6c7e6dc079a999bdf1ad25fb2b483170"
+  },
+  "futures/cm/daily/klines/DOTUSD_PERP/1h/DOTUSD_PERP-1h-2023-08-30.zip": {
+    "bytes": 1288,
+    "sha256": "1adbbf102b3b1a3077e03fddda38745359a433a723dd205771c30621fa1d8f84"
+  },
+  "futures/cm/daily/klines/DOTUSD_PERP/1h/DOTUSD_PERP-1h-2023-08-31.zip": {
+    "bytes": 1311,
+    "sha256": "a35f3c251e5b5d4ef5302d813b5eedb30542a14f8160e5a2f881393cc81d2bc9"
+  },
+  "futures/cm/daily/klines/LINKUSD_230929/1h/LINKUSD_230929-1h-2023-08-28.zip": {
+    "bytes": 1142,
+    "sha256": "7310b8be867205a2c233f85a0cc3f100322c0753e56048f78f83cf37e0bb398f"
+  },
+  "futures/cm/daily/klines/LINKUSD_230929/1h/LINKUSD_230929-1h-2023-08-29.zip": {
+    "bytes": 1113,
+    "sha256": "95152f8e934ee37085d576e19905b5eb21f199454cad2e3948bafa221d0f6c75"
+  },
+  "futures/cm/daily/klines/LINKUSD_230929/1h/LINKUSD_230929-1h-2023-08-30.zip": {
+    "bytes": 1122,
+    "sha256": "3a038e4c6b293da7d498ea8dbdc9a2b2a0a114f74d02072b9471012dd03b203c"
+  },
+  "futures/cm/daily/klines/LINKUSD_230929/1h/LINKUSD_230929-1h-2023-08-31.zip": {
+    "bytes": 1118,
+    "sha256": "0839a741fc92463e7dc9d0202e410d524c6c023c2c52830cdd5c0fa57dba18fc"
+  },
+  "futures/cm/daily/klines/LINKUSD_231229/1h/LINKUSD_231229-1h-2023-08-28.zip": {
+    "bytes": 1166,
+    "sha256": "e41ec4e8d45dbb346e87c60aeffd65613d83dc3b3f6b13864fb0c043d11f7bc9"
+  },
+  "futures/cm/daily/klines/LINKUSD_231229/1h/LINKUSD_231229-1h-2023-08-29.zip": {
+    "bytes": 1156,
+    "sha256": "11613c724ecf6c0a9e3c3d8a4a62e3151adc9d0f240237b0eabc28091ceabd03"
+  },
+  "futures/cm/daily/klines/LINKUSD_231229/1h/LINKUSD_231229-1h-2023-08-30.zip": {
+    "bytes": 1150,
+    "sha256": "30213425184e15a46a7b91de209df3068f79744763ef3e4e178dc3eff2b8de96"
+  },
+  "futures/cm/daily/klines/LINKUSD_231229/1h/LINKUSD_231229-1h-2023-08-31.zip": {
+    "bytes": 1179,
+    "sha256": "b8d741c102702d5419df21d12a8d70f36e1e76e2b902bd09c1075ae95cc6efc3"
+  },
+  "futures/cm/daily/klines/LINKUSD_PERP/1h/LINKUSD_PERP-1h-2023-08-28.zip": {
+    "bytes": 1312,
+    "sha256": "8ad74d7931809f2ed243362984beba1ee9d13bcc12dd13a6622cee00aae7f685"
+  },
+  "futures/cm/daily/klines/LINKUSD_PERP/1h/LINKUSD_PERP-1h-2023-08-29.zip": {
+    "bytes": 1319,
+    "sha256": "2576e8cde45e24d1004840660a21816a1fe1111482bffbdc50eea0b9ad5a7f15"
+  },
+  "futures/cm/daily/klines/LINKUSD_PERP/1h/LINKUSD_PERP-1h-2023-08-30.zip": {
+    "bytes": 1296,
+    "sha256": "a590ad514be5f44b7c5285d0f1c7ca51a471cdd98a34ec1f43a55ab14caf7f37"
+  },
+  "futures/cm/daily/klines/LINKUSD_PERP/1h/LINKUSD_PERP-1h-2023-08-31.zip": {
+    "bytes": 1321,
+    "sha256": "53043b8bf6514f2d1ad41212bd4d36039442e8aae9500ba57d94f9f7a14e96c4"
+  },
+  "futures/cm/daily/klines/LTCUSD_230929/1h/LTCUSD_230929-1h-2023-08-28.zip": {
+    "bytes": 1190,
+    "sha256": "97abdd24d5ffe4d05b79029f285a6cbb75d53438966c9f5d9f4b8ddfb9ee96e7"
+  },
+  "futures/cm/daily/klines/LTCUSD_230929/1h/LTCUSD_230929-1h-2023-08-29.zip": {
+    "bytes": 1205,
+    "sha256": "be15061431edd88e451ee079945504e2adcd3023918413a9f02504ced6472c72"
+  },
+  "futures/cm/daily/klines/LTCUSD_230929/1h/LTCUSD_230929-1h-2023-08-30.zip": {
+    "bytes": 1184,
+    "sha256": "71fe2af6b60196d32ff2336b497513ce800676b9289beb7734c81fe88cdb4697"
+  },
+  "futures/cm/daily/klines/LTCUSD_230929/1h/LTCUSD_230929-1h-2023-08-31.zip": {
+    "bytes": 1207,
+    "sha256": "b53f75c153c13526763d8b9ded68050272717caf749fa1e9bd5fb051ab70ad88"
+  },
+  "futures/cm/daily/klines/LTCUSD_231229/1h/LTCUSD_231229-1h-2023-08-28.zip": {
+    "bytes": 1175,
+    "sha256": "26c1de7891d5861df4d2f38b0c6f9dad7707aeffee80432fb81dd0139e0ce9a6"
+  },
+  "futures/cm/daily/klines/LTCUSD_231229/1h/LTCUSD_231229-1h-2023-08-29.zip": {
+    "bytes": 1168,
+    "sha256": "3e24deb8285b9d9956fe42d54ca56f1236decdd61149135cf34e84336712a884"
+  },
+  "futures/cm/daily/klines/LTCUSD_231229/1h/LTCUSD_231229-1h-2023-08-30.zip": {
+    "bytes": 1106,
+    "sha256": "56bed34eda95252b071a2e25911b6200dc74bf7e3f2d44bf9cd6860cfb7563e8"
+  },
+  "futures/cm/daily/klines/LTCUSD_231229/1h/LTCUSD_231229-1h-2023-08-31.zip": {
+    "bytes": 1159,
+    "sha256": "0f6e2b09b40be7b1d2222e6f7abad7155912b53e3c185bee42afae999e140680"
+  },
+  "futures/cm/daily/klines/LTCUSD_PERP/1h/LTCUSD_PERP-1h-2023-08-28.zip": {
+    "bytes": 1287,
+    "sha256": "01da1fff070bfe1bf13b9bf4559c597c1cc15b79b7a284a43ed939a65305cca5"
+  },
+  "futures/cm/daily/klines/LTCUSD_PERP/1h/LTCUSD_PERP-1h-2023-08-29.zip": {
+    "bytes": 1303,
+    "sha256": "a28810543f73701b432f521795ad8e431f55ed493d73657794cc0bfae5557d74"
+  },
+  "futures/cm/daily/klines/LTCUSD_PERP/1h/LTCUSD_PERP-1h-2023-08-30.zip": {
+    "bytes": 1280,
+    "sha256": "d421d4f74fe793d881c9b6844ebd3fc1f4d556b4f74253be8c41b08b5a5463c0"
+  },
+  "futures/cm/daily/klines/LTCUSD_PERP/1h/LTCUSD_PERP-1h-2023-08-31.zip": {
+    "bytes": 1297,
+    "sha256": "f50125187a5195abf4787d99b487190307272121b16afb565333aa37f568177e"
+  },
+  "futures/cm/daily/klines/SOLUSD_230929/1h/SOLUSD_230929-1h-2023-08-28.zip": null,
+  "futures/cm/daily/klines/SOLUSD_230929/1h/SOLUSD_230929-1h-2023-08-29.zip": null,
+  "futures/cm/daily/klines/SOLUSD_230929/1h/SOLUSD_230929-1h-2023-08-30.zip": null,
+  "futures/cm/daily/klines/SOLUSD_230929/1h/SOLUSD_230929-1h-2023-08-31.zip": null,
+  "futures/cm/daily/klines/SOLUSD_231229/1h/SOLUSD_231229-1h-2023-08-28.zip": null,
+  "futures/cm/daily/klines/SOLUSD_231229/1h/SOLUSD_231229-1h-2023-08-29.zip": null,
+  "futures/cm/daily/klines/SOLUSD_231229/1h/SOLUSD_231229-1h-2023-08-30.zip": null,
+  "futures/cm/daily/klines/SOLUSD_231229/1h/SOLUSD_231229-1h-2023-08-31.zip": null,
+  "futures/cm/daily/klines/SOLUSD_PERP/1h/SOLUSD_PERP-1h-2023-08-28.zip": {
+    "bytes": 1342,
+    "sha256": "4e9e52ee64073d1b3ff74df15c438a47d851e226513da08b775ed7864aa7fc8e"
+  },
+  "futures/cm/daily/klines/SOLUSD_PERP/1h/SOLUSD_PERP-1h-2023-08-29.zip": {
+    "bytes": 1377,
+    "sha256": "12c2b631227f9883f80ded039a7abee5762488a5ef55db5f0ec3a89578cb5642"
+  },
+  "futures/cm/daily/klines/SOLUSD_PERP/1h/SOLUSD_PERP-1h-2023-08-30.zip": {
+    "bytes": 1364,
+    "sha256": "558c0eafbcdd9f97b1ee46c7541d7e85f17b9c2f8fab6a316585d43cb08d3801"
+  },
+  "futures/cm/daily/klines/SOLUSD_PERP/1h/SOLUSD_PERP-1h-2023-08-31.zip": {
+    "bytes": 1344,
+    "sha256": "d010377eeafa898541e18f02d495b54771f01088ca84d5764199817ed341a2f3"
+  },
+  "futures/cm/daily/klines/XRPUSD_230929/1h/XRPUSD_230929-1h-2023-08-28.zip": {
+    "bytes": 1208,
+    "sha256": "b99a934ceca9a15ddb081ea5f8af0eaa64cf22dde5ee2b9818ff73b1241dbaa8"
+  },
+  "futures/cm/daily/klines/XRPUSD_230929/1h/XRPUSD_230929-1h-2023-08-29.zip": {
+    "bytes": 1226,
+    "sha256": "936cd867b956b310e720509488a5be534a02021f75a4d9233fd03db613155ced"
+  },
+  "futures/cm/daily/klines/XRPUSD_230929/1h/XRPUSD_230929-1h-2023-08-30.zip": {
+    "bytes": 1197,
+    "sha256": "aa46675996d13b4697893ba93702f928a8ae8cca7ba8643465a912edf41d32f1"
+  },
+  "futures/cm/daily/klines/XRPUSD_230929/1h/XRPUSD_230929-1h-2023-08-31.zip": {
+    "bytes": 1201,
+    "sha256": "e279e23d71996fcfde45f5f9cfe591416b801a525d0698fc4298e2f0ea1cb000"
+  },
+  "futures/cm/daily/klines/XRPUSD_231229/1h/XRPUSD_231229-1h-2023-08-28.zip": {
+    "bytes": 1278,
+    "sha256": "311af3c801219ef71e6acd2d1c85203f0709dff78402ad1eb46015062c04f6a6"
+  },
+  "futures/cm/daily/klines/XRPUSD_231229/1h/XRPUSD_231229-1h-2023-08-29.zip": {
+    "bytes": 1288,
+    "sha256": "4748770be267cbc0abfd9e165e53484bc40d9cd4e79e596c8d84e9a0478ef774"
+  },
+  "futures/cm/daily/klines/XRPUSD_231229/1h/XRPUSD_231229-1h-2023-08-30.zip": {
+    "bytes": 1267,
+    "sha256": "596fad542c832a059094123a046924f845e3dc283d33fb5aa410d3197a9569fb"
+  },
+  "futures/cm/daily/klines/XRPUSD_231229/1h/XRPUSD_231229-1h-2023-08-31.zip": {
+    "bytes": 1267,
+    "sha256": "d5cf38a2a4ca8ad426e121d80aa0987d5936006b26c511c93307086f070cf249"
+  },
+  "futures/cm/daily/klines/XRPUSD_PERP/1h/XRPUSD_PERP-1h-2023-08-28.zip": {
+    "bytes": 1380,
+    "sha256": "125468051902d2ed34f18366c35f0fbc58dcd8eadd82536020b2d4b887ae478b"
+  },
+  "futures/cm/daily/klines/XRPUSD_PERP/1h/XRPUSD_PERP-1h-2023-08-29.zip": {
+    "bytes": 1397,
+    "sha256": "c3bcfbb379bc19537024ba8658cc2ceaa26d4a19c70f8ce9bdcceac51987f5fd"
+  },
+  "futures/cm/daily/klines/XRPUSD_PERP/1h/XRPUSD_PERP-1h-2023-08-30.zip": {
+    "bytes": 1380,
+    "sha256": "98fc7dd58e2fa6215b44312fc5b7585806d262e683699bb8a2fe0c7f5cbc94b8"
+  },
+  "futures/cm/daily/klines/XRPUSD_PERP/1h/XRPUSD_PERP-1h-2023-08-31.zip": {
+    "bytes": 1388,
+    "sha256": "e897e6292b05f049e11d3429d57a82abbdceed0f6939f921012b6d433d001f86"
+  },
+  "futures/cm/daily/markPriceKlines/ADAUSD_230929/1h/ADAUSD_230929-1h-2023-08-28.zip": {
+    "bytes": 887,
+    "sha256": "fa52f75049689b1e9cdc0db03213895ab07cf507045c88a625811ea3d49b4277"
+  },
+  "futures/cm/daily/markPriceKlines/ADAUSD_230929/1h/ADAUSD_230929-1h-2023-08-29.zip": {
+    "bytes": 877,
+    "sha256": "d62ba56b5f2af17b497be7e9dee7e2c3cc79ea60c346b7b5ff93d5a8660e7e00"
+  },
+  "futures/cm/daily/markPriceKlines/ADAUSD_230929/1h/ADAUSD_230929-1h-2023-08-30.zip": {
+    "bytes": 868,
+    "sha256": "6d88726ceabbd733a084fa1ed790310be6ad7b3abe824a890916051be30a0d17"
+  },
+  "futures/cm/daily/markPriceKlines/ADAUSD_230929/1h/ADAUSD_230929-1h-2023-08-31.zip": {
+    "bytes": 867,
+    "sha256": "11deb54f828a66ae14f00892d4ec87422900faf04820e60801e8dd060847dd3f"
+  },
+  "futures/cm/daily/markPriceKlines/ADAUSD_231229/1h/ADAUSD_231229-1h-2023-08-28.zip": {
+    "bytes": 870,
+    "sha256": "7175da6b2ec45bf186baa026620cf6fed0c1bd81e20f33e829afab4afed6fa11"
+  },
+  "futures/cm/daily/markPriceKlines/ADAUSD_231229/1h/ADAUSD_231229-1h-2023-08-29.zip": {
+    "bytes": 892,
+    "sha256": "bf0a56a8d168c9bb5c5813e576565498d7266f05b629142a1978c1c55539ad9d"
+  },
+  "futures/cm/daily/markPriceKlines/ADAUSD_231229/1h/ADAUSD_231229-1h-2023-08-30.zip": {
+    "bytes": 876,
+    "sha256": "849d546f528a40f9868770129dd9b706ce2abcc9752ae7a77e764649868a6069"
+  },
+  "futures/cm/daily/markPriceKlines/ADAUSD_231229/1h/ADAUSD_231229-1h-2023-08-31.zip": {
+    "bytes": 870,
+    "sha256": "53cf30de0e61d3006c0667468f627a33032ada6f76f59b0be01434685c0c4c90"
+  },
+  "futures/cm/daily/markPriceKlines/ADAUSD_PERP/1h/ADAUSD_PERP-1h-2023-08-28.zip": {
+    "bytes": 805,
+    "sha256": "0c808921cc2bffb646bdb0284884f50b8bedbcffdf3b44039782ff9a0439d048"
+  },
+  "futures/cm/daily/markPriceKlines/ADAUSD_PERP/1h/ADAUSD_PERP-1h-2023-08-29.zip": {
+    "bytes": 823,
+    "sha256": "1dd99c6bc254ce1622c663d371324266030981e20b715c70d67873c5e9ba39a0"
+  },
+  "futures/cm/daily/markPriceKlines/ADAUSD_PERP/1h/ADAUSD_PERP-1h-2023-08-30.zip": {
+    "bytes": 781,
+    "sha256": "03fc450e63caf1d9984653e40a887709656a4a567da9b7271278f421214e8455"
+  },
+  "futures/cm/daily/markPriceKlines/ADAUSD_PERP/1h/ADAUSD_PERP-1h-2023-08-31.zip": {
+    "bytes": 796,
+    "sha256": "cded1dfcc1dc1ee5d1b94346dd81330e5e68e61b3f586b4fe3ba4bf1746e1857"
+  },
+  "futures/cm/daily/markPriceKlines/BCHUSD_230929/1h/BCHUSD_230929-1h-2023-08-28.zip": {
+    "bytes": 1030,
+    "sha256": "e61a143ff2e0f50ce3773395efe27f8dbcb5e9e310a8ef58be1685cf0e210abd"
+  },
+  "futures/cm/daily/markPriceKlines/BCHUSD_230929/1h/BCHUSD_230929-1h-2023-08-29.zip": {
+    "bytes": 1067,
+    "sha256": "e53c9f4edf063e35a0149a6c08fc99a58e0397b8f83c9435679a2b53064dce79"
+  },
+  "futures/cm/daily/markPriceKlines/BCHUSD_230929/1h/BCHUSD_230929-1h-2023-08-30.zip": {
+    "bytes": 1044,
+    "sha256": "42c8b3ccaeab8f9cd9a58032ac570e1b3aa85562993333beccbed2edc5a5442b"
+  },
+  "futures/cm/daily/markPriceKlines/BCHUSD_230929/1h/BCHUSD_230929-1h-2023-08-31.zip": {
+    "bytes": 1057,
+    "sha256": "b9649913f151df290de35ecef520a54bdf23e3251ebb88e6230902271c2afdb5"
+  },
+  "futures/cm/daily/markPriceKlines/BCHUSD_231229/1h/BCHUSD_231229-1h-2023-08-28.zip": {
+    "bytes": 1029,
+    "sha256": "4a61481dfc958acd53626159647e1449653f10b413b5fdadcdd626b6ac0e62bd"
+  },
+  "futures/cm/daily/markPriceKlines/BCHUSD_231229/1h/BCHUSD_231229-1h-2023-08-29.zip": {
+    "bytes": 1053,
+    "sha256": "cf2086882cb313bffd02c7c863b361337eff55e353ab4d0ea16fca011dcc08e3"
+  },
+  "futures/cm/daily/markPriceKlines/BCHUSD_231229/1h/BCHUSD_231229-1h-2023-08-30.zip": {
+    "bytes": 1049,
+    "sha256": "dbc6442641dcacdcdb69d83c22467f5fcb56912c6ada907d1e8d9d0b083b7a51"
+  },
+  "futures/cm/daily/markPriceKlines/BCHUSD_231229/1h/BCHUSD_231229-1h-2023-08-31.zip": {
+    "bytes": 1067,
+    "sha256": "48ea53fa1e19e17437e537b93f91e9ce3706b33ad6e3e3761dbd55f74114ecc4"
+  },
+  "futures/cm/daily/markPriceKlines/BCHUSD_PERP/1h/BCHUSD_PERP-1h-2023-08-28.zip": {
+    "bytes": 942,
+    "sha256": "ad5c139dd5066f0b78432c4912b36ad9af2f2677d24937cc3b1c8961a04f9cd7"
+  },
+  "futures/cm/daily/markPriceKlines/BCHUSD_PERP/1h/BCHUSD_PERP-1h-2023-08-29.zip": {
+    "bytes": 920,
+    "sha256": "3ec2494282b50b662fe276e5253c693d0f05fb26baadda9320a8657cb491391c"
+  },
+  "futures/cm/daily/markPriceKlines/BCHUSD_PERP/1h/BCHUSD_PERP-1h-2023-08-30.zip": {
+    "bytes": 925,
+    "sha256": "944d79fad1e4bbd7b04d011b3695330948ef335c391882a6778a4d38ee5c3e0d"
+  },
+  "futures/cm/daily/markPriceKlines/BCHUSD_PERP/1h/BCHUSD_PERP-1h-2023-08-31.zip": {
+    "bytes": 907,
+    "sha256": "1462bf050ff7ba234da5e5a50f37e696758a9571a5b5697141173e8d31892e14"
+  },
+  "futures/cm/daily/markPriceKlines/BNBUSD_230929/1h/BNBUSD_230929-1h-2023-08-28.zip": {
+    "bytes": 1035,
+    "sha256": "588c2b0859ba81dbbb3934d23af52f3471ba6461e8c013bf6427c0401ccc3577"
+  },
+  "futures/cm/daily/markPriceKlines/BNBUSD_230929/1h/BNBUSD_230929-1h-2023-08-29.zip": {
+    "bytes": 1037,
+    "sha256": "9ad4d2cd416425cbe4fe2918afe689805a5041572965e55220dbc13df88f1ce5"
+  },
+  "futures/cm/daily/markPriceKlines/BNBUSD_230929/1h/BNBUSD_230929-1h-2023-08-30.zip": {
+    "bytes": 1023,
+    "sha256": "cddf26236bafdacf622c7a6b52722e00eabcf95c5556af47097fba462e3762a8"
+  },
+  "futures/cm/daily/markPriceKlines/BNBUSD_230929/1h/BNBUSD_230929-1h-2023-08-31.zip": {
+    "bytes": 1034,
+    "sha256": "d974e05ce62d82f46d26e2baa3671792340ae6542bc963a4b19e705f28d6e683"
+  },
+  "futures/cm/daily/markPriceKlines/BNBUSD_231229/1h/BNBUSD_231229-1h-2023-08-28.zip": {
+    "bytes": 1032,
+    "sha256": "5cdfd32d29da604e68b71c1f072bf99e798bc880751b158d9e3e52bf13c8ea38"
+  },
+  "futures/cm/daily/markPriceKlines/BNBUSD_231229/1h/BNBUSD_231229-1h-2023-08-29.zip": {
+    "bytes": 1044,
+    "sha256": "6e1e657d689ffdc3afcf0e77c18f5579b4dfdd59a6aa07cad5c8cbd193b96f87"
+  },
+  "futures/cm/daily/markPriceKlines/BNBUSD_231229/1h/BNBUSD_231229-1h-2023-08-30.zip": {
+    "bytes": 1020,
+    "sha256": "6d4ff71c55b2ce50d28a54911680f7e5ef674f2bb171b47303e76af594810e37"
+  },
+  "futures/cm/daily/markPriceKlines/BNBUSD_231229/1h/BNBUSD_231229-1h-2023-08-31.zip": {
+    "bytes": 1033,
+    "sha256": "2a647781b173ad48b63861a5930c8da4781c0b3a12503d38ee95a4523203de8d"
+  },
+  "futures/cm/daily/markPriceKlines/BNBUSD_PERP/1h/BNBUSD_PERP-1h-2023-08-28.zip": {
+    "bytes": 967,
+    "sha256": "1c2f1ce15ef557d9ffb6583e775a4e2975a8393bbed513aa0d95aeca1f36eb9c"
+  },
+  "futures/cm/daily/markPriceKlines/BNBUSD_PERP/1h/BNBUSD_PERP-1h-2023-08-29.zip": {
+    "bytes": 986,
+    "sha256": "c0ebd291ba9074e1bba65f3df6fdc6da00e78657432858e20b46f892b2b7c2d0"
+  },
+  "futures/cm/daily/markPriceKlines/BNBUSD_PERP/1h/BNBUSD_PERP-1h-2023-08-30.zip": {
+    "bytes": 969,
+    "sha256": "e11acd2ce626804acf26125d34bf602de84d31806cc54b792006e6d5d004dc4f"
+  },
+  "futures/cm/daily/markPriceKlines/BNBUSD_PERP/1h/BNBUSD_PERP-1h-2023-08-31.zip": {
+    "bytes": 961,
+    "sha256": "ce2ba55de44aa1398cdb56b80df7f560bd223b102590e5cf7e47477d48d02191"
+  },
+  "futures/cm/daily/markPriceKlines/DOTUSD_230929/1h/DOTUSD_230929-1h-2023-08-28.zip": {
+    "bytes": 931,
+    "sha256": "944d096bf1e824b7492f09058f110a3ed995ac8a6da108834c7b4a6abc3009d8"
+  },
+  "futures/cm/daily/markPriceKlines/DOTUSD_230929/1h/DOTUSD_230929-1h-2023-08-29.zip": {
+    "bytes": 946,
+    "sha256": "ce67281f8a21cb35cf2f744e6e107f09fd449b30b3b0e4b7d3cbca808af023b2"
+  },
+  "futures/cm/daily/markPriceKlines/DOTUSD_230929/1h/DOTUSD_230929-1h-2023-08-30.zip": {
+    "bytes": 930,
+    "sha256": "abdfa09b7520d54ade0e2a874ad657a53386213cfb6dae6c680bd4011bddb9a9"
+  },
+  "futures/cm/daily/markPriceKlines/DOTUSD_230929/1h/DOTUSD_230929-1h-2023-08-31.zip": {
+    "bytes": 927,
+    "sha256": "fa6a3fecf72548d1c30eca44f8eb621e8f77c4d341811fa73078ab3e5b2b776f"
+  },
+  "futures/cm/daily/markPriceKlines/DOTUSD_231229/1h/DOTUSD_231229-1h-2023-08-28.zip": {
+    "bytes": 934,
+    "sha256": "8404dc2af4e922dc53242d445b334db3aa7298dd6e287d47e5b0f0a505129331"
+  },
+  "futures/cm/daily/markPriceKlines/DOTUSD_231229/1h/DOTUSD_231229-1h-2023-08-29.zip": {
+    "bytes": 947,
+    "sha256": "d17113a423ce537baeca3e7ba029de8945100636aa8415bb927ead34f5d42f37"
+  },
+  "futures/cm/daily/markPriceKlines/DOTUSD_231229/1h/DOTUSD_231229-1h-2023-08-30.zip": {
+    "bytes": 933,
+    "sha256": "ec55fbd9cabb2378d03b9ae934d9cb74b56aafb89736b276035802bd28b7bb70"
+  },
+  "futures/cm/daily/markPriceKlines/DOTUSD_231229/1h/DOTUSD_231229-1h-2023-08-31.zip": {
+    "bytes": 933,
+    "sha256": "bd91353d3e1e9baec2fa66b5ed9842b45865c1579dcf2913986dbb9e64f44707"
+  },
+  "futures/cm/daily/markPriceKlines/DOTUSD_PERP/1h/DOTUSD_PERP-1h-2023-08-28.zip": {
+    "bytes": 846,
+    "sha256": "fe22842b00d1a17e77bc0d4765bbcfa043a9f72443f3e15bb08cb62a638df7c9"
+  },
+  "futures/cm/daily/markPriceKlines/DOTUSD_PERP/1h/DOTUSD_PERP-1h-2023-08-29.zip": {
+    "bytes": 836,
+    "sha256": "7b6594c469f4d42b38df7e71090bf80b0a10fd2fcf192183dc9a448e2316a97d"
+  },
+  "futures/cm/daily/markPriceKlines/DOTUSD_PERP/1h/DOTUSD_PERP-1h-2023-08-30.zip": {
+    "bytes": 809,
+    "sha256": "e5970b96a47fce33a5c97b7a0838ce72fe5757e9488accf259d7f73c394dd9aa"
+  },
+  "futures/cm/daily/markPriceKlines/DOTUSD_PERP/1h/DOTUSD_PERP-1h-2023-08-31.zip": {
+    "bytes": 806,
+    "sha256": "0e84d76b8c99e83fe0b9feb8575f8bfec1af0a02adeffd3a0e6505b6dc946774"
+  },
+  "futures/cm/daily/markPriceKlines/LINKUSD_230929/1h/LINKUSD_230929-1h-2023-08-28.zip": {
+    "bytes": 954,
+    "sha256": "09a1ae9d8c14813d9a34a9559c2af1309d21d27025b09d1fa03b529efd1a7f8a"
+  },
+  "futures/cm/daily/markPriceKlines/LINKUSD_230929/1h/LINKUSD_230929-1h-2023-08-29.zip": {
+    "bytes": 965,
+    "sha256": "0032850b7cd555977a37b46eb4c578133cbf8a6345497decdec171a818d8768c"
+  },
+  "futures/cm/daily/markPriceKlines/LINKUSD_230929/1h/LINKUSD_230929-1h-2023-08-30.zip": {
+    "bytes": 949,
+    "sha256": "82637d68e7c4d31015d1f3f2fbb5298637df640e7badc1efef81f89d5b1be013"
+  },
+  "futures/cm/daily/markPriceKlines/LINKUSD_230929/1h/LINKUSD_230929-1h-2023-08-31.zip": {
+    "bytes": 950,
+    "sha256": "7d76a8060cfa883110589a0c38f715bb4cc5b30e1af70e001e5ddf450dbb4ad2"
+  },
+  "futures/cm/daily/markPriceKlines/LINKUSD_231229/1h/LINKUSD_231229-1h-2023-08-28.zip": {
+    "bytes": 953,
+    "sha256": "27bb6356d2c8cdb4f1fc379b89750bbbc5518897e026a6e8eca138b9244da864"
+  },
+  "futures/cm/daily/markPriceKlines/LINKUSD_231229/1h/LINKUSD_231229-1h-2023-08-29.zip": {
+    "bytes": 958,
+    "sha256": "cff4c96a904c4e5cc5287a59314e95fb1552b0ae7dca93d66629213aa3623396"
+  },
+  "futures/cm/daily/markPriceKlines/LINKUSD_231229/1h/LINKUSD_231229-1h-2023-08-30.zip": {
+    "bytes": 938,
+    "sha256": "521f10c85e6b7c99bcd69eab0203f3701aa5d411a59b5314bd86b4cec7772979"
+  },
+  "futures/cm/daily/markPriceKlines/LINKUSD_231229/1h/LINKUSD_231229-1h-2023-08-31.zip": {
+    "bytes": 941,
+    "sha256": "1d86249b9bdc54c2ae6c6b84f9cc582c1e3d42b0339ddf45d2bf856cf59f55f6"
+  },
+  "futures/cm/daily/markPriceKlines/LINKUSD_PERP/1h/LINKUSD_PERP-1h-2023-08-28.zip": {
+    "bytes": 847,
+    "sha256": "27fd7f0fba727be2ffae03e5a5cb0cf1df086882fa299e705b6b07ba28db3a28"
+  },
+  "futures/cm/daily/markPriceKlines/LINKUSD_PERP/1h/LINKUSD_PERP-1h-2023-08-29.zip": {
+    "bytes": 869,
+    "sha256": "a9101cf1d23a07c785a057cbc7f16dd610b1ea125fcbedbc50462ce74c56bcf2"
+  },
+  "futures/cm/daily/markPriceKlines/LINKUSD_PERP/1h/LINKUSD_PERP-1h-2023-08-30.zip": {
+    "bytes": 884,
+    "sha256": "bd27d35d3f7e45a451a50133df3691696602efbbf56e843964ece75d43875c89"
+  },
+  "futures/cm/daily/markPriceKlines/LINKUSD_PERP/1h/LINKUSD_PERP-1h-2023-08-31.zip": {
+    "bytes": 834,
+    "sha256": "5a2ec6302d526ed4aa8955de9b9d7686b64ebfb417949ad5f94c1dcfb98b2c5e"
+  },
+  "futures/cm/daily/markPriceKlines/LTCUSD_230929/1h/LTCUSD_230929-1h-2023-08-28.zip": {
+    "bytes": 991,
+    "sha256": "6e938368c8bb9676b106a3d4d4a0e5d4c8d5d45ffe3b8ef6985b462f4b182496"
+  },
+  "futures/cm/daily/markPriceKlines/LTCUSD_230929/1h/LTCUSD_230929-1h-2023-08-29.zip": {
+    "bytes": 1018,
+    "sha256": "ea76e6962dbc470d8a9d52d618bf477bd7226ccc2d9fe3395a4c8d7280742bc1"
+  },
+  "futures/cm/daily/markPriceKlines/LTCUSD_230929/1h/LTCUSD_230929-1h-2023-08-30.zip": {
+    "bytes": 978,
+    "sha256": "9d381de08bc8b0d90080068e09b6564bb3dc30694121c3fe60de57827c053315"
+  },
+  "futures/cm/daily/markPriceKlines/LTCUSD_230929/1h/LTCUSD_230929-1h-2023-08-31.zip": {
+    "bytes": 996,
+    "sha256": "f9cc45c45d519bf29162cd96d8f3f41bff137bfbe76f051d63371c4f8135cfc7"
+  },
+  "futures/cm/daily/markPriceKlines/LTCUSD_231229/1h/LTCUSD_231229-1h-2023-08-28.zip": {
+    "bytes": 997,
+    "sha256": "2f3819da505e20ee25efce7f0d8b38376bbe93151ad1c59020f3dbb54a07bc1d"
+  },
+  "futures/cm/daily/markPriceKlines/LTCUSD_231229/1h/LTCUSD_231229-1h-2023-08-29.zip": {
+    "bytes": 1007,
+    "sha256": "7a5e8aea852816a7a0f36ff78ae2120a4792e66e77a94860375b74e7e59a42c2"
+  },
+  "futures/cm/daily/markPriceKlines/LTCUSD_231229/1h/LTCUSD_231229-1h-2023-08-30.zip": {
+    "bytes": 975,
+    "sha256": "89ab3e43051492cc0c1c08fb9e3cf02b497b18c7d4601d71a33ca5605605a307"
+  },
+  "futures/cm/daily/markPriceKlines/LTCUSD_231229/1h/LTCUSD_231229-1h-2023-08-31.zip": {
+    "bytes": 998,
+    "sha256": "ad4147579b09c61c6ed012bcb4bdcfdfdfbd87048ddb9f0fa6ef7d280ccbb579"
+  },
+  "futures/cm/daily/markPriceKlines/LTCUSD_PERP/1h/LTCUSD_PERP-1h-2023-08-28.zip": {
+    "bytes": 839,
+    "sha256": "be7ba90687c66c004b90bcdf4de5e78896a5e37a88788c0a6435e510b6a8382c"
+  },
+  "futures/cm/daily/markPriceKlines/LTCUSD_PERP/1h/LTCUSD_PERP-1h-2023-08-29.zip": {
+    "bytes": 877,
+    "sha256": "3778f2516238826a9f5c3e00a416c5f67cb19a9eecfaf05b14766706c412f178"
+  },
+  "futures/cm/daily/markPriceKlines/LTCUSD_PERP/1h/LTCUSD_PERP-1h-2023-08-30.zip": {
+    "bytes": 854,
+    "sha256": "c7dfbc29f4a16b80153ad64437997c8a0cf03acf5407010a96f921eba1231c3c"
+  },
+  "futures/cm/daily/markPriceKlines/LTCUSD_PERP/1h/LTCUSD_PERP-1h-2023-08-31.zip": {
+    "bytes": 871,
+    "sha256": "cc33a630408769f8dd942b9f8e51ba8064eea58427609bfe7cbac560d7932677"
+  },
+  "futures/cm/daily/markPriceKlines/SOLUSD_230929/1h/SOLUSD_230929-1h-2023-08-28.zip": null,
+  "futures/cm/daily/markPriceKlines/SOLUSD_230929/1h/SOLUSD_230929-1h-2023-08-29.zip": null,
+  "futures/cm/daily/markPriceKlines/SOLUSD_230929/1h/SOLUSD_230929-1h-2023-08-30.zip": null,
+  "futures/cm/daily/markPriceKlines/SOLUSD_230929/1h/SOLUSD_230929-1h-2023-08-31.zip": null,
+  "futures/cm/daily/markPriceKlines/SOLUSD_231229/1h/SOLUSD_231229-1h-2023-08-28.zip": null,
+  "futures/cm/daily/markPriceKlines/SOLUSD_231229/1h/SOLUSD_231229-1h-2023-08-29.zip": null,
+  "futures/cm/daily/markPriceKlines/SOLUSD_231229/1h/SOLUSD_231229-1h-2023-08-30.zip": null,
+  "futures/cm/daily/markPriceKlines/SOLUSD_231229/1h/SOLUSD_231229-1h-2023-08-31.zip": null,
+  "futures/cm/daily/markPriceKlines/SOLUSD_PERP/1h/SOLUSD_PERP-1h-2023-08-28.zip": {
+    "bytes": 869,
+    "sha256": "d0f169e71c50bd511150263f47d7205ff64e0a05cbc2573e5ad9c1f3b6f81a2f"
+  },
+  "futures/cm/daily/markPriceKlines/SOLUSD_PERP/1h/SOLUSD_PERP-1h-2023-08-29.zip": {
+    "bytes": 879,
+    "sha256": "408d3e522ae4575e7ca975ba304643db130e25cfb15f4d4cf5c011e8f7c2b4ea"
+  },
+  "futures/cm/daily/markPriceKlines/SOLUSD_PERP/1h/SOLUSD_PERP-1h-2023-08-30.zip": {
+    "bytes": 866,
+    "sha256": "acaf66a293844f08593b7928cf01bab290fb74b44bc9ab89145e89921c8863cc"
+  },
+  "futures/cm/daily/markPriceKlines/SOLUSD_PERP/1h/SOLUSD_PERP-1h-2023-08-31.zip": {
+    "bytes": 885,
+    "sha256": "3888b0339615814a226fdf6148b2d4eb28011eb95a53adfe88ed84a05841dc55"
+  },
+  "futures/cm/daily/markPriceKlines/XRPUSD_230929/1h/XRPUSD_230929-1h-2023-08-28.zip": {
+    "bytes": 883,
+    "sha256": "0600f911ba85d26bc68eed9ecbd16474bbb4feef8a1ea88306e898892dd49f00"
+  },
+  "futures/cm/daily/markPriceKlines/XRPUSD_230929/1h/XRPUSD_230929-1h-2023-08-29.zip": {
+    "bytes": 902,
+    "sha256": "2b344ac09e787baf7e8d9698549c883277c44746d820bd3dfd87de98cc867213"
+  },
+  "futures/cm/daily/markPriceKlines/XRPUSD_230929/1h/XRPUSD_230929-1h-2023-08-30.zip": {
+    "bytes": 894,
+    "sha256": "5649106cd3e8ae1c9913d6146663e0ae13dae7a7f8c52adf2c0900b29d35494c"
+  },
+  "futures/cm/daily/markPriceKlines/XRPUSD_230929/1h/XRPUSD_230929-1h-2023-08-31.zip": {
+    "bytes": 886,
+    "sha256": "c310849bf192b488dc14e9872b3a3bca2343b9fe490f44f1ef70a55512d8178e"
+  },
+  "futures/cm/daily/markPriceKlines/XRPUSD_231229/1h/XRPUSD_231229-1h-2023-08-28.zip": {
+    "bytes": 890,
+    "sha256": "33037b53e81b32d061fcbaa77bbe6454b7565bb35c49a342b99e3d4cda04f0b0"
+  },
+  "futures/cm/daily/markPriceKlines/XRPUSD_231229/1h/XRPUSD_231229-1h-2023-08-29.zip": {
+    "bytes": 903,
+    "sha256": "48818d1f19abb72c0f1152867d3cdf405e24c9f15dd118abaaf05ca87edb928f"
+  },
+  "futures/cm/daily/markPriceKlines/XRPUSD_231229/1h/XRPUSD_231229-1h-2023-08-30.zip": {
+    "bytes": 891,
+    "sha256": "18cc40b878dd59a276164702ca79f043d9c8945e17b959a9035d7362d7ddcb7e"
+  },
+  "futures/cm/daily/markPriceKlines/XRPUSD_231229/1h/XRPUSD_231229-1h-2023-08-31.zip": {
+    "bytes": 888,
+    "sha256": "224b989b7117528e0c831739c6d45894a48cfa6eeda40f33019867da048c7306"
+  },
+  "futures/cm/daily/markPriceKlines/XRPUSD_PERP/1h/XRPUSD_PERP-1h-2023-08-28.zip": {
+    "bytes": 821,
+    "sha256": "678ab55affe87254e290080752d79963053b049f891191cd571cd07dffcfc17b"
+  },
+  "futures/cm/daily/markPriceKlines/XRPUSD_PERP/1h/XRPUSD_PERP-1h-2023-08-29.zip": {
+    "bytes": 818,
+    "sha256": "73447315171576dfdcc716cc27757b9b81ad3fd7b54de74e494b2b57e556f2ac"
+  },
+  "futures/cm/daily/markPriceKlines/XRPUSD_PERP/1h/XRPUSD_PERP-1h-2023-08-30.zip": {
+    "bytes": 814,
+    "sha256": "987f1d66cfcc95520da96dd2f78a62bf13331f80b3361c3c2ef31c53fb471bea"
+  },
+  "futures/cm/daily/markPriceKlines/XRPUSD_PERP/1h/XRPUSD_PERP-1h-2023-08-31.zip": {
+    "bytes": 797,
+    "sha256": "ef880aa723eb8d1eb784a611cf33827e6d424c4fcda61795102785b48721be7d"
+  }
+}
