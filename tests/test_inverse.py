@@ -50,6 +50,18 @@ POLICY = ["perpetual"] * len(DAYS)
 
 
 class InverseTests(unittest.TestCase):
+    def test_single_cancelled_settlement(self):
+        from inverse_panel import CANCELLED, validate_anchors
+
+        hits = np.arange(CANCELLED + 24) % 8 == 0
+        with self.assertRaises(ValueError):
+            validate_anchors(hits)
+        hits[CANCELLED] = False
+        validate_anchors(hits)
+        hits[CANCELLED + 8] = False
+        with self.assertRaises(ValueError):
+            validate_anchors(hits)
+
     def test_sources_disjoint(self):
         self.assertEqual(len(set(files(DEV))), 2208)
         self.assertFalse(set(files(DEV)) & set(files(TEST)))

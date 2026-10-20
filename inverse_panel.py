@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import json
 from dataclasses import dataclass
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 
 import numpy as np
 
@@ -130,6 +130,18 @@ def tape(b, marks, end):
     return Tape(first, np.column_stack([x, r])), missing
 
 
+# https://www.binance.com/en-TR/support/announcement/detail/98a53406e1ef489fae140ae15106afca
+CANCELLED = index(date(2026, 6, 30)) * 24 + 8
+
+
+def validate_anchors(hits):
+    expected = np.ones_like(hits[::8])
+    if CANCELLED < len(hits):
+        expected[CANCELLED // 8] = False
+    if not np.array_equal(hits[::8], expected):
+        raise ValueError("Settlement grid differs from the published funding schedule")
+
+
 def settlements(cache, s, subsets, n):
     rates = np.zeros(n * 24)
     hits = np.zeros(n * 24, dtype=bool)
@@ -147,8 +159,7 @@ def settlements(cache, s, subsets, n):
                     raise ValueError(f"Overlapping payment for {s}")
                 rates[h] = float(r)
                 hits[h] = True
-    if not hits[::8].all():
-        raise ValueError(f"Missing eight-hour anchor for {s}")
+    validate_anchors(hits)
     return rates, int(hits.sum())
 
 
@@ -208,7 +219,7 @@ def load(cache, s, evaluation=False):
             raise ArithmeticError("Missing inverse premium")
     audit = dict(
         events=events,
-        off_cycle=events - n * 3,
+        off_cycle=events - n * 3 + int(CANCELLED < n * 24),
         expiries=len(a),
         proxy_hours=mark_gaps,
         funding_proxies=absent,
