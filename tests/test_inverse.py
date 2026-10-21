@@ -50,6 +50,34 @@ POLICY = ["perpetual"] * len(DAYS)
 
 
 class InverseTests(unittest.TestCase):
+    def test_held_out_label_changes_have_no_effect(self):
+        from inverse_model import fit_predict
+        from inverse_panel import multiplier
+
+        self.assertEqual((multiplier("BTC"), multiplier("ETH")), (100.0, 10.0))
+        t = index(date(2025, 1, 1))
+
+        def probe(rate):
+            data = [(0, j, j + 56, 0, np.array([j, j % 8, j % 12]), 0.25, 1.0) for j in range(600)]
+            data.extend(
+                (len(ASSETS), j, j + 56, 0, np.array([j, j % 8, j % 12]), 0.25, rate)
+                for j in [60, 130, 550, t]
+            )
+            proof = [{}]
+            out, _ = fit_predict(data, np.array([t]), "fund", proof, True)
+            self.assertEqual(proof[0]["fund"]["train_n"], 600)
+            return out
+
+        self.assertEqual(probe(8.0), probe(-8.0))
+
+    def test_target_face_and_capital(self):
+        c = market()
+        c.asset = "BTC"
+        b = play(c, DAYS, POLICY, FREE, 50000.0)
+        self.assertEqual(b.initial, 50000.0)
+        self.assertEqual(b.volume, 60000.0)
+        self.assertAlmostEqual(b.pnl.sum(), 0.0)
+
     def test_single_cancelled_settlement(self):
         from inverse_panel import CANCELLED, validate_anchors
 

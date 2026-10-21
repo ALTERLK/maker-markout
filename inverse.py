@@ -37,14 +37,14 @@ def score(rows):
     return max(table, key=table.get), table
 
 
-def review(books, days):
+def review(books, days, assets=ASSETS):
     base, passive = books[PASSIVE]
     out = {}
     for key, (b, sub) in books.items():
         delta = b.pnl - base.pnl
         by_asset = {
             s: round(float((a.pnl - r.pnl).sum()), 6)
-            for s, a, r in zip(ASSETS, sub, passive, strict=True)
+            for s, a, r in zip(assets, sub, passive, strict=True)
         }
         years = sorted({clock(t).year for t in days})
         by_year = {

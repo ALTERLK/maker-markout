@@ -1,0 +1,258 @@
+{
+  "futures/cm/settlements/ADAUSD_PERP-2025-01-01-2025-04-01.json": {
+    "count": 270,
+    "sha256": "c8572b7ba61567e0761dd161060e06cb720a83dc1222daffd7be511655b80c7d"
+  },
+  "futures/cm/settlements/ADAUSD_PERP-2025-04-01-2025-07-01.json": {
+    "count": 273,
+    "sha256": "b127933c0e8afcd55aab1154c16f6a7ad1465fdd3a96993fad4488fc520e3dd6"
+  },
+  "futures/cm/settlements/ADAUSD_PERP-2025-07-01-2025-10-01.json": {
+    "count": 276,
+    "sha256": "c0ff4944d1855968b67195a8ac845ffab4641961fc6922d80f5eaaa514c369a2"
+  },
+  "futures/cm/settlements/ADAUSD_PERP-2025-10-01-2026-01-01.json": {
+    "count": 276,
+    "sha256": "45de3d6a0396b3ab4f41c75d51f0f2a5c17971fd82f9d25ab2ef9bdc34bde598"
+  },
+  "futures/cm/settlements/ADAUSD_PERP-2026-01-01-2026-04-01.json": {
+    "count": 270,
+    "sha256": "9775672a8e24b30b602c1bedf4bcee4bad6f8b6f57c4544009e7a5a63b56f57d"
+  },
+  "futures/cm/settlements/ADAUSD_PERP-2026-04-01-2026-07-01.json": {
+    "count": 272,
+    "sha256": "cadcd377f25c00e953f24b18b291fe38fa2d81be8cd686a9c6d2c33d2644e223"
+  },
+  "futures/cm/settlements/ADAUSD_PERP-2026-07-01-2026-10-01.json": {
+    "count": 276,
+    "sha256": "01556350d0551d50b016c220f2d00ac6fc36bd743ed9caea90adc72c32880a6c"
+  },
+  "futures/cm/settlements/ADAUSD_PERP-2026-10-01-2026-12-01.json": {
+    "count": 183,
+    "sha256": "6e4de68ad18cf5ae86162949cf1f57360b277febfdbfe2b66767468ca4c130e6"
+  },
+  "futures/cm/settlements/BCHUSD_PERP-2025-01-01-2025-04-01.json": {
+    "count": 270,
+    "sha256": "776e7e9fccad9c5e979a05230ea8692beaab36d750ac695fec85f692a9c1e372"
+  },
+  "futures/cm/settlements/BCHUSD_PERP-2025-04-01-2025-07-01.json": {
+    "count": 273,
+    "sha256": "9d4add3ae248a88c1d6ae02a77865998d9ebb59a2e0b4e1f7c1971b8d8ea6884"
+  },
+  "futures/cm/settlements/BCHUSD_PERP-2025-07-01-2025-10-01.json": {
+    "count": 276,
+    "sha256": "7ad06ca413984cd74c3553f0793db6fb88a3646d78c917a1d1f4deb25ad0b98f"
+  },
+  "futures/cm/settlements/BCHUSD_PERP-2025-10-01-2026-01-01.json": {
+    "count": 276,
+    "sha256": "d1b4c3f1eaa33bcc5af3f0aba77dfff4e01cd43651a03facd7a62cf108719de5"
+  },
+  "futures/cm/settlements/BCHUSD_PERP-2026-01-01-2026-04-01.json": {
+    "count": 270,
+    "sha256": "2fabc07e6bd7ec9e3990018a9160e546b6fec69a7c13b79babd57189ddff8064"
+  },
+  "futures/cm/settlements/BCHUSD_PERP-2026-04-01-2026-07-01.json": {
+    "count": 272,
+    "sha256": "58c56b5d00a6f618899e2dba82101ff771d3e8476379474e6a351b420108fc39"
+  },
+  "futures/cm/settlements/BCHUSD_PERP-2026-07-01-2026-10-01.json": {
+    "count": 276,
+    "sha256": "9671c3a91ddf9015f7fe79455e87b17795fa06184a028b4b0f044d39d1629682"
+  },
+  "futures/cm/settlements/BCHUSD_PERP-2026-10-01-2026-12-01.json": {
+    "count": 183,
+    "sha256": "0d66c174ce3c12381ba5e678414b09451ecda564d6b044f6f1611a372a5e8d32"
+  },
+  "futures/cm/settlements/BNBUSD_PERP-2025-01-01-2025-04-01.json": {
+    "count": 270,
+    "sha256": "7c950312a131b6cf0db15cfdae8cb8e097789fee8f20cb6290ec65dfd7216706"
+  },
+  "futures/cm/settlements/BNBUSD_PERP-2025-04-01-2025-07-01.json": {
+    "count": 273,
+    "sha256": "4012ea23263669f3dd3e861c623cf0a700692ed5ed12fb3cfe3297566c93e889"
+  },
+  "futures/cm/settlements/BNBUSD_PERP-2025-07-01-2025-10-01.json": {
+    "count": 276,
+    "sha256": "b7b940bac86f633a91c7cf802887bb2ad1c2f3e08b2f39b07d96d96f7c21c0e9"
+  },
+  "futures/cm/settlements/BNBUSD_PERP-2025-10-01-2026-01-01.json": {
+    "count": 276,
+    "sha256": "13dca0825868b355899c52bcd5910333f29ca48339210487fec85fe8a7bd53ad"
+  },
+  "futures/cm/settlements/BNBUSD_PERP-2026-01-01-2026-04-01.json": {
+    "count": 270,
+    "sha256": "86d80059414f9830441313beb4564766f0a9094dfb7a9ba0fd71602057da0ed7"
+  },
+  "futures/cm/settlements/BNBUSD_PERP-2026-04-01-2026-07-01.json": {
+    "count": 272,
+    "sha256": "4444de9e0e190bba77749c53ed4eb02ea3942c903b609552c6e3daf9722bb847"
+  },
+  "futures/cm/settlements/BNBUSD_PERP-2026-07-01-2026-10-01.json": {
+    "count": 276,
+    "sha256": "ca3f0e6cb85f0038cf3bda59d998dcaf4b84ca641120b8cd533f933417187cc7"
+  },
+  "futures/cm/settlements/BNBUSD_PERP-2026-10-01-2026-12-01.json": {
+    "count": 183,
+    "sha256": "5d045502f993a22c211ad8da7f5ee39ba3e87f5b19aac282084da593b72e9343"
+  },
+  "futures/cm/settlements/DOTUSD_PERP-2025-01-01-2025-04-01.json": {
+    "count": 270,
+    "sha256": "53e97ac7cb3f202d586ec228592e6edac71464de4600a0ce53e692ea8043f5d7"
+  },
+  "futures/cm/settlements/DOTUSD_PERP-2025-04-01-2025-07-01.json": {
+    "count": 273,
+    "sha256": "1edb81363dff68ed9f4f1dce9d74219ad1fc2377d78a1822fa60617cf352682c"
+  },
+  "futures/cm/settlements/DOTUSD_PERP-2025-07-01-2025-10-01.json": {
+    "count": 276,
+    "sha256": "d834ca6e583e2021b47bf5f14dc3335c568804712a3fe23dd9cc7e539c27141c"
+  },
+  "futures/cm/settlements/DOTUSD_PERP-2025-10-01-2026-01-01.json": {
+    "count": 276,
+    "sha256": "b8662c7908f599a594084992aa64a9842db9b43c771a03fdad4defe894f9c846"
+  },
+  "futures/cm/settlements/DOTUSD_PERP-2026-01-01-2026-04-01.json": {
+    "count": 270,
+    "sha256": "88b8575a139c4805c0794e8f846dc08f0c42a42d9c64e680366fd9a105c8fba1"
+  },
+  "futures/cm/settlements/DOTUSD_PERP-2026-04-01-2026-07-01.json": {
+    "count": 272,
+    "sha256": "b91ff37898af82160be85aa489710da0875012a182f1928dcc62d23ff35a1cce"
+  },
+  "futures/cm/settlements/DOTUSD_PERP-2026-07-01-2026-10-01.json": {
+    "count": 276,
+    "sha256": "0a357e220920c5fd6e26273f90719296d33eef8695034bb1750a3ebbb8272be7"
+  },
+  "futures/cm/settlements/DOTUSD_PERP-2026-10-01-2026-12-01.json": {
+    "count": 183,
+    "sha256": "6cf42f14f89e13309b8f4b345aefc2060a009ef6b0cb0c72f476ee1b89ce4fa6"
+  },
+  "futures/cm/settlements/LINKUSD_PERP-2025-01-01-2025-04-01.json": {
+    "count": 270,
+    "sha256": "037fd255f9a8bb5e1ee54df2189a9681368d6e4a1188580ad4af561380522b3a"
+  },
+  "futures/cm/settlements/LINKUSD_PERP-2025-04-01-2025-07-01.json": {
+    "count": 273,
+    "sha256": "1c2bfb519d48f844444ac14eed5db2e78246c728704a20981a8ef538b4784168"
+  },
+  "futures/cm/settlements/LINKUSD_PERP-2025-07-01-2025-10-01.json": {
+    "count": 276,
+    "sha256": "6b1d83c20f7bcc90b06534aa047e3ecedc671607416bbbc4a1043e1a0289d5a3"
+  },
+  "futures/cm/settlements/LINKUSD_PERP-2025-10-01-2026-01-01.json": {
+    "count": 276,
+    "sha256": "85525d3d60f209dc0d5a1285f3c480442495acf29d9d6c5e25f97d04ef363d99"
+  },
+  "futures/cm/settlements/LINKUSD_PERP-2026-01-01-2026-04-01.json": {
+    "count": 270,
+    "sha256": "8627507d48557f2b06d05e28e381080b5ac6fecd94bc86f6a7901d49f96a78fa"
+  },
+  "futures/cm/settlements/LINKUSD_PERP-2026-04-01-2026-07-01.json": {
+    "count": 272,
+    "sha256": "5a308ea900445cc0b32e2967380702804949b1099bf0cea1b75fef37150a8e1f"
+  },
+  "futures/cm/settlements/LINKUSD_PERP-2026-07-01-2026-10-01.json": {
+    "count": 276,
+    "sha256": "ce4006693a590b2ca345f732e2904f4c1bc0e5abeb3100c2e8541779dd0a9714"
+  },
+  "futures/cm/settlements/LINKUSD_PERP-2026-10-01-2026-12-01.json": {
+    "count": 183,
+    "sha256": "43ceb75b10494dd26274d3fafc24d69dcb45607924d965ea377995ae22123b85"
+  },
+  "futures/cm/settlements/LTCUSD_PERP-2025-01-01-2025-04-01.json": {
+    "count": 270,
+    "sha256": "9e6ad458f49db03c0c4442f2e8a626fd084876ccc674ef9804a1c69e953e0752"
+  },
+  "futures/cm/settlements/LTCUSD_PERP-2025-04-01-2025-07-01.json": {
+    "count": 273,
+    "sha256": "a15637df60e5eb089f7380e2577f9f6c080426edf5e781b405bf7cd5a237ca41"
+  },
+  "futures/cm/settlements/LTCUSD_PERP-2025-07-01-2025-10-01.json": {
+    "count": 276,
+    "sha256": "27399b96d411cf4bc69815e9f6c5d9dd56f6c284794a3ed143eba8f1e1c71800"
+  },
+  "futures/cm/settlements/LTCUSD_PERP-2025-10-01-2026-01-01.json": {
+    "count": 276,
+    "sha256": "8e699201351d8585a97581989df3750c7c02ad1d9bb3756818f7d49ec04cc0cb"
+  },
+  "futures/cm/settlements/LTCUSD_PERP-2026-01-01-2026-04-01.json": {
+    "count": 270,
+    "sha256": "38a19f520b34d8e21f670e72ab10e1aac8fe7de7786c69deb29cc83eaefa6df1"
+  },
+  "futures/cm/settlements/LTCUSD_PERP-2026-04-01-2026-07-01.json": {
+    "count": 272,
+    "sha256": "2f0dd5e78078587a03537a02b5aa12c8f53e0ae5daa5033c22ee246b72e06528"
+  },
+  "futures/cm/settlements/LTCUSD_PERP-2026-07-01-2026-10-01.json": {
+    "count": 276,
+    "sha256": "2009f08fb6c71ef494c0da2e74d13374deb446568a3752171fc2ae175472ab34"
+  },
+  "futures/cm/settlements/LTCUSD_PERP-2026-10-01-2026-12-01.json": {
+    "count": 183,
+    "sha256": "84cbec82a4b543a347b7d900164c5b2bcf14cd7ca68afcf5309f7522e773c07c"
+  },
+  "futures/cm/settlements/SOLUSD_PERP-2025-01-01-2025-04-01.json": {
+    "count": 270,
+    "sha256": "944dd990c2667ec03afc14d4ac5018937e142052c1fd781a4bf08df68800eac8"
+  },
+  "futures/cm/settlements/SOLUSD_PERP-2025-04-01-2025-07-01.json": {
+    "count": 273,
+    "sha256": "1dd0f33e999054790bc948b69499b3aa8ed44f0363ab5f248e12253b15bd38a1"
+  },
+  "futures/cm/settlements/SOLUSD_PERP-2025-07-01-2025-10-01.json": {
+    "count": 276,
+    "sha256": "efeb57ee48aaa8383d60e71550b9e1d308f92964e7c84d44fb4c54f6dc59c99a"
+  },
+  "futures/cm/settlements/SOLUSD_PERP-2025-10-01-2026-01-01.json": {
+    "count": 276,
+    "sha256": "99075c2b080db721c30dfd8205526d9e60be9954511d817e57149bcf6627859c"
+  },
+  "futures/cm/settlements/SOLUSD_PERP-2026-01-01-2026-04-01.json": {
+    "count": 270,
+    "sha256": "df6b0be5bed64a9506f12d56b0b51f17d88842d7a227108305083bddce995283"
+  },
+  "futures/cm/settlements/SOLUSD_PERP-2026-04-01-2026-07-01.json": {
+    "count": 272,
+    "sha256": "b322eb329bf845e30548ecc940fb8fe0cfd5ec19c47539f6dafd29c5beb3de67"
+  },
+  "futures/cm/settlements/SOLUSD_PERP-2026-07-01-2026-10-01.json": {
+    "count": 276,
+    "sha256": "ae3596cc50fadc3ba6240c6e7504b208beceab389573f284ab16b3971479ff64"
+  },
+  "futures/cm/settlements/SOLUSD_PERP-2026-10-01-2026-12-01.json": {
+    "count": 183,
+    "sha256": "84cbfea8cff0b9ce7a62d9a8a91618d30822e7fbea78797a1197c6a126bc6983"
+  },
+  "futures/cm/settlements/XRPUSD_PERP-2025-01-01-2025-04-01.json": {
+    "count": 270,
+    "sha256": "e12666c336063c51d1332d3c9f3dbb4b0372490b5851afb23ab0a23c4151fac6"
+  },
+  "futures/cm/settlements/XRPUSD_PERP-2025-04-01-2025-07-01.json": {
+    "count": 273,
+    "sha256": "2036de429c760c7e72ea490089654a57cd22bb584813c2618433ef852881c42f"
+  },
+  "futures/cm/settlements/XRPUSD_PERP-2025-07-01-2025-10-01.json": {
+    "count": 276,
+    "sha256": "b9058644aff98b80ecb8ffb0aaf64cf7e44d28597cf0c68906eecd3fdf78a694"
+  },
+  "futures/cm/settlements/XRPUSD_PERP-2025-10-01-2026-01-01.json": {
+    "count": 276,
+    "sha256": "96b351d446f72e9da6570707ad3860ebf9278ee7446a9fe51d75c363fb37d53a"
+  },
+  "futures/cm/settlements/XRPUSD_PERP-2026-01-01-2026-04-01.json": {
+    "count": 270,
+    "sha256": "9455adada56b5f04c5769fec7b80c7d6b6dbcc71a4b3d9554b8256f982257174"
+  },
+  "futures/cm/settlements/XRPUSD_PERP-2026-04-01-2026-07-01.json": {
+    "count": 272,
+    "sha256": "e924a8056d33b9bf0d45111a628115b01c432fc1f72056d4ea3bfc102ebafe04"
+  },
+  "futures/cm/settlements/XRPUSD_PERP-2026-07-01-2026-10-01.json": {
+    "count": 276,
+    "sha256": "c2a749ba90986d7c2563c47fa0b700b91a5f9ddad47fb151e0ed33eed04c8094"
+  },
+  "futures/cm/settlements/XRPUSD_PERP-2026-10-01-2026-12-01.json": {
+    "count": 183,
+    "sha256": "390b196bbe99a686527d394ea97f6281e60c98f7108cbf8bcca1d85eef76c5ff"
+  }
+}

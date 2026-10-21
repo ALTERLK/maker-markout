@@ -18,7 +18,15 @@ from delivery_design import save
 
 ASSETS = ("BNB", "ADA", "LINK", "BCH", "XRP", "DOT", "LTC", "SOL")
 FIRST = date(2022, 1, 1)
-SOURCE = {DEV: (FIRST, LOCK_DATE), TEST: (LOCK_DATE, END)}
+TRANSFER = "transfer"
+TARGETS = ("BTC", "ETH")
+SOURCE = {DEV: (FIRST, LOCK_DATE), TEST: (LOCK_DATE, END), TRANSFER: (FIRST, END)}
+
+
+def universe(subset):
+    return TARGETS if subset == TRANSFER else ASSETS
+
+
 ORIGIN = date(1970, 1, 1)
 HOUR = 3600000
 URL = "https://dapi.binance.com/dapi/v1/fundingRate"
@@ -36,7 +44,7 @@ def files(subset):
     start, end = SOURCE[subset]
     for i in range(index(start), index(end)):
         month = f"{period(i):%Y-%m}"
-        for asset in ASSETS:
+        for asset in universe(subset):
             spot = f"{asset}USDT"
             yield f"spot/monthly/klines/{spot}/1h/{spot}-1h-{month}.zip"
             suffixes = ["PERP"] + [f"{dt:%y%m%d}" for dt in candidates(i // 12, i % 12 + 1)]
@@ -50,8 +58,8 @@ def registry(subset, suffix):
     return ROOT / "evidence" / f"inverse_{subset}_{suffix}.json"
 
 
-def gap_files():
-    for s in ASSETS:
+def gap_files(subset=DEV):
+    for s in universe(subset):
         for suffix in ("PERP", "230929", "231229"):
             symbol = s + "USD_" + suffix
             for bar in BARS:
@@ -63,9 +71,9 @@ def inventory(subset):
     entries = json.loads(registry(subset, "files").read_text(encoding="utf8"))
     if set(entries) != set(files(subset)):
         raise ValueError("Wrong input inventory")
-    if subset == DEV:
-        gap = json.loads(registry(DEV, "gap").read_text(encoding="utf8"))
-        if set(gap) != set(gap_files()):
+    if subset in (DEV, TRANSFER):
+        gap = json.loads(registry(subset, "gap").read_text(encoding="utf8"))
+        if set(gap) != set(gap_files(subset)):
             raise ValueError("Unexpected supplement")
         entries.update(gap)
     return {k: r for k, r in entries.items() if r}
@@ -76,7 +84,7 @@ def requests(subset):
     for i in range(index(start), index(end), 3):
         t1 = period(i)
         t2 = min(period(i + 3), end)
-        for s in ASSETS:
+        for s in universe(subset):
             yield (s, t1, t2)
 
 
@@ -152,13 +160,13 @@ def main():
     ap.add_argument("--cache", type=Path, default=ROOT / "local")
     ap.add_argument("--initial", action="store_true")
     ap.add_argument("--jobs", type=int, choices=range(1, 7), default=4)
-    ap.add_argument("--subset", choices=(DEV, TEST), default=DEV)
+    ap.add_argument("--subset", choices=(DEV, TEST, TRANSFER), default=DEV)
     ap.add_argument("--part", choices=("files", "rates", "gap", "both"), default="both")
     o = ap.parse_args()
     if o.part in ("files", "both"):
         collect(o.cache, list(files(o.subset)), registry(o.subset, "files"), o.jobs, o.initial, True)
-    if o.subset == DEV and o.part in ("gap", "both"):
-        collect(o.cache, list(gap_files()), registry(DEV, "gap"), o.jobs, o.initial, True)
+    if o.subset in (DEV, TRANSFER) and o.part in ("gap", "both"):
+        collect(o.cache, list(gap_files(o.subset)), registry(o.subset, "gap"), o.jobs, o.initial, True)
     if o.part in ("rates", "both"):
         pull_rates(o.cache, o.subset, o.initial)
 

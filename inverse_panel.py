@@ -18,6 +18,8 @@ from inverse_archives import (
     FIRST,
     HOUR,
     ORIGIN,
+    TARGETS,
+    TRANSFER,
     inventory,
     registry,
     requests,
@@ -62,7 +64,7 @@ class Panel:
         return [k for k in sorted(self.active) if k - t > ROLL and self.active[k][t]]
 
 
-def bars(cache, files, n, is_spot=False, is_mark=False):
+def bars(cache, files, n, is_spot=False, is_mark=False, face=FACE):
     rows = np.full((n * 24, 4), np.nan)
     seen = np.zeros(len(rows), dtype=bool)
     for k, val in sorted(files.items(), key=lambda item: ("/daily/" in item[0], item[0])):
@@ -92,7 +94,7 @@ def bars(cache, files, n, is_spot=False, is_mark=False):
                 continue
             base = float(row[7])
             buy = float(row[9])
-            vwap = base / vol if is_spot else vol * FACE / base
+            vwap = base / vol if is_spot else vol * face / base
             if not 0 <= buy <= vol + 1e-7 or not 0 < low <= min(op, cl) <= max(op, cl) <= high:
                 raise ValueError(f"Invalid bar {k} {ms}")
             # Inverse archives round aggregate coin turnover to eight decimals.
@@ -163,8 +165,16 @@ def settlements(cache, s, subsets, n):
     return rates, int(hits.sum())
 
 
+def multiplier(asset):
+    return 100.0 if asset == "BTC" else FACE
+
+
 def load(cache, s, evaluation=False):
     subsets = (DEV, TEST) if evaluation else (DEV,)
+    if s in TARGETS:
+        if not evaluation:
+            raise ValueError("Transfer contracts are test-only")
+        subsets = (TRANSFER,)
     n = index(END if evaluation else LOCK_DATE)
     files = {}
     for part in subsets:
@@ -176,6 +186,7 @@ def load(cache, s, evaluation=False):
             cache,
             {k: v for k, v in files.items() if k.replace("/daily/", "/monthly/").startswith(prefix)},
             n,
+            face=multiplier(s),
             **kw,
         )
 
@@ -205,7 +216,7 @@ def load(cache, s, evaluation=False):
         x = np.zeros(n * 24)
         rel = np.full(n * 24, np.nan)
         ix = slice(q.start, q.start + len(q.data))
-        x[ix] = q.data[:, VOL] * FACE
+        x[ix] = q.data[:, VOL] * multiplier(s)
         rel[ix] = 1e4 * sp[ix, CLOSE] * (1 / perp[ix, CLOSE] - 1 / q.data[:, CLOSE])
         t = x.reshape(-1, 24)
         ok = (t.sum(axis=1) >= 1_000_000) & ((t > 0).sum(axis=1) >= 18) & (t[:, -1] > 0)

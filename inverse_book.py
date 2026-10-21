@@ -19,6 +19,7 @@ from inverse_panel import (
     VOL,
     VWAP,
     clock,
+    multiplier,
 )
 
 CAPITAL = BOOK / len(ASSETS)
@@ -76,9 +77,9 @@ class Account:
         return np.diff(self.value[23::24], prepend=self.initial)
 
 
-def inverse_trade(k, n, ref, spot, costs):
+def inverse_trade(k, n, ref, spot, costs, unit=FACE):
     """Positive n increases the short. Negative coin flow buys required collateral."""
-    face = n * FACE
+    face = n * unit
     px = ref * (1 - np.sign(n) * costs.slip(k) * 0.0001)
     coin_fee = abs(face) * costs.fee(k) * 0.0001 / px
     drag = face * (1 / px - 1 / ref)
@@ -120,7 +121,7 @@ def request(c, day, old, rule):
     return choose(c, day, old, scores, BASE.one_way)
 
 
-def play(c, days, rules, cost=BASE):
+def play(c, days, rules, cost=BASE, capital=CAPITAL):
     if len(days) != len(rules) or len(days) <= ROLL or not np.all(np.diff(days) == 1):
         raise ValueError("Calendar error")
     if not 0 < cost.cap <= 1 or cost.lag not in (1, 2) or min(cost.fee_scale, cost.slip_scale) < 0:
@@ -128,9 +129,11 @@ def play(c, days, rules, cost=BASE):
     pos = {}
     target = None
     wallet = 0.0
-    cash = CAPITAL
+    cash = capital
+    unit = multiplier(c.asset)
+    limit = int(capital * 0.30 / unit)
     size = len(days) * 24
-    b = Account(CAPITAL, np.zeros(size))
+    b = Account(capital, np.zeros(size))
     s = c.legs[SPOT].data
     p = c.legs[PERP].data
     exit_hour = 24 * (int(days[-1]) + 1 - ROLL) + cost.lag
@@ -139,7 +142,7 @@ def play(c, days, rules, cost=BASE):
         day = int(day)
         if day * 24 + cost.lag >= exit_hour:
             instruction = None
-        elif target is not None and pos.get(target, 0) < LOTS and (not target or target - day > ROLL):
+        elif target is not None and pos.get(target, 0) < limit and (not target or target - day > ROLL):
             instruction = target
         else:
             instruction = request(c, day, target, rules[i])
@@ -152,12 +155,12 @@ def play(c, days, rules, cost=BASE):
                 target = instruction
             if any(k > 0 and h >= k * 24 + 8 for k in pos):
                 raise Incomplete(f"Missed pre-delivery exit for {c.asset} on {clock(day)}")
-            amount = pos.get(PERP, 0) * FACE * c.rates[h] / p[h, START_MARK]
+            amount = pos.get(PERP, 0) * unit * c.rates[h] / p[h, START_MARK]
             wallet += amount
             b.payments += amount * s[h, CLOSE]
             stock = s[h, VWAP]
             before = s[h - 1, CLOSE]
-            outstanding = LOTS if target is not None else 0
+            outstanding = limit if target is not None else 0
             want = outstanding - pos.get(target, 0)
             old = [k for k in pos if k != target]
             if s[h, VOL] and (old or want):
@@ -171,12 +174,12 @@ def play(c, days, rules, cost=BASE):
                 def allocate(k, n):
                     nonlocal wallet, budget
                     r = c.legs[k].row(h)
-                    move, fee, drag = inverse_trade(k, n, r[VWAP], stock, cost)
+                    move, fee, drag = inverse_trade(k, n, r[VWAP], stock, cost, unit)
                     wallet += move
                     budget -= abs(move)
                     b.fees += fee
                     b.slippage += drag
-                    b.volume += abs(n) * FACE
+                    b.volume += abs(n) * unit
                     b.clips += 1
                     pos[k] = pos.get(k, 0) + n
                     if not pos[k]:
@@ -190,9 +193,9 @@ def play(c, days, rules, cost=BASE):
                         lots = min(lots, remaining[target])
                     if not lots:
                         continue
-                    per_lot = 1.01 * FACE / c.legs[k].row(h)[VWAP]
+                    per_lot = 1.01 * unit / c.legs[k].row(h)[VWAP]
                     if target is not None:
-                        per_lot += 1.01 * FACE / c.legs[target].row(h)[VWAP]
+                        per_lot += 1.01 * unit / c.legs[target].row(h)[VWAP]
                     lots = min(lots, int(budget / per_lot))
                     if lots:
                         allocate(k, -lots)
@@ -203,13 +206,13 @@ def play(c, days, rules, cost=BASE):
                     lots = min(
                         extra,
                         remaining[target],
-                        int(budget * c.legs[target].row(h)[VWAP] / (1.01 * FACE)),
+                        int(budget * c.legs[target].row(h)[VWAP] / (1.01 * unit)),
                     )
                     # Do not open a tiny partial short whose paired spot buy
                     # could fall under the wallet conversion minimum.
                     if lots > 0 and (pos or lots >= MIN_OPEN):
                         allocate(target, lots)
-            if any(v <= 0 for v in pos.values()) or sum(pos.values()) > LOTS:
+            if any(v <= 0 for v in pos.values()) or sum(pos.values()) > limit:
                 raise ArithmeticError("Exposure outside limit")
             if pos.get(target, 0) != outstanding or (target is None and pos):
                 b.partial_hours += 1
@@ -224,12 +227,12 @@ def play(c, days, rules, cost=BASE):
                 cash += adj
                 wallet -= trade
             # The marked coin balance includes the inverse short's unrealised P&L.
-            base = sum(q * FACE / c.legs[k].row(h)[MARK] for k, q in pos.items())
+            base = sum(q * unit / c.legs[k].row(h)[MARK] for k, q in pos.items())
             if pos:
                 b.min_cover = min(b.min_cover, (wallet + base) / base)
             b.net_coin = max(b.net_coin, abs(wallet) * s[h, CLOSE])
-            b.dated += (sum(pos.values()) - pos.get(PERP, 0)) / LOTS
-            b.served += sum(pos.values()) / LOTS
+            b.dated += (sum(pos.values()) - pos.get(PERP, 0)) / limit
+            b.served += sum(pos.values()) / limit
             b.value[h - first] = cash + (base + wallet) * s[h, CLOSE]
             if b.min_cover < 0.1 or cash < 0 or not np.isfinite(b.value[h - first]):
                 raise ArithmeticError(
@@ -297,5 +300,5 @@ def simulate(panel, f, method, cost=BASE):
             ]
         else:
             choices = f.actions[method][i] if method in f.actions else [method] * len(f.days)
-        sleeves.append(play(c, f.days, choices, cost))
+        sleeves.append(play(c, f.days, choices, cost, BOOK / len(panel)))
     return aggregate(sleeves), sleeves
