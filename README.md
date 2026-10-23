@@ -2,28 +2,34 @@
 
 [![Research checks](https://github.com/ALTERLK/maker-markout/actions/workflows/checks.yml/badge.svg)](https://github.com/ALTERLK/maker-markout/actions/workflows/checks.yml)
 
-**When does a prediction pay for the trade?** I tested two decisions in digital asset markets. A market maker can decline a risky fill. A holder of spot can short a matching perpetual to collect funding. Each decision has a different execution cost and a different benchmark.
+**When does a forecast earn its trading costs?** I tested two decisions in crypto markets. A market maker can decline a risky fill. A spot holder can change the short contract used to hedge inventory. The Python and Rust replays track what each decision did to fills, funding, exposure and final P&L.
 
-[Carry and execution](docs/carry.md) · [Adverse selection](docs/findings.md) · [Transfer across contracts](docs/transfer.md) · [Reproduce the studies](docs/reproduction.md)
+[Hedge selection](docs/delivery.md) · [Inverse futures](docs/inverse-transfer.md) · [Adverse selection](docs/findings.md) · [Quote transfer](docs/transfer.md) · [Reproduce](docs/reproduction.md)
 
-| Decision | Result after testing |
+| Research question | Result |
 | --- | --- |
+| Can a change of hedge improve carry? | The BTC and ETH model earned **3.34% net** over 699 days, against **2.22%** with the same spot trades and perpetual shorts. At 5% of minute volume, the lead was **1.10 percentage points**. |
+| Does the forecast transfer across instruments? | Trained on eight other assets, the model earned **3.26%** on BTC and ETH inverse futures. Perpetuals earned **2.34%** and a 28-day funding rule earned **3.71%**. |
 | Which BTC fills are most vulnerable? | The highest-risk decile captured **36.2%** of five-second losses of at least 5 bp. ROC AUC reached **0.759** on 767,524 simulated fills across six walk-forward folds and **0.751** on a separate date. |
-| When should the hedge be on? | The learned rule earned **+1.54% net** over 699 days on 100,000 USDT including collateral. The passive hedge earned **+2.22%**. Extra trading costs explain 71% of the shortfall. |
-| How much volume would execution require? | Splitting 31 orders into 155 paired slices reduced peak spot participation from **17.33% to 3.47%** of reported minute volume. Repricing at minute VWAP plus costs left **+1.54%** in a post hoc check. |
-| Can a BTC-trained filter transfer? | On ETH the filter cut net loss from **5.99 to 0.93 bp** per unit of entry notional. A profitable wider setting on ETH failed to replicate on SOL and XRP. |
+| Does safer quoting improve execution? | The filter reduced adverse fills on all 24 BTC test dates, but the book lost money. A wider quote setting that earned money on ETH failed to replicate on SOL and XRP. |
 
-All results below are historical simulations or read-only feed checks. The project has no order interface.
+All returns are cumulative historical simulations after fees, adverse slippage and liquidation. Read-only feed checks measure local latency. The project has no order interface.
 
-## Funding paid for the hedge
+## Changing the short contract
 
-The BTC and ETH sleeves hold spot and short equal units of the corresponding linear perpetual. Monthly refits predict 28-day funding and basis P&L. The forecast determines when to enter or exit. Position limits, financing assumptions and fees apply equally to the controls.
+The [first model](docs/carry.md) entered and exited both sides of a spot and perpetual position. It earned 1.54% against 2.22% for the passive hedge. Extra trading costs explained 481.63 USDT of the 676.53 USDT shortfall. In the next test I kept the same spot inventory as the passive hedge and let two ridge regressions choose between perpetuals and quarterly futures.
 
-![Monthly net return after fees and two-sided slippage, compared with trailing funding and passive carry.](docs/carry.svg)
+![Cumulative net return and incremental basis, funding, fees and slippage on 100,000 USDT](docs/delivery.svg)
 
-The simulation charged 10 bp on spot, 5 bp on the perpetual and 2 bp of adverse slippage on **each leg at each trade**. It paid to close all positions. Net P&L was **1,542.47 USDT**. At 10 bp slippage per leg the book earned 0.96%. A combined funding haircut, delay and slippage stress left just 0.07%.
+Both sleeves opened short June 2025 futures. BTC moved back to perpetuals in February and ETH in April. Those opening positions account for the entire lead. **The strongest simple controls earned more.** Rolling to the longest eligible contract earned 3.60% and using trailing 28-day funding earned 3.65%. The model also had a larger drawdown than perpetuals, 0.46% against 0.18%.
 
-The model collected less funding and paid 481.63 USDT more in trading costs than the passive hedge. I would keep the lower-turnover benchmark. The [cash-flow audit](reconcile.py) independently reconstructed 469,728 hourly balances. [Monthly ledger](evidence/carry.json) · [Minute pricing](evidence/minute_stress.json) · [Sliced orders](evidence/slicing.json)
+The [execution replay](docs/delivery.md) split 16 orders into 174 paired fills at minute VWAP. With a common early exit, all six rules could finish at 5% participation and the two strongest controls still led. An [independent ledger](delivery_checks.py) reconciled 1,207,872 pairs of hourly trade and mark valuations.
+
+## Transferring to coin collateral
+
+The [eight-asset experiment](docs/inverse.md) charged for collateral conversions and modelled partial rolls in coin-margined contracts. The preselected rule could wait in cash. It lost to perpetuals, 1.69% versus 1.97%. I then fixed one always-invested alternative for a [test on two held-out contracts](docs/inverse-transfer.md). BTC and ETH inverse labels never entered either regression.
+
+On these two assets the lead over perpetuals survived doubled fees and slippage with an extra hour of delay, **2.93% versus 2.22%**. The model gave up part of its lead in 2026. The 56-day paired block interval for the base difference ran from −0.71 to +2.94 points. Contracts changed across tests, but the same 699 calendar days recur. I would want fresh market cycles and executable quotes before relying on a model advantage.
 
 ## Predicting adverse fills
 
@@ -66,6 +72,9 @@ The [reproduction guide](docs/reproduction.md) covers source downloads and refit
 
 | Question | Rule before evaluation | Evidence |
 | --- | --- | --- |
+| Does switching just the hedge help? | [Linear specification](https://github.com/ALTERLK/maker-markout/commit/9c6a3f614aa417e45485b98aa5dd9ec1c200a19c) | [Attribution and liquidity](docs/delivery.md) |
+| Can the policy avoid bad carry by holding cash? | [Eight-asset design](https://github.com/ALTERLK/maker-markout/commit/dca4b4fc46c3d50022c063cce67f7e9665e6b097) | [Coin collateral and costs](docs/inverse.md) |
+| Can the model transfer without target labels? | [BTC and ETH holdout](https://github.com/ALTERLK/maker-markout/commit/59c90b4aec817ef65bbe2c1fcbf72047d679c7cb) | [Comparison with rolling rules](docs/inverse-transfer.md) |
 | Could funding cover all trading costs? | [28-day model and cutoffs](https://github.com/ALTERLK/maker-markout/commit/733417d187cbcb0bdd332b9ecb427e5c634057ae) | [Return attribution and controls](docs/carry.md) |
 | Would wider quotes improve ETH execution? | [BTC-trained rule](https://github.com/ALTERLK/maker-markout/commit/4f176a0a69008bc6c10bce213159dc5c5a5fe4c4) | [All 18 ETH settings](evidence/wide_eth.json) |
 | Would the exploratory ETH result transfer? | [Two-instrument replication](https://github.com/ALTERLK/maker-markout/commit/368c9e6841028d5e48ab9fabc04eba33c82c3a19) | [Paired date estimates](evidence/replication.json) |

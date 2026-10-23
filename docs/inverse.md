@@ -51,6 +51,8 @@ The direct ridge control gained 0.411 percentage points over trailing 28-day fun
 
 With twice the fees and slippage and an extra hour of delay, the direct model returned 2.552%, the anchored version 2.580% and perpetuals 1.855%. At 1% participation the corresponding figures were 2.911%, 2.902% and 1.970%. The [next test](inverse-transfer-design.md) holds out two other contracts from both regressions throughout the sample.
 
+The [results on BTC and ETH](inverse-transfer.md) now show how the direct forecasts transferred and which simpler rules performed better.
+
 ## Reproduce
 
 Start with [development](inverse-design.md). Use the same cache for the following commands.

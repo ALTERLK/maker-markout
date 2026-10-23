@@ -199,11 +199,131 @@ def carry_curve():
     return fig.finish()
 
 
+def delivery_curve():
+    d = read(EVIDENCE, "delivery")
+    key = d["selected"]
+    rows = d["monthly"]
+    fig = Plot(
+        "The choice of hedge mattered in the first four months. Later gains tracked the perpetual.", 536
+    )
+    fig.text(32, 43, "The lead came from the first two quarterly hedges", 28, INK, bold=True)
+    fig.text(32, 78, "Month-end net return on 100,000 USDT", 18)
+    fig.text(839, 78, "What changed, in USDT", 18, INK, bold=True)
+
+    def x(i):
+        return 73 + 553 * i / len(rows)
+
+    def y(v):
+        return 417 - 76 * v
+
+    fig.items.append(f'<rect x="73" y="111" width="{x(4) - 73:.2f}" height="306" fill="#EAF5F1"/>')
+    for v in range(5):
+        fig.text(59, y(v) + 6, f"{v}%", 16, SUB, "end")
+        fig.line(x(0), y(v), x(23), y(v), SLATE if v == 0 else RULE)
+    for i, title in (
+        (0, "Start"),
+        (4, "Apr 2025"),
+        (8, "Aug"),
+        (12, "Dec"),
+        (16, "Apr 2026"),
+        (20, "Aug"),
+        (23, "Nov"),
+    ):
+        fig.text(x(i), 445, title, 16, SUB, "middle")
+    for name, label, stroke, dy in (
+        ("perpetual", "Perpetual", SLATE, 0),
+        ("longest", "Longest", GOLD, -11),
+        (key, "Model", TEAL, 8),
+    ):
+        val = 0.0
+        for i, m in enumerate(rows, 1):
+            new = val + m["pnl"][name] / 1000
+            fig.line(x(i - 1), y(val), x(i), y(new), stroke, 4.6 if name == key else 2.6)
+            val = new
+        fig.dot(x(len(rows)), y(val), 4.8, stroke)
+        fig.text(642, y(val) + 6 + dy, label, 17, stroke, bold=True)
+        fig.text(798, y(val) + 6 + dy, f"{val:.2f}%", 17, stroke, "end", True)
+    fig.line(818, 92, 818, 449)
+    a, b = d["summary"][key], d["summary"]["perpetual"]
+    for j, (k, title, sign) in enumerate(
+        (
+            ("basis", "Basis P&L", 1),
+            ("funding", "Funding", 1),
+            ("fees", "Fees", -1),
+            ("slip", "Slippage", -1),
+            ("net", "Net difference", 1),
+        )
+    ):
+        v = sign * (a[k] - b[k])
+        row = 140 + 49 * j
+        fig.text(840, row, title, 18, INK, bold=k == "net")
+        fig.text(1168, row, f"{v:+,.2f}", 19, TEAL if v >= 0 else GOLD, "end", True)
+        fig.line(840, row + 15, 1168, row + 15)
+    fig.text(840, 397, "BTC and ETH each switched once.", 17, SUB)
+    fig.text(840, 424, "Neither added to the lead in 2026.", 17, SUB)
+    fig.line(32, 470, 1168, 470)
+    fig.text(
+        32,
+        504,
+        "1 Jan 2025 to 30 Nov 2026. The longest-tenor rule rolls at each new eligible listing. Shading marks the opening four months.",
+        17,
+    )
+    return fig.finish()
+
+
+def transfer_figure():
+    src = read(EVIDENCE, "inverse_controls")["cases"]["base"]["complete"]
+    dst = read(EVIDENCE, "inverse_transfer")["cases"]["base"]["complete"]
+    fig = Plot("Net returns in two separate inverse books on the same dates", 488)
+    fig.text(32, 44, "The cash rule lost ground in the eight-asset test", 27, INK, bold=True)
+    fig.text(32, 78, "Cumulative net return on separate 100,000 USDT accounts, Jan 2025 to Nov 2026", 18)
+    for x, title in ((284, "Eight source assets"), (756, "BTC and ETH held out")):
+        fig.text(x, 129, title, 20, INK, bold=True)
+        for j in range(5):
+            fig.line(x + 81 * j, 151, x + 81 * j, 390)
+            fig.text(x + 81 * j, 418, f"{j}%", 16, SUB, "middle")
+    for i, (key, title) in enumerate(
+        (
+            ("perpetual", "Passive perpetual"),
+            ("reserve/anchored", "Cash rule"),
+            ("unanchored", "Direct ridge"),
+            ("anchored", "Anchored ridge"),
+            ("trailing28", "28-day funding"),
+            ("longest", "Longest tenor"),
+        )
+    ):
+        y = 171 + 41 * i
+        fig.text(32, y + 6, title, 18, INK, bold=key in ("reserve/anchored", "unanchored"))
+        for j, (x, books) in enumerate(((284, src), (756, dst))):
+            v = books[key]["return_pct"]
+            chosen = key == ("reserve/anchored" if j == 0 else "unanchored")
+            hue = TEAL if chosen else SLATE if key == "perpetual" else "#93AEBB"
+            fig.items.append(
+                f'<rect x="{x}" y="{y - 9}" width="{v * 81:.2f}" height="18" fill="{hue}"/>'
+            )
+            fig.text(x + v * 81 + 9, y + 6, f"{v:.2f}%", 17, TEAL if chosen else INK, bold=chosen)
+    fig.line(32, 438, 1168, 438)
+    fig.text(
+        32,
+        468,
+        "Teal marks the rule fixed for each test. No BTC or ETH inverse outcomes entered the two fitted models.",
+        17,
+        SUB,
+    )
+    return fig.finish()
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
     options = parser.parse_args()
-    for name, content in (("tail-risk", tails()), ("execution", economics()), ("carry", carry_curve())):
+    for name, content in (
+        ("tail-risk", tails()),
+        ("execution", economics()),
+        ("carry", carry_curve()),
+        ("delivery", delivery_curve()),
+        ("inverse", transfer_figure()),
+    ):
         path = EVIDENCE.parent / "docs" / (name + ".svg")
         if options.check:
             if path.read_text(encoding="utf8") != content:

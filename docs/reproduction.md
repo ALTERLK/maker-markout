@@ -1,6 +1,14 @@
 # Reproduction guide
 
-Sections 1 and 2 cover all experiments. Sections 3–5 cover the original at-touch study. Jump to sections 6 and 7 for carry, minute pricing and quote transfer.
+Sections 1 and 2 cover all experiments. For the new hedge studies, run each row from left to right in the same environment and local cache. Start with the eight-asset row before the inverse transfer. The linear study runs separately.
+
+| Study | Build the earlier panel | Run the later replay |
+| --- | --- | --- |
+| BTC and ETH linear futures | [Fit and select the rule](delivery-design.md) | [Evaluate, replay minute fills, append dates and reconcile](delivery.md) |
+| Eight inverse assets | [Fit on coin-settled contracts](inverse-design.md) | [Evaluate the cash rule and controls](inverse.md) |
+| Two held-out inverse assets | [Complete the eight-asset run](inverse.md) | [Run without BTC and ETH labels](inverse-transfer-design.md) and [check the results](inverse-transfer.md) |
+
+Sections 3–5 cover the original at-touch study. Sections 6 and 7 cover the earlier carry, minute pricing and quote transfer experiments.
 
 ## 1. Audit the published evidence
 
@@ -11,7 +19,7 @@ python verify.py
 python figures.py --check
 ```
 
-The first checks the input manifest against per-file digests recorded during ingestion, source row counts, training boundaries, venue pairing, execution counts, decile totals, matched differences, fees and cash reconciliation. The second rebuilds the charts in memory and compares them to the checked-in files. Neither command reads individual ticks.
+The first checks the input manifest against per-file digests recorded during ingestion, source row counts, training boundaries, venue pairing, execution counts, decile totals, matched differences, fees and cash reconciliation. It also runs [the hedge checks](../verify_hedges.py) on model selection, label cutoffs, settlement counts, monthly P&L and execution sensitivity. The second rebuilds the charts in memory and compares them to the checked-in files. Neither command reads individual ticks.
 
 A full rerun is necessary to validate the upstream data itself and recover pooled ranking statistics from individual predictions. Pooled ROC AUC cannot be reconstructed by averaging the 48 venue-day AUCs.
 

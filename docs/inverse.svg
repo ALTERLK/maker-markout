@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="488" viewBox="0 0 1200 488" role="img">
+<title>Net returns in two separate inverse books on the same dates</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" font-variant-numeric="tabular-nums">
+<text x="32.0" y="44.0" font-size="27" fill="#112D44" text-anchor="start" font-weight="700">The cash rule lost ground in the eight-asset test</text>
+<text x="32.0" y="78.0" font-size="18" fill="#445E73" text-anchor="start" font-weight="400">Cumulative net return on separate 100,000 USDT accounts, Jan 2025 to Nov 2026</text>
+<text x="284.0" y="129.0" font-size="20" fill="#112D44" text-anchor="start" font-weight="700">Eight source assets</text>
+<line x1="284.00" y1="151.00" x2="284.00" y2="390.00" stroke="#DDE6EA" stroke-width="1.5"/>
+<text x="284.0" y="418.0" font-size="16" fill="#445E73" text-anchor="middle" font-weight="400">0%</text>
+<line x1="365.00" y1="151.00" x2="365.00" y2="390.00" stroke="#DDE6EA" stroke-width="1.5"/>
+<text x="365.0" y="418.0" font-size="16" fill="#445E73" text-anchor="middle" font-weight="400">1%</text>
+<line x1="446.00" y1="151.00" x2="446.00" y2="390.00" stroke="#DDE6EA" stroke-width="1.5"/>
+<text x="446.0" y="418.0" font-size="16" fill="#445E73" text-anchor="middle" font-weight="400">2%</text>
+<line x1="527.00" y1="151.00" x2="527.00" y2="390.00" stroke="#DDE6EA" stroke-width="1.5"/>
+<text x="527.0" y="418.0" font-size="16" fill="#445E73" text-anchor="middle" font-weight="400">3%</text>
+<line x1="608.00" y1="151.00" x2="608.00" y2="390.00" stroke="#DDE6EA" stroke-width="1.5"/>
+<text x="608.0" y="418.0" font-size="16" fill="#445E73" text-anchor="middle" font-weight="400">4%</text>
+<text x="756.0" y="129.0" font-size="20" fill="#112D44" text-anchor="start" font-weight="700">BTC and ETH held out</text>
+<line x1="756.00" y1="151.00" x2="756.00" y2="390.00" stroke="#DDE6EA" stroke-width="1.5"/>
+<text x="756.0" y="418.0" font-size="16" fill="#445E73" text-anchor="middle" font-weight="400">0%</text>
+<line x1="837.00" y1="151.00" x2="837.00" y2="390.00" stroke="#DDE6EA" stroke-width="1.5"/>
+<text x="837.0" y="418.0" font-size="16" fill="#445E73" text-anchor="middle" font-weight="400">1%</text>
+<line x1="918.00" y1="151.00" x2="918.00" y2="390.00" stroke="#DDE6EA" stroke-width="1.5"/>
+<text x="918.0" y="418.0" font-size="16" fill="#445E73" text-anchor="middle" font-weight="400">2%</text>
+<line x1="999.00" y1="151.00" x2="999.00" y2="390.00" stroke="#DDE6EA" stroke-width="1.5"/>
+<text x="999.0" y="418.0" font-size="16" fill="#445E73" text-anchor="middle" font-weight="400">3%</text>
+<line x1="1080.00" y1="151.00" x2="1080.00" y2="390.00" stroke="#DDE6EA" stroke-width="1.5"/>
+<text x="1080.0" y="418.0" font-size="16" fill="#445E73" text-anchor="middle" font-weight="400">4%</text>
+<text x="32.0" y="177.0" font-size="18" fill="#112D44" text-anchor="start" font-weight="400">Passive perpetual</text>
+<rect x="284" y="162" width="159.36" height="18" fill="#537693"/>
+<text x="452.4" y="177.0" font-size="17" fill="#112D44" text-anchor="start" font-weight="400">1.97%</text>
+<rect x="756" y="162" width="189.90" height="18" fill="#537693"/>
+<text x="954.9" y="177.0" font-size="17" fill="#112D44" text-anchor="start" font-weight="400">2.34%</text>
+<text x="32.0" y="218.0" font-size="18" fill="#112D44" text-anchor="start" font-weight="700">Cash rule</text>
+<rect x="284" y="203" width="136.87" height="18" fill="#007969"/>
+<text x="429.9" y="218.0" font-size="17" fill="#007969" text-anchor="start" font-weight="700">1.69%</text>
+<rect x="756" y="203" width="189.90" height="18" fill="#93AEBB"/>
+<text x="954.9" y="218.0" font-size="17" fill="#112D44" text-anchor="start" font-weight="400">2.34%</text>
+<text x="32.0" y="259.0" font-size="18" fill="#112D44" text-anchor="start" font-weight="700">Direct ridge</text>
+<rect x="284" y="244" width="239.84" height="18" fill="#93AEBB"/>
+<text x="532.8" y="259.0" font-size="17" fill="#112D44" text-anchor="start" font-weight="400">2.96%</text>
+<rect x="756" y="244" width="263.85" height="18" fill="#007969"/>
+<text x="1028.8" y="259.0" font-size="17" fill="#007969" text-anchor="start" font-weight="700">3.26%</text>
+<text x="32.0" y="300.0" font-size="18" fill="#112D44" text-anchor="start" font-weight="400">Anchored ridge</text>
+<rect x="284" y="285" width="236.93" height="18" fill="#93AEBB"/>
+<text x="529.9" y="300.0" font-size="17" fill="#112D44" text-anchor="start" font-weight="400">2.93%</text>
+<rect x="756" y="285" width="291.00" height="18" fill="#93AEBB"/>
+<text x="1056.0" y="300.0" font-size="17" fill="#112D44" text-anchor="start" font-weight="400">3.59%</text>
+<text x="32.0" y="341.0" font-size="18" fill="#112D44" text-anchor="start" font-weight="400">28-day funding</text>
+<rect x="284" y="326" width="206.52" height="18" fill="#93AEBB"/>
+<text x="499.5" y="341.0" font-size="17" fill="#112D44" text-anchor="start" font-weight="400">2.55%</text>
+<rect x="756" y="326" width="300.87" height="18" fill="#93AEBB"/>
+<text x="1065.9" y="341.0" font-size="17" fill="#112D44" text-anchor="start" font-weight="400">3.71%</text>
+<text x="32.0" y="382.0" font-size="18" fill="#112D44" text-anchor="start" font-weight="400">Longest tenor</text>
+<rect x="284" y="367" width="177.58" height="18" fill="#93AEBB"/>
+<text x="470.6" y="382.0" font-size="17" fill="#112D44" text-anchor="start" font-weight="400">2.19%</text>
+<rect x="756" y="367" width="271.74" height="18" fill="#93AEBB"/>
+<text x="1036.7" y="382.0" font-size="17" fill="#112D44" text-anchor="start" font-weight="400">3.35%</text>
+<line x1="32.00" y1="438.00" x2="1168.00" y2="438.00" stroke="#DDE6EA" stroke-width="1.5"/>
+<text x="32.0" y="468.0" font-size="17" fill="#445E73" text-anchor="start" font-weight="400">Teal marks the rule fixed for each test. No BTC or ETH inverse outcomes entered the two fitted models.</text>
+</g>
+</svg>

@@ -1,0 +1,194 @@
+{
+  "futures/cm/daily/klines/BTCUSD_230929/1h/BTCUSD_230929-1h-2023-08-28.zip": {
+    "bytes": 1290,
+    "sha256": "bc2eee5d0017e34508ac84f5858e7a967ecd392949a8d07f666db08821853493"
+  },
+  "futures/cm/daily/klines/BTCUSD_230929/1h/BTCUSD_230929-1h-2023-08-29.zip": {
+    "bytes": 1321,
+    "sha256": "efcee7549420d4bc965c4bd8f823f7510e0e32b259faba9163ef81e59cf3da2a"
+  },
+  "futures/cm/daily/klines/BTCUSD_230929/1h/BTCUSD_230929-1h-2023-08-30.zip": {
+    "bytes": 1321,
+    "sha256": "eabd924db918c96a6f265dfc67686a257a0e35dbcd2e3dfb83d46c08c3fae3de"
+  },
+  "futures/cm/daily/klines/BTCUSD_230929/1h/BTCUSD_230929-1h-2023-08-31.zip": {
+    "bytes": 1323,
+    "sha256": "5faee53f4522396006aeef3f8c802ad994ed713686d1d798d1cd8763213b07f4"
+  },
+  "futures/cm/daily/klines/BTCUSD_231229/1h/BTCUSD_231229-1h-2023-08-28.zip": {
+    "bytes": 1263,
+    "sha256": "90ddb3b4a94e5fbf384f3063a072f33d8b340bc196d0d9a2f7843121916354f0"
+  },
+  "futures/cm/daily/klines/BTCUSD_231229/1h/BTCUSD_231229-1h-2023-08-29.zip": {
+    "bytes": 1304,
+    "sha256": "5bfca467c51c6f2bd09c73bb7909769f1f2feab175710970a7b7b93b2c5b8e82"
+  },
+  "futures/cm/daily/klines/BTCUSD_231229/1h/BTCUSD_231229-1h-2023-08-30.zip": {
+    "bytes": 1305,
+    "sha256": "25e1e7a395137b4ad7959e71ba0930a938ff3ceb102dc1383e0da80972ed8195"
+  },
+  "futures/cm/daily/klines/BTCUSD_231229/1h/BTCUSD_231229-1h-2023-08-31.zip": {
+    "bytes": 1284,
+    "sha256": "efa3e2350262df57c2e5c671d688e92404c1884e8ae41c25c6d1ea1c73f9bf66"
+  },
+  "futures/cm/daily/klines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2023-08-28.zip": {
+    "bytes": 1396,
+    "sha256": "77aca245d4f4b74b8d6e641412af0eab549288a1139f91bd0412ef71226e7e7a"
+  },
+  "futures/cm/daily/klines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2023-08-29.zip": {
+    "bytes": 1398,
+    "sha256": "30d1420e9abd832eb49a8394c9c7e3f9bb705e53be8213dfd22a943cc8edc80e"
+  },
+  "futures/cm/daily/klines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2023-08-30.zip": {
+    "bytes": 1400,
+    "sha256": "fbfd9ccccebe061ef531d4d942ee9a0698ed3444e9006f6163b91176c32e3919"
+  },
+  "futures/cm/daily/klines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2023-08-31.zip": {
+    "bytes": 1405,
+    "sha256": "4254775e445630aeb1a6bb978682fa94d833bcdb153a894ca809246c518600f1"
+  },
+  "futures/cm/daily/klines/ETHUSD_230929/1h/ETHUSD_230929-1h-2023-08-28.zip": {
+    "bytes": 1338,
+    "sha256": "39501f56fa12047bd68a1720a745239b868fe8629976bc1545d856ca111190a9"
+  },
+  "futures/cm/daily/klines/ETHUSD_230929/1h/ETHUSD_230929-1h-2023-08-29.zip": {
+    "bytes": 1365,
+    "sha256": "c8813b49e822facacff0a68807b2f55eb3d8558aaaf444230b02883439633f02"
+  },
+  "futures/cm/daily/klines/ETHUSD_230929/1h/ETHUSD_230929-1h-2023-08-30.zip": {
+    "bytes": 1349,
+    "sha256": "286f5d1fc9c51a431a57c2642e48290fc9dbcd34b1bcf28ca3457b87096f18bf"
+  },
+  "futures/cm/daily/klines/ETHUSD_230929/1h/ETHUSD_230929-1h-2023-08-31.zip": {
+    "bytes": 1343,
+    "sha256": "e4393c1048c8e624f8518ef405fa0c8bff642a7b8c0b8153c7071c41896990e8"
+  },
+  "futures/cm/daily/klines/ETHUSD_231229/1h/ETHUSD_231229-1h-2023-08-28.zip": {
+    "bytes": 1298,
+    "sha256": "424fceed1a99df1ac81ce5e0273c14617487bf09fb55925a5a97beddc5b99175"
+  },
+  "futures/cm/daily/klines/ETHUSD_231229/1h/ETHUSD_231229-1h-2023-08-29.zip": {
+    "bytes": 1319,
+    "sha256": "71bc88885ac5bb08a234e6eebff1958b913b4fa06cdffc675606b7fa0a595f68"
+  },
+  "futures/cm/daily/klines/ETHUSD_231229/1h/ETHUSD_231229-1h-2023-08-30.zip": {
+    "bytes": 1311,
+    "sha256": "813efa7a0d3677f3bde319c0d92649e9301ae0f24ad5535121efe320e7391ce5"
+  },
+  "futures/cm/daily/klines/ETHUSD_231229/1h/ETHUSD_231229-1h-2023-08-31.zip": {
+    "bytes": 1311,
+    "sha256": "8a316e3e90e805c0db9ba8070c35af719513b0bef51a1b19df021f6cd7833364"
+  },
+  "futures/cm/daily/klines/ETHUSD_PERP/1h/ETHUSD_PERP-1h-2023-08-28.zip": {
+    "bytes": 1422,
+    "sha256": "4116e4989396a864c50fc9350f829032e111ac0bc5725594802bc8b7b1aed722"
+  },
+  "futures/cm/daily/klines/ETHUSD_PERP/1h/ETHUSD_PERP-1h-2023-08-29.zip": {
+    "bytes": 1448,
+    "sha256": "898be5cf29f58ded7af6a08b080cb10f6bdbed33256885df0e7cf91cac5f9963"
+  },
+  "futures/cm/daily/klines/ETHUSD_PERP/1h/ETHUSD_PERP-1h-2023-08-30.zip": {
+    "bytes": 1411,
+    "sha256": "a39cdd4aeedf0640e52b13ca070a1f4359f44b7f8afc2b4afbcc6fe8adaa99a3"
+  },
+  "futures/cm/daily/klines/ETHUSD_PERP/1h/ETHUSD_PERP-1h-2023-08-31.zip": {
+    "bytes": 1428,
+    "sha256": "89bdc1a20db8be896f295365e36681dde377e0344a271a39827d5b3506e3f3f8"
+  },
+  "futures/cm/daily/markPriceKlines/BTCUSD_230929/1h/BTCUSD_230929-1h-2023-08-28.zip": {
+    "bytes": 1164,
+    "sha256": "109be9fd930b60f85ce89a1e887b3f7d164237c66fb29d525781b5a2b81f66a7"
+  },
+  "futures/cm/daily/markPriceKlines/BTCUSD_230929/1h/BTCUSD_230929-1h-2023-08-29.zip": {
+    "bytes": 1198,
+    "sha256": "8e20f394006facdc892ed63d1d57da1ef1186f5061555d02145691fb5ad7f0cc"
+  },
+  "futures/cm/daily/markPriceKlines/BTCUSD_230929/1h/BTCUSD_230929-1h-2023-08-30.zip": {
+    "bytes": 1183,
+    "sha256": "717671c380887a0228c9e5b0b4182473ec915da1eccdb8eae21b5ad3a2a66c57"
+  },
+  "futures/cm/daily/markPriceKlines/BTCUSD_230929/1h/BTCUSD_230929-1h-2023-08-31.zip": {
+    "bytes": 1178,
+    "sha256": "bd0a1a24dd1ae30f8d635a38cef26af58471c10579ac32b706ad16926eb49283"
+  },
+  "futures/cm/daily/markPriceKlines/BTCUSD_231229/1h/BTCUSD_231229-1h-2023-08-28.zip": {
+    "bytes": 1175,
+    "sha256": "a9db5652d6a6ec05cb10ce80da8fed37182c8a6b0cfab276fed01307b093f6ad"
+  },
+  "futures/cm/daily/markPriceKlines/BTCUSD_231229/1h/BTCUSD_231229-1h-2023-08-29.zip": {
+    "bytes": 1194,
+    "sha256": "7ebb3114828df4811abe4273a46aec90c5ab76a00bb4e9d089751ab861934947"
+  },
+  "futures/cm/daily/markPriceKlines/BTCUSD_231229/1h/BTCUSD_231229-1h-2023-08-30.zip": {
+    "bytes": 1184,
+    "sha256": "2f54fd8ad2b13b4464842bfbc1da0f4282ef36824d8f8c322c28af82ddf15881"
+  },
+  "futures/cm/daily/markPriceKlines/BTCUSD_231229/1h/BTCUSD_231229-1h-2023-08-31.zip": {
+    "bytes": 1177,
+    "sha256": "5ba7eea0531d84b437ac3469f28cf8f9ab8bc27ea31267e054b8badeb77b97b9"
+  },
+  "futures/cm/daily/markPriceKlines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2023-08-28.zip": {
+    "bytes": 994,
+    "sha256": "cd6cd2464b5160785368f780ab4b33d2bcc774361cdae484ce1e01aa9806a3b1"
+  },
+  "futures/cm/daily/markPriceKlines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2023-08-29.zip": {
+    "bytes": 986,
+    "sha256": "6ed38a6c9a7a653818039f4ea9bfbadb2884596c776a1e02b5627034865f75c1"
+  },
+  "futures/cm/daily/markPriceKlines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2023-08-30.zip": {
+    "bytes": 1011,
+    "sha256": "a2a0673aaf05f24f44ac01e7ff20dea84cb7854f35229cee288d62fa64526e8c"
+  },
+  "futures/cm/daily/markPriceKlines/BTCUSD_PERP/1h/BTCUSD_PERP-1h-2023-08-31.zip": {
+    "bytes": 1039,
+    "sha256": "0eb51ef0b76f878173dae8d8d29c394582f1e90e759b7677627495ecbc9d5cae"
+  },
+  "futures/cm/daily/markPriceKlines/ETHUSD_230929/1h/ETHUSD_230929-1h-2023-08-28.zip": {
+    "bytes": 1084,
+    "sha256": "8c71992e3eff7e034dbdd8954a8f78a58a37acdb0f7f48baeedd512b8186397d"
+  },
+  "futures/cm/daily/markPriceKlines/ETHUSD_230929/1h/ETHUSD_230929-1h-2023-08-29.zip": {
+    "bytes": 1108,
+    "sha256": "4065dceeca8724af9ac18670debedebd86914116e317eb54af481ffce31c12fd"
+  },
+  "futures/cm/daily/markPriceKlines/ETHUSD_230929/1h/ETHUSD_230929-1h-2023-08-30.zip": {
+    "bytes": 1095,
+    "sha256": "3c6a1db39d21a9382b1f68d34da31f1f2f19e87b795e72ca9b19f1f87b2292df"
+  },
+  "futures/cm/daily/markPriceKlines/ETHUSD_230929/1h/ETHUSD_230929-1h-2023-08-31.zip": {
+    "bytes": 1088,
+    "sha256": "035f2fe5628d48b3e5252ab31d7d20f7dfdceaef4e530184acb0983d1db6f056"
+  },
+  "futures/cm/daily/markPriceKlines/ETHUSD_231229/1h/ETHUSD_231229-1h-2023-08-28.zip": {
+    "bytes": 1095,
+    "sha256": "d0e11866b02490d6955cb0ad43ebd32d9cc6565c19761abc16d7b6d789911f9d"
+  },
+  "futures/cm/daily/markPriceKlines/ETHUSD_231229/1h/ETHUSD_231229-1h-2023-08-29.zip": {
+    "bytes": 1102,
+    "sha256": "5ffd291f1dbba33678e196e5a3cc6e2751cfe8f53b5e550924a04dc1e3087e1a"
+  },
+  "futures/cm/daily/markPriceKlines/ETHUSD_231229/1h/ETHUSD_231229-1h-2023-08-30.zip": {
+    "bytes": 1093,
+    "sha256": "8e32a9ed85ae46ebcc2e78e496dd71173eccc7a848dca2d5b4a3895a9f249aa5"
+  },
+  "futures/cm/daily/markPriceKlines/ETHUSD_231229/1h/ETHUSD_231229-1h-2023-08-31.zip": {
+    "bytes": 1085,
+    "sha256": "a1ea6d5bc10388df21c00821f291e5787a4512876e276b6d2821f171ac5c495b"
+  },
+  "futures/cm/daily/markPriceKlines/ETHUSD_PERP/1h/ETHUSD_PERP-1h-2023-08-28.zip": {
+    "bytes": 987,
+    "sha256": "e7d3d948a231562a44185fdfcb28e10ee46a71915106cfb5e088958680e60793"
+  },
+  "futures/cm/daily/markPriceKlines/ETHUSD_PERP/1h/ETHUSD_PERP-1h-2023-08-29.zip": {
+    "bytes": 973,
+    "sha256": "60dc0ec9bb23afd4f969ac3c10396912640efa852c249db326d88f3dfd92d5f5"
+  },
+  "futures/cm/daily/markPriceKlines/ETHUSD_PERP/1h/ETHUSD_PERP-1h-2023-08-30.zip": {
+    "bytes": 957,
+    "sha256": "3b0331ae1fdbab18f30da4cfa752661899215326527345015f6907f4603d4178"
+  },
+  "futures/cm/daily/markPriceKlines/ETHUSD_PERP/1h/ETHUSD_PERP-1h-2023-08-31.zip": {
+    "bytes": 970,
+    "sha256": "f3d910a714d855926c86160706bd6f718951716623ca51864ea62003c042d5a8"
+  }
+}

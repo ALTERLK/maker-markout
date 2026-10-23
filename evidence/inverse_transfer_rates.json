@@ -1,0 +1,162 @@
+{
+  "futures/cm/settlements/BTCUSD_PERP-2022-01-01-2022-04-01.json": {
+    "count": 270,
+    "sha256": "93701edce173a512fc58c7266a71c4c2c5ad9fee6d8023d2970cc00fbbb00ab2"
+  },
+  "futures/cm/settlements/BTCUSD_PERP-2022-04-01-2022-07-01.json": {
+    "count": 273,
+    "sha256": "b39444dd58d7272dff8532a3c9a5de7d00ff18a7b2f48dd0575aad862e6d91a5"
+  },
+  "futures/cm/settlements/BTCUSD_PERP-2022-07-01-2022-10-01.json": {
+    "count": 276,
+    "sha256": "2f9ce806cf43e0cc638d2a0745dcd3b03fdc592282bb88b5ef438b9ded21fa97"
+  },
+  "futures/cm/settlements/BTCUSD_PERP-2022-10-01-2023-01-01.json": {
+    "count": 276,
+    "sha256": "2ea0e5b297680998ba747c3bbb9372ef115f8b7e9cc2f2aaae038c333f3c57d4"
+  },
+  "futures/cm/settlements/BTCUSD_PERP-2023-01-01-2023-04-01.json": {
+    "count": 270,
+    "sha256": "d1ffc440bd5fb62115854ae963b8dc67cbf6c42c40852ec5bdf4112a0db5f0cd"
+  },
+  "futures/cm/settlements/BTCUSD_PERP-2023-04-01-2023-07-01.json": {
+    "count": 273,
+    "sha256": "9b73c66f71b1ee0c024d0006425762869e538660c7d1a57367faec0e6b7a0d51"
+  },
+  "futures/cm/settlements/BTCUSD_PERP-2023-07-01-2023-10-01.json": {
+    "count": 276,
+    "sha256": "6cb6b95127e7695e7ce0bd02b74840cf3f450a3ed2c61879dcab5debea32e7d3"
+  },
+  "futures/cm/settlements/BTCUSD_PERP-2023-10-01-2024-01-01.json": {
+    "count": 276,
+    "sha256": "c545ef370ed049b65dbafc90b9a2a955e9df2ebdf6db771244de5d8d6de9f4f4"
+  },
+  "futures/cm/settlements/BTCUSD_PERP-2024-01-01-2024-04-01.json": {
+    "count": 273,
+    "sha256": "38988c5eb3791e94aa287dd7db10d39bfd843b543ee221e6d81669777c213cb5"
+  },
+  "futures/cm/settlements/BTCUSD_PERP-2024-04-01-2024-07-01.json": {
+    "count": 273,
+    "sha256": "404ac7354b0269354e3256e1178943e2edcbfd2fee18a5dda85bc3844d780a34"
+  },
+  "futures/cm/settlements/BTCUSD_PERP-2024-07-01-2024-10-01.json": {
+    "count": 276,
+    "sha256": "f7c4b5031e7aa352597866f8e26f2f5dfdd681010926e83ead1a786df92a21e7"
+  },
+  "futures/cm/settlements/BTCUSD_PERP-2024-10-01-2025-01-01.json": {
+    "count": 276,
+    "sha256": "7b32338171f1cfba23fd51670500dbc18f38cc8b923aa763242fe344c24d44fc"
+  },
+  "futures/cm/settlements/BTCUSD_PERP-2025-01-01-2025-04-01.json": {
+    "count": 270,
+    "sha256": "817254112a9961a75173c1cc2834931332ee74f3e05c415d63d93379ffff2160"
+  },
+  "futures/cm/settlements/BTCUSD_PERP-2025-04-01-2025-07-01.json": {
+    "count": 273,
+    "sha256": "fda9a82bc2ad4d50021a1e4416389f8427599ab297910180e67f18767d009fcb"
+  },
+  "futures/cm/settlements/BTCUSD_PERP-2025-07-01-2025-10-01.json": {
+    "count": 276,
+    "sha256": "32b36a42b429c5d3666459e7265a98c1db82c7e2cd76fbb6992aa57cf6821a33"
+  },
+  "futures/cm/settlements/BTCUSD_PERP-2025-10-01-2026-01-01.json": {
+    "count": 276,
+    "sha256": "e88faac9aacc67a34fa2c5ce107a638828306c41d76b68e511e5b6bb564c7de1"
+  },
+  "futures/cm/settlements/BTCUSD_PERP-2026-01-01-2026-04-01.json": {
+    "count": 270,
+    "sha256": "ac6f75e069c083d3b8178947a8cf71351c155a2f5f03172c5f0eadcb280c0019"
+  },
+  "futures/cm/settlements/BTCUSD_PERP-2026-04-01-2026-07-01.json": {
+    "count": 272,
+    "sha256": "717b61364ed70b528a46d6463596887ddc06e0d38d5167df64914ad1eaa8747b"
+  },
+  "futures/cm/settlements/BTCUSD_PERP-2026-07-01-2026-10-01.json": {
+    "count": 276,
+    "sha256": "0cdaee8055404fc89ecf2a2924d1faffe7eece541a6c9db943e0cd1b5d8c9eab"
+  },
+  "futures/cm/settlements/BTCUSD_PERP-2026-10-01-2026-12-01.json": {
+    "count": 183,
+    "sha256": "53ad013ffded1a5195afdd69ff71b115497b3fcb819c2de5afc0007ca01606fa"
+  },
+  "futures/cm/settlements/ETHUSD_PERP-2022-01-01-2022-04-01.json": {
+    "count": 270,
+    "sha256": "c33b3793f53bffa22e47eb775a9461cc6ea87246a2eb4ec6ed8cd29039eef584"
+  },
+  "futures/cm/settlements/ETHUSD_PERP-2022-04-01-2022-07-01.json": {
+    "count": 273,
+    "sha256": "22f9afe3bf333a4c4bc6b1b0915ab1411c7fcb9d19925511f22124c023d5835b"
+  },
+  "futures/cm/settlements/ETHUSD_PERP-2022-07-01-2022-10-01.json": {
+    "count": 276,
+    "sha256": "5dffbc7a726e700cc7dba60eb08a1533393a2dae0115701a2d36079b2c245ef8"
+  },
+  "futures/cm/settlements/ETHUSD_PERP-2022-10-01-2023-01-01.json": {
+    "count": 276,
+    "sha256": "6cc01b3f4caf2d9e2220d0f84827cc71be80491910136a3fea310e01440d93e3"
+  },
+  "futures/cm/settlements/ETHUSD_PERP-2023-01-01-2023-04-01.json": {
+    "count": 270,
+    "sha256": "03c6bb69dac1e26b8bfdd77db960a44e7a0682ba47a9292d17a9125a1b88de6d"
+  },
+  "futures/cm/settlements/ETHUSD_PERP-2023-04-01-2023-07-01.json": {
+    "count": 273,
+    "sha256": "220912483c9b3cb050957931e355021f211e3b9c0cc66484155a47e5d2714d75"
+  },
+  "futures/cm/settlements/ETHUSD_PERP-2023-07-01-2023-10-01.json": {
+    "count": 276,
+    "sha256": "a6dfb0409de6ae9d5a4d634235143ab502ec8b257b5882393a11f47895bede45"
+  },
+  "futures/cm/settlements/ETHUSD_PERP-2023-10-01-2024-01-01.json": {
+    "count": 276,
+    "sha256": "16385db5cb840e7df8541451a18dbb9c8867ecf104e469b35b9e94553e51713d"
+  },
+  "futures/cm/settlements/ETHUSD_PERP-2024-01-01-2024-04-01.json": {
+    "count": 273,
+    "sha256": "42d14b7fcfc6eb61524cac09d3e45a7d9d47cb96b300308d7aed7becb1af3cc1"
+  },
+  "futures/cm/settlements/ETHUSD_PERP-2024-04-01-2024-07-01.json": {
+    "count": 273,
+    "sha256": "ae8a2281b1036aea75e965290747cff6e8f4e0f887381319cef70d9cf1d45299"
+  },
+  "futures/cm/settlements/ETHUSD_PERP-2024-07-01-2024-10-01.json": {
+    "count": 276,
+    "sha256": "6d64116eca88d843bf2a90805cd267c861825223e39a976cae1083f79b6f222b"
+  },
+  "futures/cm/settlements/ETHUSD_PERP-2024-10-01-2025-01-01.json": {
+    "count": 276,
+    "sha256": "d348e678ebc3a665c438b59ceb71b9eb1606e2a762daf3d4af2b7e428dd97d4e"
+  },
+  "futures/cm/settlements/ETHUSD_PERP-2025-01-01-2025-04-01.json": {
+    "count": 270,
+    "sha256": "39bf3855e5e70195f9a12b7120459691d68b27ab2ae6728903ae7ead054eae82"
+  },
+  "futures/cm/settlements/ETHUSD_PERP-2025-04-01-2025-07-01.json": {
+    "count": 273,
+    "sha256": "b719de57cb0a7384de136e0171cc904ec6219c670c9aedb6efa84e0789682962"
+  },
+  "futures/cm/settlements/ETHUSD_PERP-2025-07-01-2025-10-01.json": {
+    "count": 276,
+    "sha256": "6d660d36c34e7eb7c665c579d89dac10a85e89752b27417fcad12d00dd830ee0"
+  },
+  "futures/cm/settlements/ETHUSD_PERP-2025-10-01-2026-01-01.json": {
+    "count": 276,
+    "sha256": "0aa9b9abbe2fb968d3e6d0ae1775038455bd49994a8b12008aed98efa718416f"
+  },
+  "futures/cm/settlements/ETHUSD_PERP-2026-01-01-2026-04-01.json": {
+    "count": 270,
+    "sha256": "6530b7c09290b6f2f63f6c309a6e134b4a8298578adb03af171856d2d2f33dde"
+  },
+  "futures/cm/settlements/ETHUSD_PERP-2026-04-01-2026-07-01.json": {
+    "count": 272,
+    "sha256": "6de3936283f74cc925b596df4e2737d2d22f0b4b74f4f5fe6e764b0dc9a86844"
+  },
+  "futures/cm/settlements/ETHUSD_PERP-2026-07-01-2026-10-01.json": {
+    "count": 276,
+    "sha256": "ddf37b44a2368810a31edd810aedda1054da4768d7255dfda5ab0d5eeaafde56"
+  },
+  "futures/cm/settlements/ETHUSD_PERP-2026-10-01-2026-12-01.json": {
+    "count": 183,
+    "sha256": "fcc2a281bc91b55fdeba679e6af3f674991fef2a674c07865ba8e6f232e1a741"
+  }
+}

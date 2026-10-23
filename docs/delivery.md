@@ -1,4 +1,6 @@
-# Two hedge changes accounted for the gain
+# The opening hedges accounted for the gain
+
+![Net returns and the difference in cash flows relative to perpetuals](delivery.svg)
 
 **Decision.** The BTC and ETH strategy cleared its pre-set hurdle against the original perpetual hedge. It did not establish a repeatable advantage over mechanical contract selection. I would keep the perpetual as a reference and collect more independent roll decisions before risking capital.
 
@@ -31,6 +33,8 @@ The learned rule led the original benchmark by 1,124.29 USDT. It lagged the long
 | Trading fees | −191.86 | −162.78 | −29.08 |
 | Slippage | −74.72 | −43.40 | −31.32 |
 | **Net** | **3,343.29** | **2,219.00** | **+1,124.29** |
+
+The [perpetual feed](carry.md) had 24 missing mark hours per asset, including three settlement references per asset. The simulator used the corresponding trade bar as a proxy. The selected hedge and perpetual control each recorded 48 position-hours with a proxy across both assets. Valuations and settlement prices remain approximations.
 
 ## Was the timing useful?
 

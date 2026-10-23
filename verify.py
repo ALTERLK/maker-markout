@@ -261,5 +261,7 @@ if __name__ == "__main__":
     verify(options.cache, bootstrap=options.bootstrap)
     if options.cache == EVIDENCE:
         from check_results import main as check_extensions
+        from verify_hedges import main as check_hedges
 
         check_extensions()
+        check_hedges()
