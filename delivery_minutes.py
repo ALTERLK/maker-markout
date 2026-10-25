@@ -55,9 +55,9 @@ def parent_orders(book, close):
         yield t, min(end, t + DEADLINE), row
 
 
-def requested(chains, books):
+def requested(chains, books, tags=TAGS):
     wanted = {}
-    for tag in TAGS:
+    for tag in tags:
         for c, b in zip(chains, books[tag][1], strict=True):
             for close in (1, 23):
                 for h, end, order in parent_orders(b, close):
@@ -116,9 +116,9 @@ def read_minutes(cache, needed):
     return values
 
 
-def verify_volume(chains, books, minute):
+def verify_volume(chains, books, minute, tags=TAGS):
     worst = {}
-    for tag in TAGS:
+    for tag in tags:
         ratios = []
         for chain, b in zip(chains, books[tag][1], strict=True):
             for h, order in b.orders:
@@ -146,7 +146,7 @@ def match(lots, capacity):
                 yield buy, sell, count
 
 
-def sweep(chain, book, minute, cap, close, style, cost):
+def sweep(chain, book, minute, cap, close, style, cost, *, executions=None):
     """Unknown future volume can limit a fill, never change the parent decision."""
     if not 0 < cap <= 1 or style not in ("vwap", "adverse"):
         raise ValueError("Unknown scenario")
@@ -178,6 +178,8 @@ def sweep(chain, book, minute, cap, close, style, cost):
                         delta = inc / 1000
                         ref = avg if style == "vwap" else hi if inc > 0 else lo
                         fee, drag, _ = cost.fill(leg, delta, ref)
+                        if executions is not None:
+                            executions.append((when, m, leg, inc, ref))
                         balance[leg] = balance.get(leg, 0) + inc
                         if leg == PERP:
                             funding -= delta * (cumulative[endpoint] - cumulative[when])
