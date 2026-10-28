@@ -1,0 +1,710 @@
+{
+  "hourly_pairs": 268416,
+  "minute": {
+    "close_01": {
+      "average_trailing28": {
+        "basis": 3668.919334,
+        "complete": true,
+        "contribution_2026_pp": 0.804731,
+        "fees": 566.458789,
+        "funding": 933.586156,
+        "max_minutes": 894,
+        "median_minutes": 62.0,
+        "net": 3666.514321,
+        "paired_fills": 2311,
+        "parents": 40,
+        "peak_share_pct": 5.0,
+        "return_pct": 3.666514,
+        "slip": 369.53238
+      },
+      "average_trailing7": {
+        "basis": 3322.139515,
+        "complete": true,
+        "contribution_2026_pp": 0.830653,
+        "fees": 927.502419,
+        "funding": 1065.103427,
+        "max_minutes": 996,
+        "median_minutes": 75.0,
+        "net": 2811.904956,
+        "paired_fills": 4486,
+        "parents": 63,
+        "peak_share_pct": 5.0,
+        "return_pct": 2.811905,
+        "slip": 647.835567
+      },
+      "cross_venue": {
+        "basis": 3220.178263,
+        "complete": true,
+        "contribution_2026_pp": 0.910254,
+        "fees": 688.427352,
+        "funding": 880.614903,
+        "max_minutes": 996,
+        "median_minutes": 91.5,
+        "net": 2934.25978,
+        "paired_fills": 2942,
+        "parents": 44,
+        "peak_share_pct": 5.0,
+        "return_pct": 2.93426,
+        "slip": 478.106034
+      },
+      "fast": {
+        "basis": 3191.966212,
+        "complete": true,
+        "contribution_2026_pp": 0.932013,
+        "fees": 505.184853,
+        "funding": 1199.720287,
+        "max_minutes": 996,
+        "median_minutes": 69.5,
+        "net": 3548.877425,
+        "paired_fills": 2132,
+        "parents": 34,
+        "peak_share_pct": 5.0,
+        "return_pct": 3.548877,
+        "slip": 337.624222
+      },
+      "longest": {
+        "basis": 4202.768848,
+        "complete": true,
+        "contribution_2026_pp": 0.895698,
+        "fees": 376.158367,
+        "funding": 0.0,
+        "max_minutes": 996,
+        "median_minutes": 107.0,
+        "net": 3537.288816,
+        "paired_fills": 2317,
+        "parents": 28,
+        "peak_share_pct": 5.0,
+        "return_pct": 3.537289,
+        "slip": 289.321665
+      },
+      "no_fit": {
+        "basis": 3626.968269,
+        "complete": true,
+        "contribution_2026_pp": 0.684326,
+        "fees": 483.956036,
+        "funding": 636.111699,
+        "max_minutes": 894,
+        "median_minutes": 61.0,
+        "net": 3471.507337,
+        "paired_fills": 2112,
+        "parents": 35,
+        "peak_share_pct": 5.0,
+        "return_pct": 3.471507,
+        "slip": 307.616594
+      },
+      "perpetual": {
+        "basis": 4.503917,
+        "complete": true,
+        "contribution_2026_pp": 0.703017,
+        "fees": 162.983254,
+        "funding": 2430.868868,
+        "max_minutes": 1,
+        "median_minutes": 1.0,
+        "net": 2228.930085,
+        "paired_fills": 14,
+        "parents": 14,
+        "peak_share_pct": 4.816319,
+        "return_pct": 2.22893,
+        "slip": 43.459446
+      },
+      "single_venue": {
+        "basis": 3716.471125,
+        "complete": true,
+        "contribution_2026_pp": 1.01597,
+        "fees": 551.216187,
+        "funding": 770.465977,
+        "max_minutes": 996,
+        "median_minutes": 80.0,
+        "net": 3553.682498,
+        "paired_fills": 2444,
+        "parents": 37,
+        "peak_share_pct": 5.0,
+        "return_pct": 3.553682,
+        "slip": 382.038416
+      }
+    },
+    "close_23": {
+      "average_trailing28": {
+        "complete": false,
+        "unfinished_sleeves": 1
+      },
+      "average_trailing7": {
+        "complete": false,
+        "unfinished_sleeves": 1
+      },
+      "cross_venue": {
+        "complete": false,
+        "unfinished_sleeves": 1
+      },
+      "fast": {
+        "complete": false,
+        "unfinished_sleeves": 1
+      },
+      "longest": {
+        "complete": false,
+        "unfinished_sleeves": 1
+      },
+      "no_fit": {
+        "complete": false,
+        "unfinished_sleeves": 1
+      },
+      "perpetual": {
+        "basis": 3.925599,
+        "complete": true,
+        "contribution_2026_pp": 0.704937,
+        "fees": 162.77962,
+        "funding": 2433.109925,
+        "max_minutes": 1,
+        "median_minutes": 1.0,
+        "net": 2230.850726,
+        "paired_fills": 14,
+        "parents": 14,
+        "peak_share_pct": 3.658015,
+        "return_pct": 2.230851,
+        "slip": 43.405179
+      },
+      "single_venue": {
+        "complete": false,
+        "unfinished_sleeves": 1
+      }
+    },
+    "higher_slip": {
+      "average_trailing28": {
+        "basis": 3668.919334,
+        "complete": true,
+        "contribution_2026_pp": 0.611193,
+        "fees": 566.45805,
+        "funding": 933.586156,
+        "max_minutes": 894,
+        "median_minutes": 62.0,
+        "net": 3249.460266,
+        "paired_fills": 2311,
+        "parents": 40,
+        "peak_share_pct": 5.0,
+        "return_pct": 3.24946,
+        "slip": 786.587174
+      },
+      "average_trailing7": {
+        "basis": 3322.139515,
+        "complete": true,
+        "contribution_2026_pp": 0.508071,
+        "fees": 927.502994,
+        "funding": 1065.103427,
+        "max_minutes": 996,
+        "median_minutes": 75.0,
+        "net": 2088.955561,
+        "paired_fills": 4486,
+        "parents": 63,
+        "peak_share_pct": 5.0,
+        "return_pct": 2.088956,
+        "slip": 1370.784387
+      },
+      "cross_venue": {
+        "basis": 3220.178263,
+        "complete": true,
+        "contribution_2026_pp": 0.707178,
+        "fees": 688.426435,
+        "funding": 880.614903,
+        "max_minutes": 996,
+        "median_minutes": 91.5,
+        "net": 2404.150321,
+        "paired_fills": 2942,
+        "parents": 44,
+        "peak_share_pct": 5.0,
+        "return_pct": 2.40415,
+        "slip": 1008.21641
+      },
+      "fast": {
+        "basis": 3191.966212,
+        "complete": true,
+        "contribution_2026_pp": 0.758548,
+        "fees": 505.184142,
+        "funding": 1199.720287,
+        "max_minutes": 996,
+        "median_minutes": 69.5,
+        "net": 3173.49022,
+        "paired_fills": 2132,
+        "parents": 34,
+        "peak_share_pct": 5.0,
+        "return_pct": 3.17349,
+        "slip": 713.012138
+      },
+      "longest": {
+        "basis": 4202.768848,
+        "complete": true,
+        "contribution_2026_pp": 0.762879,
+        "fees": 376.157557,
+        "funding": 0.0,
+        "max_minutes": 996,
+        "median_minutes": 107.0,
+        "net": 3237.113212,
+        "paired_fills": 2317,
+        "parents": 28,
+        "peak_share_pct": 5.0,
+        "return_pct": 3.237113,
+        "slip": 589.49808
+      },
+      "no_fit": {
+        "basis": 3626.968269,
+        "complete": true,
+        "contribution_2026_pp": 0.513033,
+        "fees": 483.955943,
+        "funding": 636.111699,
+        "max_minutes": 894,
+        "median_minutes": 61.0,
+        "net": 3123.23099,
+        "paired_fills": 2112,
+        "parents": 35,
+        "peak_share_pct": 5.0,
+        "return_pct": 3.123231,
+        "slip": 655.893034
+      },
+      "perpetual": {
+        "basis": 4.503917,
+        "complete": true,
+        "contribution_2026_pp": 0.672723,
+        "fees": 162.984025,
+        "funding": 2430.868868,
+        "max_minutes": 1,
+        "median_minutes": 1.0,
+        "net": 2163.740145,
+        "paired_fills": 14,
+        "parents": 14,
+        "peak_share_pct": 4.816319,
+        "return_pct": 2.16374,
+        "slip": 108.648616
+      },
+      "single_venue": {
+        "basis": 3716.471125,
+        "complete": true,
+        "contribution_2026_pp": 0.84548,
+        "fees": 551.215411,
+        "funding": 770.465977,
+        "max_minutes": 996,
+        "median_minutes": 80.0,
+        "net": 3133.341494,
+        "paired_fills": 2444,
+        "parents": 37,
+        "peak_share_pct": 5.0,
+        "return_pct": 3.133341,
+        "slip": 802.380196
+      }
+    },
+    "one_pct": {
+      "average_trailing28": {
+        "complete": false,
+        "unfinished_sleeves": 1
+      },
+      "average_trailing7": {
+        "complete": false,
+        "unfinished_sleeves": 1
+      },
+      "cross_venue": {
+        "complete": false,
+        "unfinished_sleeves": 1
+      },
+      "fast": {
+        "complete": false,
+        "unfinished_sleeves": 1
+      },
+      "longest": {
+        "complete": false,
+        "unfinished_sleeves": 1
+      },
+      "no_fit": {
+        "complete": false,
+        "unfinished_sleeves": 1
+      },
+      "perpetual": {
+        "basis": -5.198004,
+        "complete": true,
+        "contribution_2026_pp": 0.702103,
+        "fees": 162.994802,
+        "funding": 2430.868868,
+        "max_minutes": 6,
+        "median_minutes": 1.5,
+        "net": 2219.214004,
+        "paired_fills": 27,
+        "parents": 14,
+        "peak_share_pct": 0.999985,
+        "return_pct": 2.219214,
+        "slip": 43.462058
+      },
+      "single_venue": {
+        "complete": false,
+        "unfinished_sleeves": 1
+      }
+    },
+    "ten_pct": {
+      "average_trailing28": {
+        "basis": 3668.023777,
+        "complete": true,
+        "contribution_2026_pp": 0.811131,
+        "fees": 566.572716,
+        "funding": 933.542642,
+        "max_minutes": 575,
+        "median_minutes": 34.0,
+        "net": 3665.384068,
+        "paired_fills": 1448,
+        "parents": 40,
+        "peak_share_pct": 10.0,
+        "return_pct": 3.665384,
+        "slip": 369.609635
+      },
+      "average_trailing7": {
+        "basis": 3345.972262,
+        "complete": true,
+        "contribution_2026_pp": 0.854913,
+        "fees": 927.491049,
+        "funding": 1065.509203,
+        "max_minutes": 575,
+        "median_minutes": 40.0,
+        "net": 2836.196901,
+        "paired_fills": 2585,
+        "parents": 63,
+        "peak_share_pct": 10.0,
+        "return_pct": 2.836197,
+        "slip": 647.793515
+      },
+      "cross_venue": {
+        "basis": 3220.891736,
+        "complete": true,
+        "contribution_2026_pp": 0.913845,
+        "fees": 688.594225,
+        "funding": 880.73357,
+        "max_minutes": 575,
+        "median_minutes": 34.0,
+        "net": 2934.800576,
+        "paired_fills": 1764,
+        "parents": 44,
+        "peak_share_pct": 10.0,
+        "return_pct": 2.934801,
+        "slip": 478.230505
+      },
+      "fast": {
+        "basis": 3195.581883,
+        "complete": true,
+        "contribution_2026_pp": 0.936536,
+        "fees": 505.221137,
+        "funding": 1200.192835,
+        "max_minutes": 575,
+        "median_minutes": 28.0,
+        "net": 3552.922071,
+        "paired_fills": 1254,
+        "parents": 34,
+        "peak_share_pct": 10.0,
+        "return_pct": 3.552922,
+        "slip": 337.631509
+      },
+      "longest": {
+        "basis": 4210.772803,
+        "complete": true,
+        "contribution_2026_pp": 0.902811,
+        "fees": 376.189383,
+        "funding": 0.0,
+        "max_minutes": 575,
+        "median_minutes": 50.5,
+        "net": 3545.281503,
+        "paired_fills": 1349,
+        "parents": 28,
+        "peak_share_pct": 10.0,
+        "return_pct": 3.545282,
+        "slip": 289.301917
+      },
+      "no_fit": {
+        "basis": 3637.294079,
+        "complete": true,
+        "contribution_2026_pp": 0.701359,
+        "fees": 484.080602,
+        "funding": 636.193665,
+        "max_minutes": 575,
+        "median_minutes": 20.0,
+        "net": 3481.70928,
+        "paired_fills": 1288,
+        "parents": 35,
+        "peak_share_pct": 10.0,
+        "return_pct": 3.481709,
+        "slip": 307.697862
+      },
+      "perpetual": {
+        "basis": 4.503917,
+        "complete": true,
+        "contribution_2026_pp": 0.703017,
+        "fees": 162.983254,
+        "funding": 2430.868868,
+        "max_minutes": 1,
+        "median_minutes": 1.0,
+        "net": 2228.930085,
+        "paired_fills": 14,
+        "parents": 14,
+        "peak_share_pct": 4.816319,
+        "return_pct": 2.22893,
+        "slip": 43.459446
+      },
+      "single_venue": {
+        "basis": 3721.525004,
+        "complete": true,
+        "contribution_2026_pp": 1.025851,
+        "fees": 551.170715,
+        "funding": 770.620334,
+        "max_minutes": 575,
+        "median_minutes": 32.0,
+        "net": 3559.00993,
+        "paired_fills": 1365,
+        "parents": 37,
+        "peak_share_pct": 10.0,
+        "return_pct": 3.55901,
+        "slip": 381.964693
+      }
+    },
+    "worse_prints": {
+      "average_trailing28": {
+        "basis": 3038.9413,
+        "complete": true,
+        "contribution_2026_pp": 0.447127,
+        "fees": 566.475994,
+        "funding": 933.586156,
+        "max_minutes": 894,
+        "median_minutes": 62.0,
+        "net": 3036.518663,
+        "paired_fills": 2311,
+        "parents": 40,
+        "peak_share_pct": 5.0,
+        "return_pct": 3.036519,
+        "slip": 369.532799
+      },
+      "average_trailing7": {
+        "basis": 2110.25147,
+        "complete": true,
+        "contribution_2026_pp": 0.255861,
+        "fees": 927.504135,
+        "funding": 1065.103427,
+        "max_minutes": 996,
+        "median_minutes": 75.0,
+        "net": 1600.029716,
+        "paired_fills": 4486,
+        "parents": 63,
+        "peak_share_pct": 5.0,
+        "return_pct": 1.60003,
+        "slip": 647.821045
+      },
+      "cross_venue": {
+        "basis": 2474.81088,
+        "complete": true,
+        "contribution_2026_pp": 0.589168,
+        "fees": 688.42739,
+        "funding": 880.614903,
+        "max_minutes": 996,
+        "median_minutes": 91.5,
+        "net": 2188.895263,
+        "paired_fills": 2942,
+        "parents": 44,
+        "peak_share_pct": 5.0,
+        "return_pct": 2.188895,
+        "slip": 478.103129
+      },
+      "fast": {
+        "basis": 2562.94842,
+        "complete": true,
+        "contribution_2026_pp": 0.587395,
+        "fees": 505.188891,
+        "funding": 1199.720287,
+        "max_minutes": 996,
+        "median_minutes": 69.5,
+        "net": 2919.859558,
+        "paired_fills": 2132,
+        "parents": 34,
+        "peak_share_pct": 5.0,
+        "return_pct": 2.91986,
+        "slip": 337.620258
+      },
+      "longest": {
+        "basis": 3797.7559,
+        "complete": true,
+        "contribution_2026_pp": 0.651625,
+        "fees": 376.169492,
+        "funding": 0.0,
+        "max_minutes": 996,
+        "median_minutes": 107.0,
+        "net": 3132.268378,
+        "paired_fills": 2317,
+        "parents": 28,
+        "peak_share_pct": 5.0,
+        "return_pct": 3.132268,
+        "slip": 289.31803
+      },
+      "no_fit": {
+        "basis": 3071.00929,
+        "complete": true,
+        "contribution_2026_pp": 0.349239,
+        "fees": 483.977734,
+        "funding": 636.111699,
+        "max_minutes": 894,
+        "median_minutes": 61.0,
+        "net": 2915.526974,
+        "paired_fills": 2112,
+        "parents": 35,
+        "peak_share_pct": 5.0,
+        "return_pct": 2.915527,
+        "slip": 307.616281
+      },
+      "perpetual": {
+        "basis": -193.25865,
+        "complete": true,
+        "contribution_2026_pp": 0.587597,
+        "fees": 162.986606,
+        "funding": 2430.868868,
+        "max_minutes": 1,
+        "median_minutes": 1.0,
+        "net": 2031.164493,
+        "paired_fills": 14,
+        "parents": 14,
+        "peak_share_pct": 4.816319,
+        "return_pct": 2.031164,
+        "slip": 43.459119
+      },
+      "single_venue": {
+        "basis": 3022.95446,
+        "complete": true,
+        "contribution_2026_pp": 0.752983,
+        "fees": 551.208553,
+        "funding": 770.465977,
+        "max_minutes": 996,
+        "median_minutes": 80.0,
+        "net": 2860.192382,
+        "paired_fills": 2444,
+        "parents": 37,
+        "peak_share_pct": 5.0,
+        "return_pct": 2.860192,
+        "slip": 382.019501
+      }
+    }
+  },
+  "peak_share_pct": {
+    "average_trailing28": 95.55401,
+    "average_trailing7": 74.09378,
+    "cross_venue": 73.99628,
+    "fast": 192.91165,
+    "longest": 67.8221,
+    "no_fit": 75.71924,
+    "perpetual": 0.07321,
+    "single_venue": 67.8221
+  },
+  "restarts": [
+    {
+      "days": 699,
+      "first": "2025-01-01",
+      "gap_pp": -0.637027
+    },
+    {
+      "days": 668,
+      "first": "2025-02-01",
+      "gap_pp": -0.446375
+    },
+    {
+      "days": 640,
+      "first": "2025-03-01",
+      "gap_pp": -0.394156
+    },
+    {
+      "days": 609,
+      "first": "2025-04-01",
+      "gap_pp": -0.373618
+    },
+    {
+      "days": 579,
+      "first": "2025-05-01",
+      "gap_pp": -0.44263
+    },
+    {
+      "days": 548,
+      "first": "2025-06-01",
+      "gap_pp": -0.390285
+    },
+    {
+      "days": 518,
+      "first": "2025-07-01",
+      "gap_pp": -0.062883
+    },
+    {
+      "days": 487,
+      "first": "2025-08-01",
+      "gap_pp": -0.113549
+    },
+    {
+      "days": 456,
+      "first": "2025-09-01",
+      "gap_pp": 0.195422
+    },
+    {
+      "days": 426,
+      "first": "2025-10-01",
+      "gap_pp": 0.121106
+    },
+    {
+      "days": 395,
+      "first": "2025-11-01",
+      "gap_pp": 0.226268
+    },
+    {
+      "days": 365,
+      "first": "2025-12-01",
+      "gap_pp": 0.130895
+    },
+    {
+      "days": 334,
+      "first": "2026-01-01",
+      "gap_pp": 0.186899
+    },
+    {
+      "days": 303,
+      "first": "2026-02-01",
+      "gap_pp": 0.278228
+    },
+    {
+      "days": 275,
+      "first": "2026-03-01",
+      "gap_pp": 0.104305
+    },
+    {
+      "days": 244,
+      "first": "2026-04-01",
+      "gap_pp": 0.118327
+    },
+    {
+      "days": 214,
+      "first": "2026-05-01",
+      "gap_pp": 0.110862
+    },
+    {
+      "days": 183,
+      "first": "2026-06-01",
+      "gap_pp": 0.11383
+    },
+    {
+      "days": 153,
+      "first": "2026-07-01",
+      "gap_pp": 0.122893
+    },
+    {
+      "days": 122,
+      "first": "2026-08-01",
+      "gap_pp": 0.06893
+    },
+    {
+      "days": 91,
+      "first": "2026-09-01",
+      "gap_pp": 0.070018
+    },
+    {
+      "days": 61,
+      "first": "2026-10-01",
+      "gap_pp": 0.09955
+    },
+    {
+      "days": 30,
+      "first": "2026-11-01",
+      "gap_pp": -0.002105
+    }
+  ]
+}
