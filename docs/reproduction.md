@@ -8,7 +8,7 @@ Sections 1 and 2 cover all experiments. For the new hedge studies, run each row 
 | Eight inverse assets | [Fit on coin-settled contracts](inverse-design.md) | [Evaluate the cash rule and controls](inverse.md) |
 | Two held-out inverse assets | [Complete the eight-asset run](inverse.md) | [Run without BTC and ETH labels](inverse-transfer-design.md) and [check the results](inverse-transfer.md) |
 
-Sections 3–5 cover the original at-touch study. Sections 6 and 7 cover the earlier carry, minute pricing and quote transfer experiments.
+Sections 3–5 cover the original at-touch study. Sections 6 and 7 cover the earlier carry, minute pricing and quote transfer experiments. Section 8 reproduces the 28-day comparisons, execution tests and positioning transfer.
 
 ## 1. Audit the published evidence
 
@@ -135,6 +135,71 @@ python verify.py
 The selection rule and follow-up differ. See [wide-quote mechanics](wide-design.md) and the [instrument transfer record](transfer.md). Each block trains only on earlier BTC observations. The scorer keeps individual candidate outcomes in the local cache and compares aggregate results with the repository. Run a fresh build after changing the code, inputs or environment. Use `--resume` on `sweeps.py` only to finish an interrupted run of the same version.
 
 No source tapes, individual predictions, model binaries, position schedules or raw order logs are included in the repository. Only source code, methodology, file fingerprints, tests and aggregate research outputs are distributed.
+
+## 8. Evaluate the decision to change hedges
+
+Set `OMP_NUM_THREADS=1`, `MKL_NUM_THREADS=1` and `OPENBLAS_NUM_THREADS=1` for this section. Keep the same local cache throughout. The published fingerprints are inputs to verification. An archive revision or a changed summary should stop the run. Leave the initial recording option off.
+
+The first block adds dated contracts, the common minute tape and the extension. You can skip each completed step. Run the [original carry steps](reproduction.md#6-reproduce-the-carry-and-execution-studies) first when rebuilding from an empty cache.
+
+```bash
+python delivery_archives.py --subset development
+python delivery_design.py
+python delivery_archives.py --subset evaluation
+python delivery_evaluate.py
+python delivery_archives.py --subset execution
+python delivery_minutes.py
+python delivery_extension.py --fetch
+python delivery_extension.py
+python delivery_checks.py
+```
+
+The [funding correction](adaptive.md), [cross-venue comparison](reference.md) and [positioning study](positioning.md) use the same capital, spot path, benchmark and final exit. Each of the three stages checks the choices, calendar results and execution diagnostics against the published records.
+
+```bash
+python adaptive_study.py design
+python adaptive_study.py evaluate
+python adaptive_audit.py
+python reference_data.py development
+python reference_study.py design
+python reference_data.py evaluation
+python reference_study.py evaluate
+python reference_audit.py
+python positioning_data.py development
+python positioning_study.py design
+python positioning_data.py evaluation
+python positioning_study.py evaluate
+python positioning_study.py audit
+```
+
+The [exploratory checks](robustness.md) keep the five-input correction fixed. The selection test uses published monthly aggregates. The other checks need the local archives.
+
+```bash
+python position_only.py
+python selection_check.py
+python participation.py
+python turnover_check.py
+python positioning_extra.py --fetch
+python positioning_extra.py
+python switch_figure.py --check
+```
+
+For the [inverse comparison](positioning-transfer.md), start with the earlier inverse accounts to reproduce the controls. The last data step adds the eight other markets' historical positioning records.
+
+```bash
+python inverse_archives.py --subset development
+python inverse.py design
+python inverse_archives.py --subset evaluation
+python inverse.py evaluate
+python inverse_transfer.py controls
+python inverse_archives.py --subset transfer
+python inverse_transfer.py transfer
+python positioning_transfer.py --fetch
+python positioning_transfer.py
+python verify.py
+```
+
+The [offline audit](../verify_positioning.py) checks record fingerprints, training dates, both calendar contributions, fees and position changes, matched fill limits, the strategy search and results by asset. Offline checks catch arithmetic or reporting errors. Reconstructing prices and orders requires the archived inputs above.
 
 ## Original BTC evidence map
 

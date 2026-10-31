@@ -63,12 +63,12 @@ def ledger(c, trace, style, endpoint):
     return capital, capital - frozen
 
 
-def matches(chains, books, minute, case):
+def matches(chains, books, minute, case, *, lagged_size=False):
     rows = []
     by_year = []
     for c, book in zip(chains, books, strict=True):
         trace = []
-        row = sweep(c, book, minute, *case, executions=trace)
+        row = sweep(c, book, minute, *case, executions=trace, lagged_size=lagged_size)
         rows.append(row)
         if row["complete"]:
             net, last_year = ledger(c, trace, case[-1], 24 * book.days[-1] + 23)

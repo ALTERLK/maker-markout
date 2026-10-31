@@ -146,7 +146,21 @@ def match(lots, capacity):
                 yield buy, sell, count
 
 
-def sweep(chain, book, minute, cap, close, style, cost, *, executions=None):
+def submit_and_match(lots, previous, current):
+    """Submit against the last observed minute. Pair partial fills in the next minute."""
+    capacity = current.copy()
+    for buy, sell, sent in match(lots.copy(), previous):
+        n = min(sent, capacity.get(buy, 0), capacity.get(sell, 0))
+        if n <= 0:
+            continue
+        capacity[buy] -= n
+        capacity[sell] -= n
+        lots[buy] -= n
+        lots[sell] += n
+        yield buy, sell, n
+
+
+def sweep(chain, book, minute, cap, close, style, cost, *, executions=None, lagged_size=False):
     """Unknown future volume can limit a fill, never change the parent decision."""
     if not 0 < cap <= 1 or style not in ("vwap", "adverse"):
         raise ValueError("Unknown scenario")
@@ -162,6 +176,7 @@ def sweep(chain, book, minute, cap, close, style, cost, *, executions=None):
     # strictly after its fill. Covering the short removes those future credits.
     for h, end, lots in parent_orders(book, close):
         last = 0
+        previous = {}
         for when in range(h, end):
             if any(k > 0 and when >= k * 24 + 8 and q for k, q in lots.items()):
                 break
@@ -169,7 +184,8 @@ def sweep(chain, book, minute, cap, close, style, cost, *, executions=None):
             for m in range(60):
                 room = {k: int(v[m, 0] * cap * 1000 + 1e-9) for k, v in available.items()}
                 used = {}
-                for buy, sell, n in match(lots, room):
+                deals = submit_and_match(lots, previous, room) if lagged_size else match(lots, room)
+                for buy, sell, n in deals:
                     count += 1
                     for leg, inc in ((buy, n), (sell, -n)):
                         volume, avg, lo, hi = available[leg][m]
@@ -188,6 +204,7 @@ def sweep(chain, book, minute, cap, close, style, cost, *, executions=None):
                         fees += fee
                     if sum(balance.values()) or any(q > 0 for k, q in balance.items() if k != SPOT):
                         raise ArithmeticError("Unpaired fill")
+                previous = room
                 if used:
                     minutes += 1
                     last = (when - h) * 60 + m + 1

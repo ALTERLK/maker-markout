@@ -1,0 +1,247 @@
+{
+  "hourly": {
+    "average_trailing28": {
+      "basis": 3646.46084,
+      "by_year_pp": {
+        "2025": 2.859601,
+        "2026": 0.785628
+      },
+      "capital": 100000.0,
+      "changes": 40,
+      "dated_pct": 65.945398,
+      "dated_volume": 548736.55758,
+      "fees": 566.156451,
+      "funding": 934.302438,
+      "mark_dd_pct": 0.473624,
+      "min_margin_ratio": 1.1973,
+      "missing": 0,
+      "net": 3645.229295,
+      "net_by_asset": {
+        "BTCUSDT": 2026.186624,
+        "ETHUSDT": 1619.042671
+      },
+      "proxy": 48,
+      "return_pct": 3.645229,
+      "slip": 369.377532,
+      "switches": 26,
+      "trade_dd_pct": 0.477764,
+      "volume": 1023782.82488,
+      "worst_day": -224.97483
+    },
+    "monday": {
+      "basis": 3680.01102,
+      "by_year_pp": {
+        "2025": 2.847826,
+        "2026": 0.730328
+      },
+      "capital": 100000.0,
+      "changes": 36,
+      "dated_pct": 73.599189,
+      "dated_volume": 500285.24591,
+      "fees": 501.90337,
+      "funding": 729.186644,
+      "mark_dd_pct": 0.473912,
+      "min_margin_ratio": 1.195425,
+      "missing": 0,
+      "net": 3578.153614,
+      "net_by_asset": {
+        "BTCUSDT": 2038.97725,
+        "ETHUSDT": 1539.176365
+      },
+      "proxy": 48,
+      "return_pct": 3.578154,
+      "slip": 329.140679,
+      "switches": 22,
+      "trade_dd_pct": 0.478054,
+      "volume": 895275.52848,
+      "worst_day": -224.97483
+    },
+    "monday_reduced": {
+      "basis": 3505.3505,
+      "by_year_pp": {
+        "2025": 2.805712,
+        "2026": 0.556487
+      },
+      "capital": 100000.0,
+      "changes": 34,
+      "dated_pct": 73.962804,
+      "dated_volume": 441246.23661,
+      "fees": 471.89834,
+      "funding": 628.172714,
+      "mark_dd_pct": 0.473912,
+      "min_margin_ratio": 1.195425,
+      "missing": 0,
+      "net": 3362.198454,
+      "net_by_asset": {
+        "BTCUSDT": 1887.464491,
+        "ETHUSDT": 1474.733963
+      },
+      "proxy": 48,
+      "return_pct": 3.362198,
+      "slip": 299.42642,
+      "switches": 20,
+      "trade_dd_pct": 0.478054,
+      "volume": 835262.74408,
+      "worst_day": -224.97483
+    },
+    "position_only": {
+      "basis": 3460.32162,
+      "by_year_pp": {
+        "2025": 2.869189,
+        "2026": 0.8857
+      },
+      "capital": 100000.0,
+      "changes": 33,
+      "dated_pct": 63.876967,
+      "dated_volume": 370441.50205,
+      "fees": 458.884188,
+      "funding": 1026.432287,
+      "mark_dd_pct": 0.455532,
+      "min_margin_ratio": 1.21676,
+      "missing": 0,
+      "net": 3754.889379,
+      "net_by_asset": {
+        "BTCUSDT": 1986.204513,
+        "ETHUSDT": 1768.684866
+      },
+      "proxy": 48,
+      "return_pct": 3.754889,
+      "slip": 272.98034,
+      "switches": 19,
+      "trade_dd_pct": 0.450806,
+      "volume": 809239.44604,
+      "worst_day": -149.5983
+    },
+    "reduced": {
+      "basis": 3436.91116,
+      "by_year_pp": {
+        "2025": 2.570496,
+        "2026": 0.685925
+      },
+      "capital": 100000.0,
+      "changes": 36,
+      "dated_pct": 74.386028,
+      "dated_volume": 476816.57948,
+      "fees": 495.630262,
+      "funding": 634.730866,
+      "mark_dd_pct": 0.474987,
+      "min_margin_ratio": 1.184769,
+      "missing": 0,
+      "net": 3256.421114,
+      "net_by_asset": {
+        "BTCUSDT": 1888.63989,
+        "ETHUSDT": 1367.781225
+      },
+      "proxy": 48,
+      "return_pct": 3.256421,
+      "slip": 319.59065,
+      "switches": 22,
+      "trade_dd_pct": 0.479138,
+      "volume": 882728.38204,
+      "worst_day": -224.97483
+    }
+  },
+  "previous_minute_5pct": {
+    "average_trailing28": {
+      "basis": 3637.0235,
+      "complete": true,
+      "contribution_2026_pp": 0.787371,
+      "fees": 565.941617,
+      "funding": 932.914466,
+      "max_minutes": 5254,
+      "median_minutes": 237.0,
+      "net": 3634.770044,
+      "paired_fills": 4554,
+      "parents": 40,
+      "peak_share_pct": 5.0,
+      "return_pct": 3.63477,
+      "slip": 369.226305
+    },
+    "monday": {
+      "basis": 3688.102234,
+      "complete": true,
+      "contribution_2026_pp": 0.753866,
+      "fees": 503.035694,
+      "funding": 726.230864,
+      "max_minutes": 1343,
+      "median_minutes": 191.0,
+      "net": 3581.112113,
+      "paired_fills": 4142,
+      "parents": 36,
+      "peak_share_pct": 5.0,
+      "return_pct": 3.581112,
+      "slip": 330.185291
+    },
+    "monday_reduced": {
+      "basis": 3510.352425,
+      "complete": true,
+      "contribution_2026_pp": 0.570016,
+      "fees": 472.579334,
+      "funding": 624.711123,
+      "max_minutes": 834,
+      "median_minutes": 111.5,
+      "net": 3362.432988,
+      "paired_fills": 3073,
+      "parents": 34,
+      "peak_share_pct": 5.0,
+      "return_pct": 3.362433,
+      "slip": 300.051226
+    },
+    "position_only": {
+      "basis": 3443.413931,
+      "complete": true,
+      "contribution_2026_pp": 0.878507,
+      "fees": 459.099627,
+      "funding": 1024.428921,
+      "max_minutes": 845,
+      "median_minutes": 91.0,
+      "net": 3735.684986,
+      "paired_fills": 2310,
+      "parents": 33,
+      "peak_share_pct": 5.0,
+      "return_pct": 3.735685,
+      "slip": 273.058239
+    },
+    "reduced": {
+      "basis": 3432.46229,
+      "complete": true,
+      "contribution_2026_pp": 0.699189,
+      "fees": 495.968913,
+      "funding": 635.345071,
+      "max_minutes": 2060,
+      "median_minutes": 216.5,
+      "net": 3252.010916,
+      "paired_fills": 4306,
+      "parents": 36,
+      "peak_share_pct": 5.0,
+      "return_pct": 3.252011,
+      "slip": 319.827533
+    }
+  },
+  "relative_to_28": {
+    "monday": {
+      "gross_gap": -171.565614,
+      "net_gap_at_half_cost": -119.320647,
+      "parity_cost_fraction": null,
+      "saved_cost": 104.489934
+    },
+    "monday_reduced": {
+      "gross_gap": -447.240064,
+      "net_gap_at_half_cost": -365.135453,
+      "parity_cost_fraction": null,
+      "saved_cost": 164.209223
+    },
+    "position_only": {
+      "gross_gap": -94.009371,
+      "net_gap_at_half_cost": 7.825356,
+      "parity_cost_fraction": 0.461578,
+      "saved_cost": 203.669455
+    },
+    "reduced": {
+      "gross_gap": -509.121252,
+      "net_gap_at_half_cost": -448.964717,
+      "parity_cost_fraction": null,
+      "saved_cost": 120.313071
+    }
+  }
+}

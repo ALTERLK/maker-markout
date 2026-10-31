@@ -23,7 +23,7 @@ Annual contributions are percentage points of starting capital. Open positions c
 | Longest tenor | 2.690 | 0.910 | 3.599% | 14 | 0.780% |
 | Perpetual | 1.520 | 0.699 | 2.219% | 0 | 0.183% |
 
-The five position changes were available for all 2,652 eligible asset, day and expiry combinations. The 1,398 evaluation archives contained 402,618 observations. I used a time grid to handle unordered rows. Only past inputs enter the forecasts, with an additional day of lag on positioning. Later outcomes enter fitting only after each label has matured and cleared the embargo.
+The five positioning measures were available for all 2,652 eligible asset, day and expiry combinations. The 1,398 evaluation archives contained 402,618 observations. I used a time grid to handle unordered rows. Only past inputs enter the forecasts, with an additional day of lag on positioning. Later outcomes enter fitting only after each label has matured and cleared the embargo.
 
 ## What paid for the small lead?
 
@@ -51,6 +51,8 @@ Trading less saved 203.67 USDT on 214,543 USDT less turnover. Gross P&L fell 94.
 For comparable capped tests, start final liquidation at 01:00 UTC on the last day for both accounts. Fill matched quantities only, charge the same fees and slippage and include all intervening funding. The five-input strategy completed 33 parent trades in 1,028 paired fills. Median completion took 25 minutes and the slowest took 463. At 1% minute volume, the five-input book completed in 3,068 pairs and the benchmark could not close in time. The benchmark also failed a 23:00 UTC close at 5%. I assign no relative return to either unfinished comparison.
 
 The small lead is fragile. The correction beat the rule in 10 of 23 months and tied in four. Dropping the best relative month changes the result to −0.137 pp. A paired 56-day block resampling interval spans **−0.532 to +0.787 pp**. Alternative starts won 14 of 23 times with overlapping dates. These checks do not correct for selecting the diagnostic after viewing other results. I would retain the 28-day rule as the default until a fresh test supports the added complexity.
+
+The [execution and selection audit](robustness.md) sizes paired orders before seeing the next minute, tests simple ways to reduce turnover and reports results through 20 December. The [ten-market transfer](positioning-transfer.md) tests the same coefficients with coin collateral.
 
 ## Reproduction
 

@@ -116,6 +116,12 @@ def main():
         "no_fit",
         shared | {"single_venue", "average_trailing7", "no_fit", "cross_venue"},
     )
+    daily(
+        "positioning",
+        "switch_value",
+        "switch_prior",
+        shared | {"switch_value", "switch_prior", "without_positioning", "average_trailing7"},
+    )
     for key, n in (("development", 188), ("evaluation", 92)):
         part = "reference_" + key + "_files"
         pins = read(part)

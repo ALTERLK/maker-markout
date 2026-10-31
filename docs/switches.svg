@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 484" width="1040" height="484" role="img" aria-labelledby="title desc">
+<title id="title">The five-input correction saved more on trading than it lost on gross carry</title>
+<desc id="desc">Monthly P&amp;L relative to the 28-day funding rule on the same BTC and ETH inventory. The May 2025 gain mostly reversed in June. This was an exploratory result.</desc>
+<rect width="1040" height="484" fill="#fff"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="32.0" y="36.0" text-anchor="start" font-weight="700" font-size="15" fill="#006960">BTC AND ETH     /     JAN 2025 TO NOV 2026</text>
+<text x="1007.0" y="36.0" text-anchor="end" font-weight="700" font-size="15" fill="#4a6071">100,000 USDT   ·   SIMULATED</text>
+<path d="M32.0 51.0 L1008.0 51.0" fill="none" stroke="#006960" stroke-width="2"/>
+<text x="32.0" y="89.0" text-anchor="start" font-weight="700" font-size="29" fill="#142e40">Lower turnover paid for the narrow lead</text>
+<text x="32.0" y="119.0" text-anchor="start" font-weight="400" font-size="18" fill="#4a6071">Five-input correction minus the 28-day funding rule, after fees, slippage and liquidation</text>
+<text x="32.0" y="162.0" text-anchor="start" font-weight="700" font-size="18" fill="#142e40">Cumulative difference at month end</text>
+<text x="634.0" y="162.0" text-anchor="end" font-weight="700" font-size="15" fill="#4a6071">USDT</text>
+<text x="694.0" y="162.0" text-anchor="start" font-weight="700" font-size="18" fill="#142e40">P&amp;L contribution</text>
+<text x="1007.0" y="162.0" text-anchor="end" font-weight="700" font-size="15" fill="#4a6071">USDT</text>
+<text x="69.0" y="381.0" text-anchor="end" font-weight="400" font-size="15" fill="#4a6071">-100</text>
+<path d="M83.0 376.0 L635.0 376.0" fill="none" stroke="#d2dfe3" stroke-width="1"/>
+<text x="69.0" y="336.0" text-anchor="end" font-weight="400" font-size="15" fill="#4a6071">0</text>
+<path d="M83.0 331.0 L635.0 331.0" fill="none" stroke="#4a6071" stroke-width="1.25"/>
+<text x="69.0" y="291.0" text-anchor="end" font-weight="400" font-size="15" fill="#4a6071">100</text>
+<path d="M83.0 286.0 L635.0 286.0" fill="none" stroke="#d2dfe3" stroke-width="1"/>
+<text x="69.0" y="246.0" text-anchor="end" font-weight="400" font-size="15" fill="#4a6071">200</text>
+<path d="M83.0 241.0 L635.0 241.0" fill="none" stroke="#d2dfe3" stroke-width="1"/>
+<text x="69.0" y="201.0" text-anchor="end" font-weight="400" font-size="15" fill="#4a6071">300</text>
+<path d="M83.0 196.0 L635.0 196.0" fill="none" stroke="#d2dfe3" stroke-width="1"/>
+<path d="M363.6 196.0 L363.6 376.0" fill="none" stroke="#d2dfe3" stroke-width="1"/>
+<text x="84.0" y="400.0" text-anchor="middle" font-weight="400" font-size="14" fill="#4a6071">Start</text>
+<text x="200.5" y="400.0" text-anchor="middle" font-weight="400" font-size="14" fill="#4a6071">May 25</text>
+<text x="293.7" y="400.0" text-anchor="middle" font-weight="400" font-size="14" fill="#4a6071">Sep 25</text>
+<text x="363.6" y="400.0" text-anchor="middle" font-weight="400" font-size="14" fill="#4a6071">Dec 25</text>
+<text x="456.8" y="400.0" text-anchor="middle" font-weight="400" font-size="14" fill="#4a6071">Apr 26</text>
+<text x="550.0" y="400.0" text-anchor="middle" font-weight="400" font-size="14" fill="#4a6071">Aug 26</text>
+<text x="619.9" y="400.0" text-anchor="middle" font-weight="400" font-size="14" fill="#4a6071">Nov 26</text>
+<path d="M84.0 331.0 L107.3 356.4" fill="none" stroke="#006960" stroke-width="3.5"/>
+<circle cx="107.3" cy="356.4" r="3.7" fill="#006960"/>
+<path d="M107.3 356.4 L130.6 356.4" fill="none" stroke="#006960" stroke-width="3.5"/>
+<circle cx="130.6" cy="356.4" r="3.7" fill="#006960"/>
+<path d="M130.6 356.4 L153.9 341.2" fill="none" stroke="#006960" stroke-width="3.5"/>
+<circle cx="153.9" cy="341.2" r="3.7" fill="#006960"/>
+<path d="M153.9 341.2 L177.2 321.2" fill="none" stroke="#006960" stroke-width="3.5"/>
+<circle cx="177.2" cy="321.2" r="3.7" fill="#006960"/>
+<path d="M177.2 321.2 L200.5 210.2" fill="none" stroke="#006960" stroke-width="3.5"/>
+<circle cx="200.5" cy="210.2" r="3.7" fill="#006960"/>
+<text x="194.5" y="189.2" text-anchor="end" font-weight="700" font-size="16" fill="#006960">+268</text>
+<path d="M200.5 210.2 L223.8 307.6" fill="none" stroke="#006960" stroke-width="3.5"/>
+<circle cx="223.8" cy="307.6" r="3.7" fill="#006960"/>
+<path d="M223.8 307.6 L247.1 280.1" fill="none" stroke="#006960" stroke-width="3.5"/>
+<circle cx="247.1" cy="280.1" r="3.7" fill="#006960"/>
+<path d="M247.1 280.1 L270.4 252.0" fill="none" stroke="#006960" stroke-width="3.5"/>
+<circle cx="270.4" cy="252.0" r="3.7" fill="#006960"/>
+<path d="M270.4 252.0 L293.7 266.8" fill="none" stroke="#006960" stroke-width="3.5"/>
+<circle cx="293.7" cy="266.8" r="3.7" fill="#006960"/>
+<path d="M293.7 266.8 L317.0 292.3" fill="none" stroke="#006960" stroke-width="3.5"/>
+<circle cx="317.0" cy="292.3" r="3.7" fill="#006960"/>
+<path d="M317.0 292.3 L340.3 337.9" fill="none" stroke="#006960" stroke-width="3.5"/>
+<circle cx="340.3" cy="337.9" r="3.7" fill="#006960"/>
+<path d="M340.3 337.9 L363.6 326.7" fill="none" stroke="#006960" stroke-width="3.5"/>
+<circle cx="363.6" cy="326.7" r="3.7" fill="#006960"/>
+<text x="357.6" y="313.7" text-anchor="middle" font-weight="700" font-size="16" fill="#006960">+10</text>
+<path d="M363.6 326.7 L386.9 326.7" fill="none" stroke="#006960" stroke-width="3.5"/>
+<circle cx="386.9" cy="326.7" r="3.7" fill="#006960"/>
+<path d="M386.9 326.7 L410.2 309.6" fill="none" stroke="#006960" stroke-width="3.5"/>
+<circle cx="410.2" cy="309.6" r="3.7" fill="#006960"/>
+<path d="M410.2 309.6 L433.5 280.7" fill="none" stroke="#006960" stroke-width="3.5"/>
+<circle cx="433.5" cy="280.7" r="3.7" fill="#006960"/>
+<path d="M433.5 280.7 L456.8 322.3" fill="none" stroke="#006960" stroke-width="3.5"/>
+<circle cx="456.8" cy="322.3" r="3.7" fill="#006960"/>
+<path d="M456.8 322.3 L480.1 324.3" fill="none" stroke="#006960" stroke-width="3.5"/>
+<circle cx="480.1" cy="324.3" r="3.7" fill="#006960"/>
+<path d="M480.1 324.3 L503.4 307.7" fill="none" stroke="#006960" stroke-width="3.5"/>
+<circle cx="503.4" cy="307.7" r="3.7" fill="#006960"/>
+<path d="M503.4 307.7 L526.7 265.0" fill="none" stroke="#006960" stroke-width="3.5"/>
+<circle cx="526.7" cy="265.0" r="3.7" fill="#006960"/>
+<path d="M526.7 265.0 L550.0 265.0" fill="none" stroke="#006960" stroke-width="3.5"/>
+<circle cx="550.0" cy="265.0" r="3.7" fill="#006960"/>
+<path d="M550.0 265.0 L573.3 265.0" fill="none" stroke="#006960" stroke-width="3.5"/>
+<circle cx="573.3" cy="265.0" r="3.7" fill="#006960"/>
+<path d="M573.3 265.0 L596.6 268.5" fill="none" stroke="#006960" stroke-width="3.5"/>
+<circle cx="596.6" cy="268.5" r="3.7" fill="#006960"/>
+<path d="M596.6 268.5 L619.9 281.7" fill="none" stroke="#006960" stroke-width="3.5"/>
+<circle cx="619.9" cy="281.7" r="3.7" fill="#006960"/>
+<text x="613.9" y="255.7" text-anchor="end" font-weight="700" font-size="16" fill="#006960">+110</text>
+<path d="M662.0 151.0 L662.0 400.0" fill="none" stroke="#d2dfe3" stroke-width="1"/>
+<text x="694.0" y="199.0" text-anchor="start" font-weight="400" font-size="17" fill="#142e40">Basis change</text>
+<text x="1007.0" y="199.0" text-anchor="end" font-weight="700" font-size="18" fill="#a54625">-186.14</text>
+<path d="M694.0 211.0 L1008.0 211.0" fill="none" stroke="#d2dfe3" stroke-width="0.9"/>
+<text x="694.0" y="244.0" text-anchor="start" font-weight="400" font-size="17" fill="#142e40">Funding</text>
+<text x="1007.0" y="244.0" text-anchor="end" font-weight="700" font-size="18" fill="#006960">+92.13</text>
+<path d="M694.0 256.0 L1008.0 256.0" fill="none" stroke="#d2dfe3" stroke-width="0.9"/>
+<text x="694.0" y="289.0" text-anchor="start" font-weight="400" font-size="17" fill="#142e40">Fees saved</text>
+<text x="1007.0" y="289.0" text-anchor="end" font-weight="700" font-size="18" fill="#006960">+107.27</text>
+<path d="M694.0 301.0 L1008.0 301.0" fill="none" stroke="#d2dfe3" stroke-width="0.9"/>
+<text x="694.0" y="334.0" text-anchor="start" font-weight="400" font-size="17" fill="#142e40">Slippage saved</text>
+<text x="1007.0" y="334.0" text-anchor="end" font-weight="700" font-size="18" fill="#006960">+96.40</text>
+<path d="M694.0 349.0 L1008.0 349.0" fill="none" stroke="#142e40" stroke-width="1.6"/>
+<text x="694.0" y="379.0" text-anchor="start" font-weight="700" font-size="17" fill="#142e40">Net difference</text>
+<text x="1007.0" y="379.0" text-anchor="end" font-weight="700" font-size="18" fill="#006960">+109.66</text>
+<path d="M32.0 420.0 L1008.0 420.0" fill="none" stroke="#d2dfe3" stroke-width="1"/>
+<text x="32.0" y="446.0" text-anchor="start" font-weight="400" font-size="16" fill="#4a6071">Exploratory comparison. The primary model lagged the rule. Removing May 2025 erased the smaller model’s lead.</text>
+<text x="32.0" y="469.0" text-anchor="start" font-weight="400" font-size="15" fill="#4a6071">Monthly walk-forward fits. Each strategy held the same spot quantities and paid for every hedge change.</text>
+</g></svg>

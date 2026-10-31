@@ -1,0 +1,146 @@
+{
+  "futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2026-12-01.zip": {
+    "bytes": 11860,
+    "sha256": "45f09cd15510217e67d89e7a67d6f879d4527a6b1b21dbc9759d926c6c9b6ae1"
+  },
+  "futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2026-12-02.zip": {
+    "bytes": 11730,
+    "sha256": "5dfc7b0c7946f0030c29c1ab43eb47cdbd452501298ee0e9936c5da7e6a256cb"
+  },
+  "futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2026-12-03.zip": {
+    "bytes": 12030,
+    "sha256": "8a823a33a5d9897e24203210cc99231a0e2d96d492a8489c736210a7269e9bee"
+  },
+  "futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2026-12-04.zip": {
+    "bytes": 11928,
+    "sha256": "5806028161b53c2419e7c5d40890a6ff30f3b7330a2d11b6edd8af1e9a1d7acc"
+  },
+  "futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2026-12-05.zip": {
+    "bytes": 11903,
+    "sha256": "7cf5be3bff1e025d74627d6cd23662f5d8ed2103a42cb367d3ddf190c7b148cc"
+  },
+  "futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2026-12-06.zip": {
+    "bytes": 11770,
+    "sha256": "ccf56e20347bd221170529ec87439fd1101e7cd18e3766b492366718081b8ac5"
+  },
+  "futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2026-12-07.zip": {
+    "bytes": 11850,
+    "sha256": "7adff15d085addf73fd85d1a1694875c9cbe4a7f7417293c9052cf1a798b6681"
+  },
+  "futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2026-12-08.zip": {
+    "bytes": 11686,
+    "sha256": "04b50645e6daaac42e9b9ac66b43201e705c45c10dc1f3216d298442a019ca7a"
+  },
+  "futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2026-12-09.zip": {
+    "bytes": 11767,
+    "sha256": "e3e4dc976d8452a0a29ecaecc38bb8d4a658b808322a727ecfdee168f0eab6ae"
+  },
+  "futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2026-12-10.zip": {
+    "bytes": 11700,
+    "sha256": "9d5bc15b655c12796e37aff2da5c1751e603fb3040845a01c3bb5481da4777a2"
+  },
+  "futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2026-12-11.zip": {
+    "bytes": 11662,
+    "sha256": "9f986eeb7bfd1c74f3d0aa8d1e336dd78781c607415790a9253d05a3ec5fa740"
+  },
+  "futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2026-12-12.zip": {
+    "bytes": 11577,
+    "sha256": "584e11ef583e0b92580c6eaa24152125bf112dbd66708ea6732e507622954849"
+  },
+  "futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2026-12-13.zip": {
+    "bytes": 11564,
+    "sha256": "755ece88ff7d0dcef612fd6967a068630a3d0c47103f282fb8d23bed9d7d41fc"
+  },
+  "futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2026-12-14.zip": {
+    "bytes": 11607,
+    "sha256": "a2a78dbbf2ffe0bf06906190d89eaedd4079bb36e594e881055894ff3e970e5a"
+  },
+  "futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2026-12-15.zip": {
+    "bytes": 11803,
+    "sha256": "277b827b9b5b35ea3c37965b58cafb7f61cec43c759a2eb5dfc2f4acac5df042"
+  },
+  "futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2026-12-16.zip": {
+    "bytes": 11865,
+    "sha256": "8e0fa836a3189834680c5a692082a03fb36b3960765865b52d5beb3b0daacef1"
+  },
+  "futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2026-12-17.zip": {
+    "bytes": 11794,
+    "sha256": "e600508f5a636c37280aaf82f10ad2fb27abe5b20c9be5538599c6a57a7bdd0e"
+  },
+  "futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2026-12-18.zip": {
+    "bytes": 11769,
+    "sha256": "4ca825ab5c08b76e1cc56afda44f428df5225e561b14d7533fd86369edfa7800"
+  },
+  "futures/um/daily/metrics/ETHUSDT/ETHUSDT-metrics-2026-12-01.zip": {
+    "bytes": 12010,
+    "sha256": "417aab094bca1fbb2ac447dc71240058fe565bef8df25c27aff40f1f68c8bf12"
+  },
+  "futures/um/daily/metrics/ETHUSDT/ETHUSDT-metrics-2026-12-02.zip": {
+    "bytes": 12010,
+    "sha256": "3702e8d2c2f139cef8f50295313a29d83d89622513311f650210cfb12d9aced1"
+  },
+  "futures/um/daily/metrics/ETHUSDT/ETHUSDT-metrics-2026-12-03.zip": {
+    "bytes": 12254,
+    "sha256": "415278741e9fff6e166a89fadfee3e7926884f8a5a7be9b762a27b436e8f6c3c"
+  },
+  "futures/um/daily/metrics/ETHUSDT/ETHUSDT-metrics-2026-12-04.zip": {
+    "bytes": 12114,
+    "sha256": "64574ec3d316d6b8a4e8076d1664ebef29fce3a3641bc37493f85780e5dc1a97"
+  },
+  "futures/um/daily/metrics/ETHUSDT/ETHUSDT-metrics-2026-12-05.zip": {
+    "bytes": 12230,
+    "sha256": "f602e5cd9c7bad102ac15b01a9f0b030702cd0fe670191ff08ac89089f1922a2"
+  },
+  "futures/um/daily/metrics/ETHUSDT/ETHUSDT-metrics-2026-12-06.zip": {
+    "bytes": 12085,
+    "sha256": "8cc033d67c9367ade992fd8895faa1d839a7726d03745af679d59a19c9bafa20"
+  },
+  "futures/um/daily/metrics/ETHUSDT/ETHUSDT-metrics-2026-12-07.zip": {
+    "bytes": 12052,
+    "sha256": "00240a627b04ea9b550d630c89bfb670423def799c7bb19685bf0ff1924344ac"
+  },
+  "futures/um/daily/metrics/ETHUSDT/ETHUSDT-metrics-2026-12-08.zip": {
+    "bytes": 12051,
+    "sha256": "16549f34979a9343544cfbbebd1758dc9b64980cbc5fa7c7fabd45eb086e48c6"
+  },
+  "futures/um/daily/metrics/ETHUSDT/ETHUSDT-metrics-2026-12-09.zip": {
+    "bytes": 12072,
+    "sha256": "0aedc5ba039b8b70c963fa95c9327bc4556f6a48865b14fc3d1d7f6c8f0e7170"
+  },
+  "futures/um/daily/metrics/ETHUSDT/ETHUSDT-metrics-2026-12-10.zip": {
+    "bytes": 11943,
+    "sha256": "473428b5a68f8fc7965b50c80caaed58656deeafc6709721c472a7d6ed7ac608"
+  },
+  "futures/um/daily/metrics/ETHUSDT/ETHUSDT-metrics-2026-12-11.zip": {
+    "bytes": 11967,
+    "sha256": "fb43b9355242c6dc0b4d75e4094903f195fafc83438d10db80d7a73e4ed82dfd"
+  },
+  "futures/um/daily/metrics/ETHUSDT/ETHUSDT-metrics-2026-12-12.zip": {
+    "bytes": 11907,
+    "sha256": "5e405cc601e9dc767fded0c0f784f67156d883beaaff5e44198e5458b74e2d64"
+  },
+  "futures/um/daily/metrics/ETHUSDT/ETHUSDT-metrics-2026-12-13.zip": {
+    "bytes": 11822,
+    "sha256": "e31ff64abfab1f45684c6e1940ab98fa8fa80774368ad09a1e99a93190beed49"
+  },
+  "futures/um/daily/metrics/ETHUSDT/ETHUSDT-metrics-2026-12-14.zip": {
+    "bytes": 12107,
+    "sha256": "c61e159844a1138b0ea8805466c5723da1edd96506f6646cffe4cd3905f3b580"
+  },
+  "futures/um/daily/metrics/ETHUSDT/ETHUSDT-metrics-2026-12-15.zip": {
+    "bytes": 12055,
+    "sha256": "c425caca92b06b9179f2b9889323eeb19d2013b7cbc94fe6b53376c9e3706e09"
+  },
+  "futures/um/daily/metrics/ETHUSDT/ETHUSDT-metrics-2026-12-16.zip": {
+    "bytes": 12132,
+    "sha256": "e08e16ace857d5b980f416efb187ed8333e718a6c88dccbb72324910dc6b7fe2"
+  },
+  "futures/um/daily/metrics/ETHUSDT/ETHUSDT-metrics-2026-12-17.zip": {
+    "bytes": 12281,
+    "sha256": "e3e6c43b44ac26aab244a9aef3404790c10ea7a69d0828380668509ee08541bf"
+  },
+  "futures/um/daily/metrics/ETHUSDT/ETHUSDT-metrics-2026-12-18.zip": {
+    "bytes": 12125,
+    "sha256": "c975b82a60c994783e6e29a7a79703b66fe7da9126d3bab65774195e601b9ddb"
+  }
+}

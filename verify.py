@@ -262,8 +262,10 @@ if __name__ == "__main__":
     if options.cache == EVIDENCE:
         from check_results import main as check_extensions
         from verify_hedges import main as check_hedges
+        from verify_positioning import checks as check_positioning
         from verify_switches import main as check_switches
 
         check_extensions()
         check_hedges()
         check_switches()
+        check_positioning()

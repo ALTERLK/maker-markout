@@ -2,34 +2,34 @@
 
 [![Research checks](https://github.com/ALTERLK/maker-markout/actions/workflows/checks.yml/badge.svg)](https://github.com/ALTERLK/maker-markout/actions/workflows/checks.yml)
 
-**When does a forecast earn its trading costs?** I tested two decisions in crypto markets. A market maker can decline a risky fill. A spot holder can change the short contract used to hedge inventory. The Python and Rust replays track what each decision did to fills, funding, exposure and final P&L.
+**When does a forecast earn its trading costs?** I tested two decisions in crypto markets. A spot holder can switch the short contract used to hedge inventory. A market maker can decline a risky fill. The Python and Rust replays track what each decision did to execution, exposure and net P&L.
 
-[Hedge selection](docs/delivery.md) · [Inverse futures](docs/inverse-transfer.md) · [Adverse selection](docs/findings.md) · [Quote transfer](docs/transfer.md) · [Reproduce](docs/reproduction.md)
+[Hedge results](docs/positioning.md) · [Execution and model selection](docs/robustness.md) · [Inverse futures](docs/positioning-transfer.md) · [Adverse selection](docs/findings.md) · [Reproduction](docs/reproduction.md)
 
-| Research question | Result |
+| Research question | Finding |
 | --- | --- |
-| Can a change of hedge improve carry? | The BTC and ETH model earned **3.34% net** over 699 days, against **2.22%** with the same spot trades and perpetual shorts. At 5% of minute volume, the lead was **1.10 percentage points**. |
-| Does the forecast transfer across instruments? | Trained on eight other assets, the model earned **3.26%** on BTC and ETH inverse futures. Perpetuals earned **2.34%** and a 28-day funding rule earned **3.71%**. |
-| Which BTC fills are most vulnerable? | The highest-risk decile captured **36.2%** of five-second losses of at least 5 bp. ROC AUC reached **0.759** on 767,524 simulated fills across six walk-forward folds and **0.751** on a separate date. |
-| Does safer quoting improve execution? | The filter reduced adverse fills on all 24 BTC test dates, but the book lost money. A wider quote setting that earned money on ETH failed to replicate on SOL and XRP. |
+| Did a forecast beat 28-day funding? | The preselected model lost. A five-input diagnostic returned **3.755% versus 3.645%** after costs in 699 days. The small lead came from seven fewer switches and was sensitive to the cost assumptions. |
+| What changed for execution? | At 5% of volume per leg, median completion fell from **237 to 91 minutes**. Across 24 tested caps, the smallest allowing every order to finish was **1.25% versus 4.75%**. |
+| Did the result transfer? | The same fit led by 0.131 percentage points on eight other inverse markets and lagged by 0.682 points on BTC and ETH inverse futures. |
+| Which BTC fills were most vulnerable? | The highest-risk decile captured **36.2%** of five-second losses of at least 5 bp. ROC AUC reached **0.759** on 767,524 simulated fills across six walk-forward folds and **0.751** on a separate date. |
 
-All returns are cumulative historical simulations after fees, adverse slippage and liquidation. Read-only feed checks measure local latency. The project has no order interface.
+Returns are cumulative historical simulations after fees, adverse slippage and liquidation. The public feed check is read-only. There is no order interface.
 
-## Changing the short contract
+## When to change the short contract
 
-The [first model](docs/carry.md) entered and exited both sides of a spot and perpetual position. It earned 1.54% against 2.22% for the passive hedge. Extra trading costs explained 481.63 USDT of the 676.53 USDT shortfall. In the next test I kept the same spot inventory as the passive hedge and let two ridge regressions choose between perpetuals and quarterly futures.
+Each strategy held the same BTC and ETH spot quantities on a 100,000 USDT account from 1 January 2025 to 30 November 2026. The benchmark chooses between perpetuals and quarterly futures using 28 days of realised funding and the current premium. The model estimates how much a switch is worth when the trader can also wait. Monthly ridge fits use only completed training outcomes. The [five-input version](docs/positioning-design.md) adjusts a bounded funding estimate with lagged changes in open interest and long/short ratios.
 
-![Cumulative net return and incremental basis, funding, fees and slippage on 100,000 USDT](docs/delivery.svg)
+![Cumulative performance against the original 28-day hedge, with the trading cost and gross P&L differences](docs/switches.svg)
 
-Both sleeves opened short June 2025 futures. BTC moved back to perpetuals in February and ETH in April. Those opening positions account for the entire lead. **The strongest simple controls earned more.** Rolling to the longest eligible contract earned 3.60% and using trailing 28-day funding earned 3.65%. The model also had a larger drawdown than perpetuals, 0.46% against 0.18%.
+The exploratory variant paid **203.67 USDT less** in fees and slippage but gave up **94.01 USDT** in gross P&L. Of the 0.110-point net lead, 0.100 came from January–November 2026. With orders sized from prior-minute volume and matched at no more than 5% per leg, the lead was 0.101 points. Three simpler ways to slow the rule also cut costs but failed to improve its return. [Execution assumptions and results](docs/robustness.md)
 
-The [execution replay](docs/delivery.md) split 16 orders into 174 paired fills at minute VWAP. With a common early exit, all six rules could finish at 5% participation and the two strongest controls still led. An [independent ledger](delivery_checks.py) reconciled 1,207,872 pairs of hourly trade and mark valuations.
+**I would keep the original rule as the benchmark.** The [preselected model](docs/positioning.md) earned 2.308%. Only one of 20 published ML variants led, and its paired 56-day block interval ran from −0.532 to +0.787 points. The 0.50-point economic threshold was missed. Model development reused the same market dates. No live or independent profit record is implied.
 
-## Transferring to coin collateral
+## Does it travel to coin collateral?
 
-The [eight-asset experiment](docs/inverse.md) charged for collateral conversions and modelled partial rolls in coin-margined contracts. The preselected rule could wait in cash. It lost to perpetuals, 1.69% versus 1.97%. I then fixed one always-invested alternative for a [test on two held-out contracts](docs/inverse-transfer.md). BTC and ETH inverse labels never entered either regression.
+I transferred the five-input correction to ten inverse futures markets without using inverse outcomes for training. The simulator charges for collateral conversion, tracks the wallet in coins and leaves the previous short in place through partial rolls. The model returned **2.681% versus 2.550%** on eight assets. XRP accounted for 103.27 of the 131.50 USDT lead. On BTC and ETH it returned **3.032% versus 3.714%**. [Transfer evidence](docs/positioning-transfer.md)
 
-On these two assets the lead over perpetuals survived doubled fees and slippage with an extra hour of delay, **2.93% versus 2.22%**. The model gave up part of its lead in 2026. The 56-day paired block interval for the base difference ran from −0.71 to +2.94 points. Contracts changed across tests, but the same 699 calendar days recur. I would want fresh market cycles and executable quotes before relying on a model advantage.
+The [original linear test](docs/delivery.md) and [earlier inverse transfer](docs/inverse-transfer.md) both beat perpetual hedges. Including the 28-day rule in each comparison changed the interpretation. The [initial carry study](docs/carry.md) also explains why I held the spot path fixed in later tests.
 
 ## Predicting adverse fills
 
@@ -72,6 +72,10 @@ The [reproduction guide](docs/reproduction.md) covers source downloads and refit
 
 | Question | Rule before evaluation | Evidence |
 | --- | --- | --- |
+| Does an estimated switch value reduce costs? | [Positioning design](https://github.com/ALTERLK/maker-markout/commit/72d6d5b9d4bbfbbc1dad40139e54ac33436ddb10) | [Main and diagnostic models](docs/positioning.md) · [Selection checks](docs/robustness.md) |
+| Does that correction transfer to inverse contracts? | [Ten-market comparison](https://github.com/ALTERLK/maker-markout/commit/25bbb89d25294afea5459e366fc434efd5fb2714) | [Both portfolios](docs/positioning-transfer.md) |
+| Does another venue improve the funding estimate? | [Reference curve](https://github.com/ALTERLK/maker-markout/commit/039f1733d279fb06adc3ba20391137103073df9d) | [Cross-venue results](docs/reference.md) |
+| Does predicting residual carry help? | [Residual design](https://github.com/ALTERLK/maker-markout/commit/630d823b8b94388a0280cd79518e08380531faeb) | [Shorter horizons](docs/adaptive.md) |
 | Does switching just the hedge help? | [Linear specification](https://github.com/ALTERLK/maker-markout/commit/9c6a3f614aa417e45485b98aa5dd9ec1c200a19c) | [Attribution and liquidity](docs/delivery.md) |
 | Can the policy avoid bad carry by holding cash? | [Eight-asset design](https://github.com/ALTERLK/maker-markout/commit/dca4b4fc46c3d50022c063cce67f7e9665e6b097) | [Coin collateral and costs](docs/inverse.md) |
 | Can the model transfer without target labels? | [BTC and ETH holdout](https://github.com/ALTERLK/maker-markout/commit/59c90b4aec817ef65bbe2c1fcbf72047d679c7cb) | [Comparison with rolling rules](docs/inverse-transfer.md) |
@@ -81,4 +85,4 @@ The [reproduction guide](docs/reproduction.md) covers source downloads and refit
 
 These are retrospective comparisons. The later work shares calendar dates with the first BTC study. Instrument transfer and post hoc execution checks do not provide a forward trading record.
 
-Sources include [Binance public data](https://github.com/binance/binance-public-data) and [Tardis.dev first-of-month files](https://docs.tardis.dev/downloadable-csv-files). See the [Tardis definitions](https://docs.tardis.dev/downloadable-csv-files/data-types) and [provider terms](https://docs.tardis.dev/legal/terms-of-service).
+Sources include [Binance public data](https://github.com/binance/binance-public-data), [Deribit market data](docs/reference-design.md) and [Tardis.dev first-of-month files](https://docs.tardis.dev/downloadable-csv-files). See the [Tardis definitions](https://docs.tardis.dev/downloadable-csv-files/data-types) and [provider terms](https://docs.tardis.dev/legal/terms-of-service).
